@@ -1,0 +1,94 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - PageAnchor[]\nprops:\n  links:\n    - label: 'Documentation'\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n    - label: 'Components'\n      icon: i-lucide-box\n      to: /docs/components\n    - label: 'Figma Kit'\n      icon: i-simple-icons-figma\n      to: https://go.nuxt.com/figma-ui\n      target: _blank\n    - label: 'Releases'\n      icon: i-simple-icons-github\n      to: https://github.com/nuxt/ui/releases\n      target: _blank\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "links": [
+        {
+          "label": "Documentation",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Figma Kit",
+          "icon": "i-simple-icons-figma",
+          "to": "https://go.nuxt.com/figma-ui",
+          "target": "_blank"
+        },
+        {
+          "label": "Releases",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui/releases",
+          "target": "_blank"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-anchors/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"links\": [{\"label\":\"Documentation\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Figma Kit\",\"icon\":\"i-simple-icons-figma\",\"to\":\"https://go.nuxt.com/figma-ui\",\"target\":\"_blank\"},{\"label\":\"Releases\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui/releases\",\"target\":\"_blank\"}]\n})\n</script>\n\n<template>\n  <UPageAnchors v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "29185f484957a2e799e62d28064a5330ae52de508e2616f30ad668881fe170d7"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - PageAnchor[]\nprops:\n  links:\n    - label: 'Documentation'\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n    - label: 'Components'\n      icon: i-lucide-box\n      to: /docs/components\n    - label: 'Figma Kit'\n      icon: i-simple-icons-figma\n      to: https://go.nuxt.com/figma-ui\n      target: _blank\n    - label: 'Releases'\n      icon: i-simple-icons-github\n      to: https://github.com/nuxt/ui/releases\n      target: _blank\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "links": [
+        {
+          "label": "Documentation",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Figma Kit",
+          "icon": "i-simple-icons-figma",
+          "to": "https://go.nuxt.com/figma-ui",
+          "target": "_blank"
+        },
+        {
+          "label": "Releases",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui/releases",
+          "target": "_blank"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-anchors/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"links\": [{\"label\":\"Documentation\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Figma Kit\",\"icon\":\"i-simple-icons-figma\",\"to\":\"https://go.nuxt.com/figma-ui\",\"target\":\"_blank\"},{\"label\":\"Releases\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui/releases\",\"target\":\"_blank\"}]\n})\n</script>\n\n<template>\n  <UPageAnchors v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "29185f484957a2e799e62d28064a5330ae52de508e2616f30ad668881fe170d7"
+  }
+]

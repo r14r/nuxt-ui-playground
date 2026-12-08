@@ -1,0 +1,329 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\n  - defaultValue\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  defaultValue: 2\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment. Set up project milestones and allocated resources.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops. Created wireframes and prototypes for user testing.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development. Implemented core features and integrated with APIs.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization. Deployed the application to production.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": 2,
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment. Set up project milestones and allocated resources.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops. Created wireframes and prototypes for user testing.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development. Implemented core features and integrated with APIs.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization. Deployed the application to production.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": 2,\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment. Set up project milestones and allocated resources.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops. Created wireframes and prototypes for user testing.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development. Implemented core features and integrated with APIs.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization. Deployed the application to production.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f4a4661f8b9cdcd4500471ad625c68f1320ec266ac2630200d247226e1653ea1"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  defaultValue: 2\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment. Set up project milestones and allocated resources.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops. Created wireframes and prototypes for user testing.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development. Implemented core features and integrated with APIs.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization. Deployed the application to production.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": 2,
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment. Set up project milestones and allocated resources.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops. Created wireframes and prototypes for user testing.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development. Implemented core features and integrated with APIs.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization. Deployed the application to production.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": 2,\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment. Set up project milestones and allocated resources.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops. Created wireframes and prototypes for user testing.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development. Implemented core features and integrated with APIs.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization. Deployed the application to production.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f4a4661f8b9cdcd4500471ad625c68f1320ec266ac2630200d247226e1653ea1"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  color: neutral\n  defaultValue: 2\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment. Set up project milestones and allocated resources.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops. Created wireframes and prototypes for user testing.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development. Implemented core features and integrated with APIs.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization. Deployed the application to production.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "defaultValue": 2,
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment. Set up project milestones and allocated resources.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops. Created wireframes and prototypes for user testing.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development. Implemented core features and integrated with APIs.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization. Deployed the application to production.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"defaultValue\": 2,\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment. Set up project milestones and allocated resources.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops. Created wireframes and prototypes for user testing.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development. Implemented core features and integrated with APIs.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization. Deployed the application to production.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "213cd886ec5ce4bb3fd82e92cb6f4219a837776cce24fa2678cde747dbb064bf"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  size: xs\n  defaultValue: 2\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment. Set up project milestones and allocated resources.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops. Created wireframes and prototypes for user testing.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development. Implemented core features and integrated with APIs.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization. Deployed the application to production.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xs",
+      "defaultValue": 2,
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment. Set up project milestones and allocated resources.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops. Created wireframes and prototypes for user testing.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development. Implemented core features and integrated with APIs.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization. Deployed the application to production.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xs\",\n  \"defaultValue\": 2,\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment. Set up project milestones and allocated resources.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops. Created wireframes and prototypes for user testing.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development. Implemented core features and integrated with APIs.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization. Deployed the application to production.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8fd3278882f864a522ddb85c9f6e1baca80528d9ff4d5570fb4889f514bd6a8e"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  orientation: 'horizontal'\n  defaultValue: 2\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-full'\nclass: 'overflow-x-auto'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "horizontal",
+      "defaultValue": 2,
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"horizontal\",\n  \"defaultValue\": 2,\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "cc04f19aab67d21b29c0141a965130ebf3f004bbbec51e07788b5c2cab167bfe"
+  },
+  {
+    "id": "reverse",
+    "title": "Reverse",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Reverse.",
+    "docs_anchor": "#reverse",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - TimelineItem[]\nprops:\n  reverse: true\n  modelValue: 2\n  orientation: 'vertical'\n  items:\n    - date: 'Mar 15, 2025'\n      title: 'Project Kickoff'\n      description: 'Kicked off the project with team alignment.'\n      icon: 'i-lucide-rocket'\n    - date: 'Mar 22 2025'\n      title: 'Design Phase'\n      description: 'User research and design workshops.'\n      icon: 'i-lucide-palette'\n    - date: 'Mar 29 2025'\n      title: 'Development Sprint'\n      description: 'Frontend and backend development.'\n      icon: 'i-lucide-code'\n    - date: 'Apr 5 2025'\n      title: 'Testing & Deployment'\n      description: 'QA testing and performance optimization.'\n      icon: 'i-lucide-check-circle'\n  class: 'w-full'\nclass: 'overflow-x-auto'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "reverse": true,
+      "modelValue": 2,
+      "orientation": "vertical",
+      "items": [
+        {
+          "date": "Mar 15, 2025",
+          "title": "Project Kickoff",
+          "description": "Kicked off the project with team alignment.",
+          "icon": "i-lucide-rocket"
+        },
+        {
+          "date": "Mar 22 2025",
+          "title": "Design Phase",
+          "description": "User research and design workshops.",
+          "icon": "i-lucide-palette"
+        },
+        {
+          "date": "Mar 29 2025",
+          "title": "Development Sprint",
+          "description": "Frontend and backend development.",
+          "icon": "i-lucide-code"
+        },
+        {
+          "date": "Apr 5 2025",
+          "title": "Testing & Deployment",
+          "description": "QA testing and performance optimization.",
+          "icon": "i-lucide-check-circle"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "timeline/reverse.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"reverse\": true,\n  \"modelValue\": 2,\n  \"orientation\": \"vertical\",\n  \"items\": [{\"date\":\"Mar 15, 2025\",\"title\":\"Project Kickoff\",\"description\":\"Kicked off the project with team alignment.\",\"icon\":\"i-lucide-rocket\"},{\"date\":\"Mar 22 2025\",\"title\":\"Design Phase\",\"description\":\"User research and design workshops.\",\"icon\":\"i-lucide-palette\"},{\"date\":\"Mar 29 2025\",\"title\":\"Development Sprint\",\"description\":\"Frontend and backend development.\",\"icon\":\"i-lucide-code\"},{\"date\":\"Apr 5 2025\",\"title\":\"Testing & Deployment\",\"description\":\"QA testing and performance optimization.\",\"icon\":\"i-lucide-check-circle\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTimeline v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8ac00b49e00a8ef4e2de06e9552afcc85e2335cdc49651a54bc3b9d34782baf2"
+  },
+  {
+    "id": "select",
+    "title": "With select event",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With select event.",
+    "docs_anchor": "#with-select-event",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/timeline/TimelineSelectExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/timeline/TimelineSelectExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TimelineItem } from '@nuxt/ui'\n\nconst items: TimelineItem[] = [{\n  date: 'Mar 15, 2025',\n  title: 'Project Kickoff',\n  description: 'Kicked off the project with team alignment. Set up project milestones and allocated resources.',\n  icon: 'i-lucide-rocket',\n  value: 'kickoff'\n}, {\n  date: 'Mar 22, 2025',\n  title: 'Design Phase',\n  description: 'User research and design workshops. Created wireframes and prototypes for user testing.',\n  icon: 'i-lucide-palette',\n  value: 'design'\n}, {\n  date: 'Mar 29, 2025',\n  title: 'Development Sprint',\n  description: 'Frontend and backend development. Implemented core features and integrated with APIs.',\n  icon: 'i-lucide-code',\n  value: 'development'\n}, {\n  date: 'Apr 5, 2025',\n  title: 'Testing & Deployment',\n  description: 'QA testing and performance optimization. Deployed the application to production.',\n  icon: 'i-lucide-check-circle',\n  value: 'deployment'\n}]\n\nconst active = ref<string | number>('kickoff')\n\nfunction onSelect(_e: Event, item: TimelineItem) {\n  if (item.value) {\n    active.value = item.value\n  }\n}\n</script>\n\n<template>\n  <UTimeline\n    v-model=\"active\"\n    :items=\"items\"\n    class=\"w-96\"\n    @select=\"onSelect\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "timeline-select-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "timeline/select.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "c282fd885adadfc17002f4c7d91c1e531f4e80307accfae67493f18c4161c1d0",
+    "generated_sha256": "49fcf24b865cb6e7fe4823f108af90c9391c97ebcc80818dd5e8f7daf5676113",
+    "sync_source": "github-archive"
+  }
+]

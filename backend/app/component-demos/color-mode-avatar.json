@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"color-mode\"}\n---\nprops:\n  light: 'https://github.com/vuejs.png'\n  dark: 'https://github.com/nuxt.png'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "light": "https://github.com/vuejs.png",
+      "dark": "https://github.com/nuxt.png"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "color-mode-avatar/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"light\": \"https://github.com/vuejs.png\",\n  \"dark\": \"https://github.com/nuxt.png\"\n})\n</script>\n\n<template>\n  <UColorModeAvatar v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b1e2f7b522dc80e433b1a4bdfa7da11ab808726a1b1a456efc07e83ae0d02895"
+  }
+]

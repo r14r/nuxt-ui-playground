@@ -1,0 +1,123 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TabsItem } from '@nuxt/ui'\n\nconst items: TabsItem[] = [{\n  label: 'All',\n  value: 'all'\n}, {\n  label: 'Unread',\n  value: 'unread'\n}]\n</script>\n\n<template>\n  <UDashboardNavbar title=\"Inbox\">\n    <template #leading>\n      <UDashboardSidebarCollapse />\n    </template>\n\n    <template #trailing>\n      <UBadge label=\"4\" variant=\"subtle\" />\n    </template>\n\n    <template #right>\n      <UTabs\n        :items=\"items\"\n        default-value=\"all\"\n        size=\"sm\"\n        class=\"w-40\"\n        :content=\"false\"\n      />\n    </template>\n  </UDashboardNavbar>\n</template>",
+    "directive": "component-example",
+    "official_example": "dashboard-navbar-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dashboard-navbar/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "3aebec3f32ed6e3789fcc309718e49e0c90b4c38a186108d3c1989177a2d06ac",
+    "generated_sha256": "578fe78238ad8b1a0ce397609e60eebffcfa13653a309802d5c6657fb4538162",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprops:\n  title: 'Dashboard'\n  class: 'w-full'\nclass: '!px-0 !pt-0'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Dashboard",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-navbar/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Dashboard\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UDashboardNavbar v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d260a4df5f9b6238b73946ac6e46d727caf941e97e8433a76a070576b9bc616c"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nignore:\n  - title\nprops:\n  title: 'Dashboard'\n  icon: 'i-lucide-house'\n  class: 'w-full'\nclass: '!px-0 !pt-0'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Dashboard",
+      "icon": "i-lucide-house",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-navbar/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Dashboard\",\n  \"icon\": \"i-lucide-house\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UDashboardNavbar v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "21ed7cdad462c2926e0880cac3b1c8320734cc3c76ebbf438e256c82163fbf00"
+  },
+  {
+    "id": "toggle",
+    "title": "Toggle",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Toggle.",
+    "docs_anchor": "#toggle",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarToggleExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarToggleExample.vue",
+    "source_code": "<template>\n  <UDashboardNavbar\n    title=\"Dashboard\"\n    :toggle=\"{\n      color: 'primary',\n      variant: 'subtle',\n      class: 'rounded-full'\n    }\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "dashboard-navbar-toggle-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dashboard-navbar/toggle.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "b52f300d5878ac3a49004530ea8bb1cca7e51182d4025385e918107240cae776",
+    "generated_sha256": "a2f2df096ed3122748e611340b89f4c14e0868d7e7dc5cdd78255e71132985dd",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "toggle-side",
+    "title": "Toggle Side",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Toggle Side.",
+    "docs_anchor": "#toggle-side",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarToggleSideExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dashboard/DashboardNavbarToggleSideExample.vue",
+    "source_code": "<template>\n  <UDashboardNavbar\n    title=\"Dashboard\"\n    toggle-side=\"right\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "dashboard-navbar-toggle-side-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dashboard-navbar/toggle-side.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "ec56d19b914a5eb66d6c32d9f55f49d86278d113fa1b6a1827f89695db52501d",
+    "generated_sha256": "57b85787089fc8e41a593d9fbce5b1c7848ec8875d07b8960ec95fb4c3f580b7",
+    "sync_source": "github-archive"
+  }
+]

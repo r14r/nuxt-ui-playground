@@ -1,0 +1,28 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"color-mode\"}\n---\nprettier: true\nignore:\n  - width\n  - height\nprops:\n  light: 'https://picsum.photos/id/29/400'\n  dark: 'https://picsum.photos/id/46/400'\n  width: 200\n  height: 200\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "light": "https://picsum.photos/id/29/400",
+      "dark": "https://picsum.photos/id/46/400",
+      "width": 200,
+      "height": 200
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "color-mode-image/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"light\": \"https://picsum.photos/id/29/400\",\n  \"dark\": \"https://picsum.photos/id/46/400\",\n  \"width\": 200,\n  \"height\": 200\n})\n</script>\n\n<template>\n  <UColorModeImage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ce73c9fbb644c9afbabec32732a2f48bf4acb39a97a01fceb0ea2f0bcd27fcc4"
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - PageLink[]\nprops:\n  links:\n    - label: 'Edit this page'\n      icon: i-lucide-file-pen\n      to: https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\n    - label: 'Star on GitHub'\n      icon: i-lucide-star\n      to: https://github.com/nuxt/ui\n    - label: 'Releases'\n      icon: i-lucide-rocket\n      to: https://github.com/nuxt/ui/releases\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "links": [
+        {
+          "label": "Edit this page",
+          "icon": "i-lucide-file-pen",
+          "to": "https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md"
+        },
+        {
+          "label": "Star on GitHub",
+          "icon": "i-lucide-star",
+          "to": "https://github.com/nuxt/ui"
+        },
+        {
+          "label": "Releases",
+          "icon": "i-lucide-rocket",
+          "to": "https://github.com/nuxt/ui/releases"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-links/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"links\": [{\"label\":\"Edit this page\",\"icon\":\"i-lucide-file-pen\",\"to\":\"https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\"},{\"label\":\"Star on GitHub\",\"icon\":\"i-lucide-star\",\"to\":\"https://github.com/nuxt/ui\"},{\"label\":\"Releases\",\"icon\":\"i-lucide-rocket\",\"to\":\"https://github.com/nuxt/ui/releases\"}]\n})\n</script>\n\n<template>\n  <UPageLinks v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0907f0c030ca8b99015906d8fbb49dbc881aaf8932bb40949ec75afb7f59b4bd"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - PageLink[]\nprops:\n  links:\n    - label: 'Edit this page'\n      icon: i-lucide-file-pen\n      to: https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\n    - label: 'Star on GitHub'\n      icon: i-lucide-star\n      to: https://github.com/nuxt/ui\n    - label: 'Releases'\n      icon: i-lucide-rocket\n      to: https://github.com/nuxt/ui/releases\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "links": [
+        {
+          "label": "Edit this page",
+          "icon": "i-lucide-file-pen",
+          "to": "https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md"
+        },
+        {
+          "label": "Star on GitHub",
+          "icon": "i-lucide-star",
+          "to": "https://github.com/nuxt/ui"
+        },
+        {
+          "label": "Releases",
+          "icon": "i-lucide-rocket",
+          "to": "https://github.com/nuxt/ui/releases"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-links/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"links\": [{\"label\":\"Edit this page\",\"icon\":\"i-lucide-file-pen\",\"to\":\"https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\"},{\"label\":\"Star on GitHub\",\"icon\":\"i-lucide-star\",\"to\":\"https://github.com/nuxt/ui\"},{\"label\":\"Releases\",\"icon\":\"i-lucide-rocket\",\"to\":\"https://github.com/nuxt/ui/releases\"}]\n})\n</script>\n\n<template>\n  <UPageLinks v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0907f0c030ca8b99015906d8fbb49dbc881aaf8932bb40949ec75afb7f59b4bd"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - PageLink[]\nprops:\n  title: 'Community'\n  links:\n    - label: 'Edit this page'\n      icon: i-lucide-file-pen\n      to: https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\n    - label: 'Star on GitHub'\n      icon: i-lucide-star\n      to: https://github.com/nuxt/ui\n    - label: 'Releases'\n      icon: i-lucide-rocket\n      to: https://github.com/nuxt/ui/releases\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Community",
+      "links": [
+        {
+          "label": "Edit this page",
+          "icon": "i-lucide-file-pen",
+          "to": "https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md"
+        },
+        {
+          "label": "Star on GitHub",
+          "icon": "i-lucide-star",
+          "to": "https://github.com/nuxt/ui"
+        },
+        {
+          "label": "Releases",
+          "icon": "i-lucide-rocket",
+          "to": "https://github.com/nuxt/ui/releases"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-links/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Community\",\n  \"links\": [{\"label\":\"Edit this page\",\"icon\":\"i-lucide-file-pen\",\"to\":\"https://github.com/nuxt/ui/blob/v4/docs/content/docs/2.components/page-links.md\"},{\"label\":\"Star on GitHub\",\"icon\":\"i-lucide-star\",\"to\":\"https://github.com/nuxt/ui\"},{\"label\":\"Releases\",\"icon\":\"i-lucide-rocket\",\"to\":\"https://github.com/nuxt/ui/releases\"}]\n})\n</script>\n\n<template>\n  <UPageLinks v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "49aeac9ceaada75d1c06b9874b5dd6b9d616453b6b6d97fb2f51cb9f32c7ec59"
+  }
+]

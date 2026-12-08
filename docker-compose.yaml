@@ -1,0 +1,154 @@
+name: nuxtui-lab
+
+services:
+  backend:
+    container_name: nuxtui-lab-backend
+    build: ./backend
+    ports:
+      - "${BACKEND_PORT:-58100}:8000"
+    environment:
+      APP_VERSION: ${APP_VERSION:-0.10.0}
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_DEFAULT_MODEL: ${OLLAMA_DEFAULT_MODEL:-llama3.2:1b}
+      OPENWEBUI_URL: http://openwebui:8080
+      LIBRECHAT_URL: http://librechat:3080
+      PUBLIC_BACKEND_URL: http://${PUBLIC_HOST:-localhost}:${BACKEND_PORT:-58100}
+      PUBLIC_OLLAMA_URL: http://${PUBLIC_HOST:-localhost}:${OLLAMA_PORT:-58434}
+      PUBLIC_OPENWEBUI_URL: http://${PUBLIC_HOST:-localhost}:${OPENWEBUI_PORT:-58010}
+      PUBLIC_LIBRECHAT_URL: http://${PUBLIC_HOST:-localhost}:${LIBRECHAT_PORT:-58020}
+      NVIDIA_CONFIG_PATH: /config/nvidia-config.json
+    volumes:
+      - ./backend:/app
+      - ${DATA_DIR:-../data}/app:/data
+      - ${CONFIG_DIR:-../config}:/config:ro
+    depends_on:
+      ollama:
+        condition: service_healthy
+      ollama-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  frontend:
+    container_name: nuxtui-lab-frontend
+    build: ./frontend
+    ports:
+      - "${FRONTEND_PORT:-58000}:5173"
+    environment:
+      VITE_BACKEND_PROXY: http://backend:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  ollama:
+    container_name: nuxtui-lab-ollama
+    image: ollama/ollama:${OLLAMA_VERSION:-latest}
+    ports:
+      - "${OLLAMA_PORT:-58434}:11434"
+    volumes:
+      - ${DATA_DIR:-../data}/ollama:/root/.ollama
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  ollama-init:
+    container_name: nuxtui-lab-ollama-init
+    image: ollama/ollama:${OLLAMA_VERSION:-latest}
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_MODELS: ${OLLAMA_MODELS:-codellama:latest deepseek-r1:latest gemma3:1b gemma3:4b gemma4:e2b gemma4:latest llama3.2:1b mistral-nemo:latest mistral:latest phi4-mini-reasoning:latest phi4-mini:latest phi4-reasoning:latest qwen3.8:latest}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -u
+        failed=""
+        installed="$$(ollama list 2>/dev/null | awk 'NR > 1 {print $$1}')"
+        for model in $${OLLAMA_MODELS}; do
+          if printf '%s\n' "$${installed}" | grep -Fxq "$${model}"; then
+            echo "Already installed: $${model}"
+            continue
+          fi
+          echo "Pulling $${model}..."
+          if ollama pull "$${model}"; then
+            echo "Installed $${model}"
+          else
+            echo "WARNING: failed to pull $${model}" >&2
+            failed="$${failed} $${model}"
+          fi
+        done
+        if [ -n "$${failed}" ]; then
+          echo "Ollama initialization completed with pull failures:$${failed}" >&2
+        else
+          echo "Ollama initialization complete."
+        fi
+        exit 0
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+
+  openwebui:
+    container_name: nuxtui-lab-openwebui
+    image: ghcr.io/open-webui/open-webui:${OPENWEBUI_VERSION:-main}
+    ports:
+      - "${OPENWEBUI_PORT:-58010}:8080"
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      WEBUI_NAME: Nuxt UI AI Lab
+    volumes:
+      - ${DATA_DIR:-../data}/openwebui:/app/backend/data
+    depends_on:
+      ollama:
+        condition: service_healthy
+      ollama-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  librechat:
+    container_name: nuxtui-lab-librechat
+    image: ghcr.io/danny-avila/librechat:${LIBRECHAT_VERSION:-v0.8.7}
+    ports:
+      - "${LIBRECHAT_PORT:-58020}:3080"
+    environment:
+      HOST: 0.0.0.0
+      ALLOW_REGISTRATION: "true"
+      PORT: 3080
+      MONGO_URI: mongodb://librechat-mongodb:27017/LibreChat
+      CONFIG_PATH: /app/librechat.yaml
+      CREDS_KEY: ${LIBRECHAT_CREDS_KEY:-change-me-32-byte-development-key}
+      CREDS_IV: ${LIBRECHAT_CREDS_IV:-change-me-16-byte}
+      JWT_SECRET: ${LIBRECHAT_JWT_SECRET:-change-me-jwt-secret}
+      JWT_REFRESH_SECRET: ${LIBRECHAT_JWT_REFRESH_SECRET:-change-me-refresh-secret}
+    volumes:
+      - ./librechat/librechat.yaml:/app/librechat.yaml:ro
+      - ${DATA_DIR:-../data}/librechat/images:/app/client/public/images
+      - ${DATA_DIR:-../data}/librechat/uploads:/app/uploads
+      - ${DATA_DIR:-../data}/librechat/logs:/app/logs
+    depends_on:
+      librechat-mongodb:
+        condition: service_started
+      ollama:
+        condition: service_healthy
+      ollama-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  librechat-mongodb:
+    container_name: nuxtui-lab-librechat-mongodb
+    image: mongo:${MONGO_VERSION:-8.0.20}
+    ports:
+      - "127.0.0.1:${MONGO_PORT:-58200}:27017"
+    command: mongod --noauth
+    volumes:
+      - ${DATA_DIR:-../data}/mongodb:/data/db
+    restart: unless-stopped
+

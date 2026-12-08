@@ -1,0 +1,979 @@
+[
+  {
+    "id": "data",
+    "title": "Data",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Data.",
+    "docs_anchor": "#data",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/data.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "803a982bdad5ca7938c789b3d37bef42f0a744c540a892ce6aa25dc3350b34c2"
+  },
+  {
+    "id": "type",
+    "title": "Type",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Type.",
+    "docs_anchor": "#type",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nitems:\n  type:\n    - line\n    - area\n    - bar\n    - donut\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  type: donut\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "type": "donut",
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/type.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"type\": \"donut\",\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3a46a96afb8d37de35f50bc67f2b5f6746b83bff8d2eb7ce782e40cfbf222669"
+  },
+  {
+    "id": "stacked",
+    "title": "Stacked",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Stacked.",
+    "docs_anchor": "#stacked",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  type: bar\n  stacked: true\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "type": "bar",
+      "stacked": true,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/stacked.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"type\": \"bar\",\n  \"stacked\": true,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f2a6bf620c38ff6a9610820d0a2f6e26d4452c4b7b950033e8ebebf4cea1937e"
+  },
+  {
+    "id": "curve",
+    "title": "Curve",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Curve.",
+    "docs_anchor": "#curve",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nitems:\n  curve:\n    - linear\n    - monotone\n    - step\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  type: line\n  curve: monotone\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "type": "line",
+      "curve": "monotone",
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/curve.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"type\": \"line\",\n  \"curve\": \"monotone\",\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "545f3ff65ee624976978fc03772ae28e928331c2206ca7a9f3cd2e74358f4ceb"
+  },
+  {
+    "id": "colors",
+    "title": "Colors",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Colors.",
+    "docs_anchor": "#colors",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\n  - colors\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  colors:\n    - success\n    - '#8b5cf6'\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "colors": [
+        "success",
+        "#8b5cf6"
+      ],
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/colors.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"colors\": [\"success\",\"#8b5cf6\"],\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "555fd17b32be14405281a42b1f586e2d8f6381f21491d5b7b8842c19c7c3cf3b"
+  },
+  {
+    "id": "points",
+    "title": "Points",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Points.",
+    "docs_anchor": "#points",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  points: true\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "points": true,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/points.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"points\": true,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0ede76f94ba199f564547380f6b39484d9d986b99f4603a8ab23518f415cddb5"
+  },
+  {
+    "id": "grid",
+    "title": "Grid",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Grid.",
+    "docs_anchor": "#grid",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  grid: false\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "grid": false,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/grid.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"grid\": false,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c41329c8ab63db9b99114eaa0c516a32573ceb8b94fc767d83c0991c65d82870"
+  },
+  {
+    "id": "axis",
+    "title": "Axis",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Axis.",
+    "docs_anchor": "#axis",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  xAxis: false\n  yAxis: false\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "xAxis": false,
+      "yAxis": false,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/axis.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"xAxis\": false,\n  \"yAxis\": false,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b0396fb4067ea8f01e2aa1768df89177a6270f5606d9c38947a7c0ccfe3d56d4"
+  },
+  {
+    "id": "axis-labels",
+    "title": "Axis labels",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Axis labels.",
+    "docs_anchor": "#axis-labels",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  xLabel: Month\n  yLabel: Visitors\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "xLabel": "Month",
+      "yLabel": "Visitors",
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/axis-labels.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"xLabel\": \"Month\",\n  \"yLabel\": \"Visitors\",\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "dfe6f5b743a4375cfa6f02e2f51f3453f6a3805d79fd53466d489fd77aab1589"
+  },
+  {
+    "id": "legend",
+    "title": "Legend",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Legend.",
+    "docs_anchor": "#legend",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  legend: false\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "legend": false,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/legend.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"legend\": false,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "40fc579721eedde4b1a01ba456d58adda615a2f422b78581d7d5e67e456a3db6"
+  },
+  {
+    "id": "tooltip",
+    "title": "Tooltip",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Tooltip.",
+    "docs_anchor": "#tooltip",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nitems:\n  tooltip:\n    - true\n    - false\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  tooltip: false\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "tooltip": false,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/tooltip.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"tooltip\": false,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "16cb6f32e4d6ce3a0bfb622679b72ed536cb8fb5a95a02c9696ef4127282964b"
+  },
+  {
+    "id": "thickness",
+    "title": "Thickness",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Thickness.",
+    "docs_anchor": "#thickness",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nhide:\n  - aspectRatio\n  - initialWidth\nprops:\n  aspectRatio: 2.77\n  initialWidth: 832\n  type: donut\n  thickness: 12\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "aspectRatio": 2.77,
+      "initialWidth": 832,
+      "type": "donut",
+      "thickness": 12,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/thickness.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"aspectRatio\": 2.77,\n  \"initialWidth\": 832,\n  \"type\": \"donut\",\n  \"thickness\": 12,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "50e3605fcc37dc38b6d6e99e2fa3bbf9642d1fe3208db561bc6a88ebd7677228"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - data\n  - index\n  - categories\nexternal:\n  - data\nexternalTypes:\n  - ChartData[]\nprops:\n  height: 200\n  data:\n    - month: January\n      desktop: 186\n      mobile: 80\n    - month: February\n      desktop: 305\n      mobile: 200\n    - month: March\n      desktop: 237\n      mobile: 120\n    - month: April\n      desktop: 73\n      mobile: 190\n    - month: May\n      desktop: 209\n      mobile: 130\n    - month: June\n      desktop: 214\n      mobile: 140\n  index: month\n  categories:\n    - key: desktop\n      label: Desktop\n    - key: mobile\n      label: Mobile\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "height": 200,
+      "data": [
+        {
+          "month": "January",
+          "desktop": 186,
+          "mobile": 80
+        },
+        {
+          "month": "February",
+          "desktop": 305,
+          "mobile": 200
+        },
+        {
+          "month": "March",
+          "desktop": 237,
+          "mobile": 120
+        },
+        {
+          "month": "April",
+          "desktop": 73,
+          "mobile": 190
+        },
+        {
+          "month": "May",
+          "desktop": 209,
+          "mobile": 130
+        },
+        {
+          "month": "June",
+          "desktop": 214,
+          "mobile": 140
+        }
+      ],
+      "index": "month",
+      "categories": [
+        {
+          "key": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "key": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chart/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"height\": 200,\n  \"data\": [{\"month\":\"January\",\"desktop\":186,\"mobile\":80},{\"month\":\"February\",\"desktop\":305,\"mobile\":200},{\"month\":\"March\",\"desktop\":237,\"mobile\":120},{\"month\":\"April\",\"desktop\":73,\"mobile\":190},{\"month\":\"May\",\"desktop\":209,\"mobile\":130},{\"month\":\"June\",\"desktop\":214,\"mobile\":140}],\n  \"index\": \"month\",\n  \"categories\": [{\"key\":\"desktop\",\"label\":\"Desktop\"},{\"key\":\"mobile\",\"label\":\"Mobile\"}]\n})\n</script>\n\n<template>\n  <UChart v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0da600240c606c5dd0a911f8ea4acf87d17f38d5a9c44b3e81df702dcee28601"
+  },
+  {
+    "id": "format",
+    "title": "With formatted values",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With formatted values.",
+    "docs_anchor": "#with-formatted-values",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chart/ChartFormatExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chart/ChartFormatExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst data = [\n  { month: 'January', revenue: 18600 },\n  { month: 'February', revenue: 30500 },\n  { month: 'March', revenue: 23700 },\n  { month: 'April', revenue: 27300 },\n  { month: 'May', revenue: 20900 },\n  { month: 'June', revenue: 31400 }\n]\n\nconst currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact' })\n</script>\n\n<template>\n  <UChart\n    type=\"bar\"\n    :data=\"data\"\n    index=\"month\"\n    :categories=\"[{ key: 'revenue', label: 'Revenue' }]\"\n    :format=\"value => currency.format(value)\"\n    aria-label=\"Monthly revenue\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "chart-format-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chart/format.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "9fce9de22a61881ecc69f3f0cb9bdbc13a03a978485cad74b69ef75b47467c89",
+    "generated_sha256": "0b7ff14afb8ed2810146b850d832efd99601f036f8669492b548408d563e16ef",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "definition",
+    "title": "With a chart definition",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With a chart definition.",
+    "docs_anchor": "#with-a-chart-definition",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chart/ChartDefinitionExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chart/ChartDefinitionExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { defineChart, lineY, ruleY } from '@tanstack/charts'\nimport { scaleLinear } from '@tanstack/charts/scales/linear'\nimport { scalePoint } from '@tanstack/charts/scales/point'\n\nconst data = [\n  { month: 'January', revenue: 186 },\n  { month: 'February', revenue: 305 },\n  { month: 'March', revenue: 237 },\n  { month: 'April', revenue: 273 },\n  { month: 'May', revenue: 209 },\n  { month: 'June', revenue: 314 }\n]\n\nconst definition = defineChart({\n  marks: [\n    ruleY([250], { stroke: 'var(--ui-error)', strokeDasharray: '4 4' }),\n    lineY(data, { x: 'month', y: 'revenue', stroke: 'var(--ui-primary)', strokeWidth: 2, points: true })\n  ],\n  scales: {\n    x: { scale: () => scalePoint<string>().padding(0.2) },\n    y: { scale: scaleLinear, nice: true, grid: true, axis: { label: 'Revenue' } }\n  }\n})\n</script>\n\n<template>\n  <UChart :definition=\"definition\" aria-label=\"Revenue against target\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "chart-definition-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chart/definition.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "1c3be507f6047a74002fef29c592618b1b80cf49247596519e2765e4eaf6fdc6",
+    "generated_sha256": "cf83c4be27e3fcc2225f9944db14f967043f0733d12a874cb3766bd7488a052a",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "center-slot",
+    "title": "With center slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With center slot.",
+    "docs_anchor": "#with-center-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chart/ChartCenterSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chart/ChartCenterSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst data = [\n  { browser: 'Chrome', visitors: 275 },\n  { browser: 'Safari', visitors: 200 },\n  { browser: 'Firefox', visitors: 187 },\n  { browser: 'Edge', visitors: 173 }\n]\n</script>\n\n<template>\n  <UChart\n    type=\"donut\"\n    :data=\"data\"\n    index=\"browser\"\n    :categories=\"['visitors']\"\n    legend\n    aria-label=\"Visitors by browser\"\n  >\n    <template #center>\n      <span class=\"text-2xl font-semibold text-highlighted\">835</span>\n      <span class=\"text-xs text-muted\">Visitors</span>\n    </template>\n  </UChart>\n</template>",
+    "directive": "component-example",
+    "official_example": "chart-center-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chart/center-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "34088fd38d7b76f5c30e1a6d0ad4b99c88d7b74c3a68de5176c4aa886d5cc225",
+    "generated_sha256": "97b4b8afbe53907a748e4e6aa9deeed8ddb19be8df0475c5f4558de6bb919471",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "tooltip-slot",
+    "title": "With tooltip slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With tooltip slot.",
+    "docs_anchor": "#with-tooltip-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chart/ChartTooltipSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chart/ChartTooltipSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst data = [\n  { month: 'January', revenue: 18600, expenses: 12400 },\n  { month: 'February', revenue: 30500, expenses: 21800 },\n  { month: 'March', revenue: 23700, expenses: 25100 },\n  { month: 'April', revenue: 27300, expenses: 19600 },\n  { month: 'May', revenue: 20900, expenses: 22300 },\n  { month: 'June', revenue: 31400, expenses: 20700 }\n]\n\nconst currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })\n\nfunction profit(month?: string) {\n  const row = data.find(row => row.month === month)\n\n  return row ? row.revenue - row.expenses : 0\n}\n</script>\n\n<template>\n  <UChart\n    type=\"bar\"\n    :data=\"data\"\n    index=\"month\"\n    :categories=\"[{ key: 'revenue', label: 'Revenue', color: 'success' }, { key: 'expenses', label: 'Expenses', color: 'error' }]\"\n    :format=\"value => currency.format(value)\"\n    aria-label=\"Revenue and expenses\"\n  >\n    <template #tooltip=\"{ title, rows }\">\n      <p class=\"font-medium text-highlighted\">\n        {{ title }}\n      </p>\n\n      <div v-for=\"row in rows\" :key=\"row.label\" class=\"flex items-center gap-2\">\n        <span class=\"size-2 rounded-full\" :style=\"{ backgroundColor: row.color }\" />\n        <span class=\"text-muted\">{{ row.label }}</span>\n        <span class=\"ms-auto ps-4 tabular-nums\">{{ row.value }}</span>\n      </div>\n\n      <USeparator class=\"my-1\" />\n\n      <div class=\"flex items-center gap-2\">\n        <span class=\"text-muted\">Profit</span>\n        <UBadge\n          :color=\"profit(title) >= 0 ? 'success' : 'error'\"\n          :label=\"currency.format(profit(title))\"\n          variant=\"subtle\"\n          size=\"sm\"\n          class=\"ms-auto tabular-nums\"\n        />\n      </div>\n    </template>\n  </UChart>\n</template>",
+    "directive": "component-example",
+    "official_example": "chart-tooltip-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chart/tooltip-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "4b5119dacd9478d47f5b99e9fd919e0871c4e5982b8d85ccd2aa6cd4c98539b3",
+    "generated_sha256": "a5d813468bf52edaf15f5678345c940ff15c38fb385226eda9b509a040487779",
+    "sync_source": "github-archive"
+  }
+]

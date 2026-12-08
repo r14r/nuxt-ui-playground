@@ -1,0 +1,239 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e5e6daeef4060dba007455563737719915d624a0746788293194a51d08538c08"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e5e6daeef4060dba007455563737719915d624a0746788293194a51d08538c08"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  color: neutral\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "dc8d94d9cb22faad7a9335e801b899e9d9cf25cffee91cb46f1258226d8a3fb3"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  size: xl\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b9e2e5a489bd4c82f2ea8cc7f6ae85811f48bb582dccd80a45f192ed078a4fbf"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  orientation: vertical\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "edc8e1ac11ffc1c2d73efa2ce3107a9bf76b270700cc5a5e4aa6170fdc81882d"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - StepperItem[]\nprops:\n  disabled: true\n  items:\n    - title: 'Address'\n      description: 'Add your address here'\n      icon: 'i-lucide-house'\n    - title: 'Shipping'\n      description: 'Set your preferred shipping method'\n      icon: 'i-lucide-truck'\n    - title: 'Checkout'\n      description: 'Confirm your order'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "items": [
+        {
+          "title": "Address",
+          "description": "Add your address here",
+          "icon": "i-lucide-house"
+        },
+        {
+          "title": "Shipping",
+          "description": "Set your preferred shipping method",
+          "icon": "i-lucide-truck"
+        },
+        {
+          "title": "Checkout",
+          "description": "Confirm your order"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "stepper/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"items\": [{\"title\":\"Address\",\"description\":\"Add your address here\",\"icon\":\"i-lucide-house\"},{\"title\":\"Shipping\",\"description\":\"Set your preferred shipping method\",\"icon\":\"i-lucide-truck\"},{\"title\":\"Checkout\",\"description\":\"Confirm your order\"}]\n})\n</script>\n\n<template>\n  <UStepper v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "36522db7104a783fb13b1c981981593a835af771c9654b38cda514e5215af000"
+  }
+]

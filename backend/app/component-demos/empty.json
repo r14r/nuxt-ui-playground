@@ -1,0 +1,279 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  title: No projects found\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "No projects found"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"No projects found\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e2e82353061d86365f67c11edc7e1c583651c36b20765fb1cc75c7cf3c60f225"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\nprops:\n  title: No projects found\n  description: It looks like you haven't added any projects. Create one to get started.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "No projects found",
+      "description": "It looks like you haven't added any projects. Create one to get started."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"No projects found\",\n  \"description\": \"It looks like you haven't added any projects. Create one to get started.\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c92f9e21d1e7f3eba93474458338562d73c47c0e370050a9347a18170e809374"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - description\nprops:\n  icon: i-lucide-file\n  title: No projects found\n  description: It looks like you haven't added any projects. Create one to get started.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-file",
+      "title": "No projects found",
+      "description": "It looks like you haven't added any projects. Create one to get started."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-file\",\n  \"title\": \"No projects found\",\n  \"description\": \"It looks like you haven't added any projects. Create one to get started.\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "754ce122f759b2b30c63298f75755a36c695b0c176336f5ce04124b9a7aeba34"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\nprops:\n  avatar.src: 'https://github.com/nuxt.png'\n  title: No projects found\n  description: It looks like you haven't added any projects. Create one to get started.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "avatar.src": "https://github.com/nuxt.png",
+      "title": "No projects found",
+      "description": "It looks like you haven't added any projects. Create one to get started."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/avatar.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"avatar.src\": \"https://github.com/nuxt.png\",\n  \"title\": \"No projects found\",\n  \"description\": \"It looks like you haven't added any projects. Create one to get started.\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "81fceba4131a40e2b1d80585cbe58bfa33d4a2687e7fe06ba0728f40763753f5"
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading.",
+    "docs_anchor": "#loading",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\nprops:\n  icon: i-lucide-file\n  loading: true\n  title: Loading projects\n  description: Please wait while we fetch your projects.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-file",
+      "loading": true,
+      "title": "Loading projects",
+      "description": "Please wait while we fetch your projects."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/loading.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-file\",\n  \"loading\": true,\n  \"title\": \"Loading projects\",\n  \"description\": \"Please wait while we fetch your projects.\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7cdd574c62a3edd973907c162a91f658e13a2af88d6745b267d753bdf51545af"
+  },
+  {
+    "id": "loading-icon",
+    "title": "Loading Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading Icon.",
+    "docs_anchor": "#loading-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\n  - loading\nprops:\n  icon: i-lucide-file\n  loading: true\n  loadingIcon: 'i-lucide-loader'\n  title: Loading projects\n  description: Please wait while we fetch your projects.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-file",
+      "loading": true,
+      "loadingIcon": "i-lucide-loader",
+      "title": "Loading projects",
+      "description": "Please wait while we fetch your projects."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/loading-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-file\",\n  \"loading\": true,\n  \"loadingIcon\": \"i-lucide-loader\",\n  \"title\": \"Loading projects\",\n  \"description\": \"Please wait while we fetch your projects.\"\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1ffc4bdaa7b4783f1d3755a43313eb77a517d472356fc3a33c64ea6522b5a913"
+  },
+  {
+    "id": "actions",
+    "title": "Actions",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Actions.",
+    "docs_anchor": "#actions",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\n  - actions\nprops:\n  icon: i-lucide-file\n  title: No projects found\n  description: It looks like you haven't added any projects. Create one to get started.\n  actions:\n    - icon: i-lucide-plus\n      label: Create new\n    - icon: i-lucide-refresh-cw\n      label: Refresh\n      color: neutral\n      variant: subtle\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-file",
+      "title": "No projects found",
+      "description": "It looks like you haven't added any projects. Create one to get started.",
+      "actions": [
+        {
+          "icon": "i-lucide-plus",
+          "label": "Create new"
+        },
+        {
+          "icon": "i-lucide-refresh-cw",
+          "label": "Refresh",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/actions.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-file\",\n  \"title\": \"No projects found\",\n  \"description\": \"It looks like you haven't added any projects. Create one to get started.\",\n  \"actions\": [{\"icon\":\"i-lucide-plus\",\"label\":\"Create new\"},{\"icon\":\"i-lucide-refresh-cw\",\"label\":\"Refresh\",\"color\":\"neutral\",\"variant\":\"subtle\"}]\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f469eca7ff42793b9ecd923fbb01c67c14d9e42e878896d8df8cc5a1faabe3c1"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\n  - actions\nprops:\n  variant: naked\n  icon: i-lucide-bell\n  title: No notifications\n  description: You're all caught up. New notifications will appear here.\n  actions:\n    - icon: i-lucide-refresh-cw\n      label: Refresh\n      color: neutral\n      variant: subtle\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "naked",
+      "icon": "i-lucide-bell",
+      "title": "No notifications",
+      "description": "You're all caught up. New notifications will appear here.",
+      "actions": [
+        {
+          "icon": "i-lucide-refresh-cw",
+          "label": "Refresh",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"naked\",\n  \"icon\": \"i-lucide-bell\",\n  \"title\": \"No notifications\",\n  \"description\": \"You're all caught up. New notifications will appear here.\",\n  \"actions\": [{\"icon\":\"i-lucide-refresh-cw\",\"label\":\"Refresh\",\"color\":\"neutral\",\"variant\":\"subtle\"}]\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3d11774afef6a888fcb86c04d07b44441c7c66eed6cae8b50838a47c6f7258d1"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - icon\n  - title\n  - description\n  - actions\nprops:\n  size: xl\n  icon: i-lucide-bell\n  title: No notifications\n  description: You're all caught up. New notifications will appear here.\n  actions:\n    - icon: i-lucide-refresh-cw\n      label: Refresh\n      color: neutral\n      variant: subtle\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "icon": "i-lucide-bell",
+      "title": "No notifications",
+      "description": "You're all caught up. New notifications will appear here.",
+      "actions": [
+        {
+          "icon": "i-lucide-refresh-cw",
+          "label": "Refresh",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "empty/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"icon\": \"i-lucide-bell\",\n  \"title\": \"No notifications\",\n  \"description\": \"You're all caught up. New notifications will appear here.\",\n  \"actions\": [{\"icon\":\"i-lucide-refresh-cw\",\"label\":\"Refresh\",\"color\":\"neutral\",\"variant\":\"subtle\"}]\n})\n</script>\n\n<template>\n  <UEmpty v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "37562052213d45d354a0fc6031784f522f3787377174b9c5b961d9fec33c4d23"
+  },
+  {
+    "id": "slots",
+    "title": "With slots",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With slots.",
+    "docs_anchor": "#with-slots",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/empty/EmptySlotsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/empty/EmptySlotsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { UserProps } from '@nuxt/ui'\n\nconst members: UserProps[] = [\n  {\n    name: 'Daniel Roe',\n    description: 'danielroe',\n    to: 'https://github.com/danielroe',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/danielroe.png',\n      alt: 'danielroe',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Pooya Parsa',\n    description: 'pi0',\n    to: 'https://github.com/pi0',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/pi0.png',\n      alt: 'pi0',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'S\u00e9bastien Chopin',\n    description: 'atinux',\n    to: 'https://github.com/atinux',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      alt: 'atinux',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Benjamin Canac',\n    description: 'benjamincanac',\n    to: 'https://github.com/benjamincanac',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      alt: 'benjamincanac',\n      loading: 'lazy' as const\n    }\n  }\n]\n</script>\n\n<template>\n  <UEmpty\n    title=\"No team members\"\n    description=\"Invite your team to collaborate on this project.\"\n    variant=\"naked\"\n    :actions=\"[{\n      label: 'Invite members',\n      icon: 'i-lucide-user-plus',\n      color: 'neutral'\n    }]\"\n  >\n    <template #leading>\n      <UAvatarGroup size=\"xl\">\n        <UAvatar src=\"https://github.com/nuxt.png\" alt=\"Nuxt\" loading=\"lazy\" />\n        <UAvatar src=\"https://github.com/unjs.png\" alt=\"Unjs\" loading=\"lazy\" />\n      </UAvatarGroup>\n    </template>\n\n    <template #footer>\n      <USeparator class=\"my-4\" />\n\n      <div class=\"grid grid-cols-2 gap-4\">\n        <UPageCard\n          v-for=\"(member, index) in members\"\n          :key=\"index\"\n          :to=\"member.to\"\n          :ui=\"{ container: 'sm:p-4' }\"\n        >\n          <UUser\n            :avatar=\"member.avatar\"\n            :name=\"member.name\"\n            :description=\"member.description\"\n            :ui=\"{ name: 'truncate' }\"\n          />\n        </UPageCard>\n      </div>\n    </template>\n  </UEmpty>\n</template>",
+    "directive": "component-example",
+    "official_example": "empty-slots-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "empty/slots.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "e17a1a418ae82a1d7e8a6a7a6b5851d01b0863a97b071ae6fdb2e5a4b4fb87c0",
+    "generated_sha256": "760303caba6feee2f302e2b033bc58e4e4682dfa56eb37f58cba9b7086c9ed98",
+    "sync_source": "github-archive"
+  }
+]

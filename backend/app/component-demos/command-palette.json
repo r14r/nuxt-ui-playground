@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - modelValue\n  - class\nexternal:\n  - groups\n  - modelValue\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  modelValue: {}\n  autofocus: false\n  groups:\n    - id: 'users'\n      label: 'Users'\n      items:\n        - label: 'Benjamin Canac'\n          suffix: 'benjamincanac'\n          avatar:\n            src: 'https://github.com/benjamincanac.png'\n            loading: lazy\n        - label: 'Hugo Richard'\n          suffix: 'HugoRCD'\n          avatar:\n            src: 'https://github.com/HugoRCD.png'\n            loading: lazy\n        - label: 'S\u00e9bastien Chopin'\n          suffix: 'atinux'\n          avatar:\n            src: 'https://github.com/atinux.png'\n            loading: lazy\n        - label: 'Romain Hamel'\n          suffix: 'romhml'\n          avatar:\n            src: 'https://github.com/romhml.png'\n            loading: lazy\n        - label: 'Sandro Circi'\n          suffix: 'sandros94'\n          avatar:\n            src: 'https://github.com/sandros94.png'\n            loading: lazy\n        - label: 'Jakub Mich\u00e1lek'\n          suffix: 'J-Michalek'\n          avatar:\n            src: 'https://github.com/J-Michalek.png'\n            loading: lazy\n        - label: 'Alex'\n          suffix: 'hywax'\n          avatar:\n            src: 'https://github.com/hywax.png'\n            loading: lazy\n        - label: 'Maxime Pauvert'\n          suffix: 'maximepvrt'\n          avatar:\n            src: 'https://github.com/maximepvrt.png'\n            loading: lazy\n  class: 'flex-1 h-80'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": {},
+      "autofocus": false,
+      "groups": [
+        {
+          "id": "users",
+          "label": "Users",
+          "items": [
+            {
+              "label": "Benjamin Canac",
+              "suffix": "benjamincanac",
+              "avatar": {
+                "src": "https://github.com/benjamincanac.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Hugo Richard",
+              "suffix": "HugoRCD",
+              "avatar": {
+                "src": "https://github.com/HugoRCD.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "S\u00e9bastien Chopin",
+              "suffix": "atinux",
+              "avatar": {
+                "src": "https://github.com/atinux.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Romain Hamel",
+              "suffix": "romhml",
+              "avatar": {
+                "src": "https://github.com/romhml.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Sandro Circi",
+              "suffix": "sandros94",
+              "avatar": {
+                "src": "https://github.com/sandros94.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Jakub Mich\u00e1lek",
+              "suffix": "J-Michalek",
+              "avatar": {
+                "src": "https://github.com/J-Michalek.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Alex",
+              "suffix": "hywax",
+              "avatar": {
+                "src": "https://github.com/hywax.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Maxime Pauvert",
+              "suffix": "maximepvrt",
+              "avatar": {
+                "src": "https://github.com/maximepvrt.png",
+                "loading": "lazy"
+              }
+            }
+          ]
+        }
+      ],
+      "class": "flex-1 h-80"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": {},\n  \"autofocus\": false,\n  \"groups\": [{\"id\":\"users\",\"label\":\"Users\",\"items\":[{\"label\":\"Benjamin Canac\",\"suffix\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}},{\"label\":\"Hugo Richard\",\"suffix\":\"HugoRCD\",\"avatar\":{\"src\":\"https://github.com/HugoRCD.png\",\"loading\":\"lazy\"}},{\"label\":\"S\u00e9bastien Chopin\",\"suffix\":\"atinux\",\"avatar\":{\"src\":\"https://github.com/atinux.png\",\"loading\":\"lazy\"}},{\"label\":\"Romain Hamel\",\"suffix\":\"romhml\",\"avatar\":{\"src\":\"https://github.com/romhml.png\",\"loading\":\"lazy\"}},{\"label\":\"Sandro Circi\",\"suffix\":\"sandros94\",\"avatar\":{\"src\":\"https://github.com/sandros94.png\",\"loading\":\"lazy\"}},{\"label\":\"Jakub Mich\u00e1lek\",\"suffix\":\"J-Michalek\",\"avatar\":{\"src\":\"https://github.com/J-Michalek.png\",\"loading\":\"lazy\"}},{\"label\":\"Alex\",\"suffix\":\"hywax\",\"avatar\":{\"src\":\"https://github.com/hywax.png\",\"loading\":\"lazy\"}},{\"label\":\"Maxime Pauvert\",\"suffix\":\"maximepvrt\",\"avatar\":{\"src\":\"https://github.com/maximepvrt.png\",\"loading\":\"lazy\"}}]}],\n  \"class\": \"flex-1 h-80\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a7266aabaad5a49b4bb5f7833d93b849d9561e3690363eb70a83ec3dc700bc72"
+  },
+  {
+    "id": "groups",
+    "title": "Groups",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Groups.",
+    "docs_anchor": "#groups",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - modelValue\n  - class\nexternal:\n  - groups\n  - modelValue\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  modelValue: {}\n  autofocus: false\n  groups:\n    - id: 'users'\n      label: 'Users'\n      items:\n        - label: 'Benjamin Canac'\n          suffix: 'benjamincanac'\n          avatar:\n            src: 'https://github.com/benjamincanac.png'\n            loading: lazy\n        - label: 'Hugo Richard'\n          suffix: 'HugoRCD'\n          avatar:\n            src: 'https://github.com/HugoRCD.png'\n            loading: lazy\n        - label: 'S\u00e9bastien Chopin'\n          suffix: 'atinux'\n          avatar:\n            src: 'https://github.com/atinux.png'\n            loading: lazy\n        - label: 'Romain Hamel'\n          suffix: 'romhml'\n          avatar:\n            src: 'https://github.com/romhml.png'\n            loading: lazy\n        - label: 'Sandro Circi'\n          suffix: 'sandros94'\n          avatar:\n            src: 'https://github.com/sandros94.png'\n            loading: lazy\n        - label: 'Jakub Mich\u00e1lek'\n          suffix: 'J-Michalek'\n          avatar:\n            src: 'https://github.com/J-Michalek.png'\n            loading: lazy\n        - label: 'Alex'\n          suffix: 'hywax'\n          avatar:\n            src: 'https://github.com/hywax.png'\n            loading: lazy\n        - label: 'Maxime Pauvert'\n          suffix: 'maximepvrt'\n          avatar:\n            src: 'https://github.com/maximepvrt.png'\n            loading: lazy\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": {},
+      "autofocus": false,
+      "groups": [
+        {
+          "id": "users",
+          "label": "Users",
+          "items": [
+            {
+              "label": "Benjamin Canac",
+              "suffix": "benjamincanac",
+              "avatar": {
+                "src": "https://github.com/benjamincanac.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Hugo Richard",
+              "suffix": "HugoRCD",
+              "avatar": {
+                "src": "https://github.com/HugoRCD.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "S\u00e9bastien Chopin",
+              "suffix": "atinux",
+              "avatar": {
+                "src": "https://github.com/atinux.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Romain Hamel",
+              "suffix": "romhml",
+              "avatar": {
+                "src": "https://github.com/romhml.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Sandro Circi",
+              "suffix": "sandros94",
+              "avatar": {
+                "src": "https://github.com/sandros94.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Jakub Mich\u00e1lek",
+              "suffix": "J-Michalek",
+              "avatar": {
+                "src": "https://github.com/J-Michalek.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Alex",
+              "suffix": "hywax",
+              "avatar": {
+                "src": "https://github.com/hywax.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Maxime Pauvert",
+              "suffix": "maximepvrt",
+              "avatar": {
+                "src": "https://github.com/maximepvrt.png",
+                "loading": "lazy"
+              }
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/groups.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": {},\n  \"autofocus\": false,\n  \"groups\": [{\"id\":\"users\",\"label\":\"Users\",\"items\":[{\"label\":\"Benjamin Canac\",\"suffix\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}},{\"label\":\"Hugo Richard\",\"suffix\":\"HugoRCD\",\"avatar\":{\"src\":\"https://github.com/HugoRCD.png\",\"loading\":\"lazy\"}},{\"label\":\"S\u00e9bastien Chopin\",\"suffix\":\"atinux\",\"avatar\":{\"src\":\"https://github.com/atinux.png\",\"loading\":\"lazy\"}},{\"label\":\"Romain Hamel\",\"suffix\":\"romhml\",\"avatar\":{\"src\":\"https://github.com/romhml.png\",\"loading\":\"lazy\"}},{\"label\":\"Sandro Circi\",\"suffix\":\"sandros94\",\"avatar\":{\"src\":\"https://github.com/sandros94.png\",\"loading\":\"lazy\"}},{\"label\":\"Jakub Mich\u00e1lek\",\"suffix\":\"J-Michalek\",\"avatar\":{\"src\":\"https://github.com/J-Michalek.png\",\"loading\":\"lazy\"}},{\"label\":\"Alex\",\"suffix\":\"hywax\",\"avatar\":{\"src\":\"https://github.com/hywax.png\",\"loading\":\"lazy\"}},{\"label\":\"Maxime Pauvert\",\"suffix\":\"maximepvrt\",\"avatar\":{\"src\":\"https://github.com/maximepvrt.png\",\"loading\":\"lazy\"}}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2bd978cee5148025041711350b2eda03d599f8e1dc9365a61762b39141b633b1"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - modelValue\n  - multiple\n  - class\nexternal:\n  - groups\n  - modelValue\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  multiple: true\n  autofocus: false\n  modelValue: []\n  groups:\n    - id: 'users'\n      label: 'Users'\n      items:\n        - label: 'Benjamin Canac'\n          suffix: 'benjamincanac'\n          avatar:\n            src: 'https://github.com/benjamincanac.png'\n            loading: lazy\n        - label: 'Hugo Richard'\n          suffix: 'HugoRCD'\n          avatar:\n            src: 'https://github.com/HugoRCD.png'\n            loading: lazy\n        - label: 'S\u00e9bastien Chopin'\n          suffix: 'atinux'\n          avatar:\n            src: 'https://github.com/atinux.png'\n            loading: lazy\n        - label: 'Romain Hamel'\n          suffix: 'romhml'\n          avatar:\n            src: 'https://github.com/romhml.png'\n            loading: lazy\n        - label: 'Sandro Circi'\n          suffix: 'sandros94'\n          avatar:\n            src: 'https://github.com/sandros94.png'\n            loading: lazy\n        - label: 'Jakub Mich\u00e1lek'\n          suffix: 'J-Michalek'\n          avatar:\n            src: 'https://github.com/J-Michalek.png'\n            loading: lazy\n        - label: 'Alex'\n          suffix: 'hywax'\n          avatar:\n            src: 'https://github.com/hywax.png'\n            loading: lazy\n        - label: 'Maxime Pauvert'\n          suffix: 'maximepvrt'\n          avatar:\n            src: 'https://github.com/maximepvrt.png'\n            loading: lazy\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "multiple": true,
+      "autofocus": false,
+      "modelValue": [],
+      "groups": [
+        {
+          "id": "users",
+          "label": "Users",
+          "items": [
+            {
+              "label": "Benjamin Canac",
+              "suffix": "benjamincanac",
+              "avatar": {
+                "src": "https://github.com/benjamincanac.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Hugo Richard",
+              "suffix": "HugoRCD",
+              "avatar": {
+                "src": "https://github.com/HugoRCD.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "S\u00e9bastien Chopin",
+              "suffix": "atinux",
+              "avatar": {
+                "src": "https://github.com/atinux.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Romain Hamel",
+              "suffix": "romhml",
+              "avatar": {
+                "src": "https://github.com/romhml.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Sandro Circi",
+              "suffix": "sandros94",
+              "avatar": {
+                "src": "https://github.com/sandros94.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Jakub Mich\u00e1lek",
+              "suffix": "J-Michalek",
+              "avatar": {
+                "src": "https://github.com/J-Michalek.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Alex",
+              "suffix": "hywax",
+              "avatar": {
+                "src": "https://github.com/hywax.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Maxime Pauvert",
+              "suffix": "maximepvrt",
+              "avatar": {
+                "src": "https://github.com/maximepvrt.png",
+                "loading": "lazy"
+              }
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"multiple\": true,\n  \"autofocus\": false,\n  \"modelValue\": [],\n  \"groups\": [{\"id\":\"users\",\"label\":\"Users\",\"items\":[{\"label\":\"Benjamin Canac\",\"suffix\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}},{\"label\":\"Hugo Richard\",\"suffix\":\"HugoRCD\",\"avatar\":{\"src\":\"https://github.com/HugoRCD.png\",\"loading\":\"lazy\"}},{\"label\":\"S\u00e9bastien Chopin\",\"suffix\":\"atinux\",\"avatar\":{\"src\":\"https://github.com/atinux.png\",\"loading\":\"lazy\"}},{\"label\":\"Romain Hamel\",\"suffix\":\"romhml\",\"avatar\":{\"src\":\"https://github.com/romhml.png\",\"loading\":\"lazy\"}},{\"label\":\"Sandro Circi\",\"suffix\":\"sandros94\",\"avatar\":{\"src\":\"https://github.com/sandros94.png\",\"loading\":\"lazy\"}},{\"label\":\"Jakub Mich\u00e1lek\",\"suffix\":\"J-Michalek\",\"avatar\":{\"src\":\"https://github.com/J-Michalek.png\",\"loading\":\"lazy\"}},{\"label\":\"Alex\",\"suffix\":\"hywax\",\"avatar\":{\"src\":\"https://github.com/hywax.png\",\"loading\":\"lazy\"}},{\"label\":\"Maxime Pauvert\",\"suffix\":\"maximepvrt\",\"avatar\":{\"src\":\"https://github.com/maximepvrt.png\",\"loading\":\"lazy\"}}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "98d03ba70845502de713c9bc5a31da067318ebec447ff53bb8e80bc51330e8c7"
+  },
+  {
+    "id": "placeholder",
+    "title": "Placeholder",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Placeholder.",
+    "docs_anchor": "#placeholder",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  placeholder: 'Search an app...'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "placeholder": "Search an app...",
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/placeholder.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"placeholder\": \"Search an app...\",\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a9bd6bd0eea3fa8f9aa12bbd55183dd7d2bf64a3545a52d3a658a4eb8fb5d2fe"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  size: 'xl'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "size": "xl",
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"size\": \"xl\",\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1730278628563bf6476e8ec914ff59cd16f88bef11e8c724e840789a8dbdd2ec"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  icon: 'i-lucide-box'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "icon": "i-lucide-box",
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"icon\": \"i-lucide-box\",\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b1f0e2101fb26a7a17e33ff42ce771892dd4f806d33d2098af8dca1b50f62639"
+  },
+  {
+    "id": "selected-icon",
+    "title": "Selected Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Selected Icon.",
+    "docs_anchor": "#selected-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - modelValue\n  - multiple\n  - class\nexternal:\n  - groups\n  - modelValue\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  multiple: true\n  autofocus: false\n  modelValue:\n    - label: 'Benjamin Canac'\n      suffix: 'benjamincanac'\n      avatar:\n        src: 'https://github.com/benjamincanac.png'\n        loading: lazy\n  selectedIcon: 'i-lucide-circle-check'\n  groups:\n    - id: 'users'\n      label: 'Users'\n      items:\n        - label: 'Benjamin Canac'\n          suffix: 'benjamincanac'\n          avatar:\n            src: 'https://github.com/benjamincanac.png'\n            loading: lazy\n        - label: 'Hugo Richard'\n          suffix: 'HugoRCD'\n          avatar:\n            src: 'https://github.com/HugoRCD.png'\n            loading: lazy\n        - label: 'S\u00e9bastien Chopin'\n          suffix: 'atinux'\n          avatar:\n            src: 'https://github.com/atinux.png'\n            loading: lazy\n        - label: 'Romain Hamel'\n          suffix: 'romhml'\n          avatar:\n            src: 'https://github.com/romhml.png'\n            loading: lazy\n        - label: 'Sandro Circi'\n          suffix: 'sandros94'\n          avatar:\n            src: 'https://github.com/sandros94.png'\n            loading: lazy\n        - label: 'Jakub Mich\u00e1lek'\n          suffix: 'J-Michalek'\n          avatar:\n            src: 'https://github.com/J-Michalek.png'\n            loading: lazy\n        - label: 'Alex'\n          suffix: 'hywax'\n          avatar:\n            src: 'https://github.com/hywax.png'\n            loading: lazy\n        - label: 'Maxime Pauvert'\n          suffix: 'maximepvrt'\n          avatar:\n            src: 'https://github.com/maximepvrt.png'\n            loading: lazy\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "multiple": true,
+      "autofocus": false,
+      "modelValue": [
+        {
+          "label": "Benjamin Canac",
+          "suffix": "benjamincanac",
+          "avatar": {
+            "src": "https://github.com/benjamincanac.png",
+            "loading": "lazy"
+          }
+        }
+      ],
+      "selectedIcon": "i-lucide-circle-check",
+      "groups": [
+        {
+          "id": "users",
+          "label": "Users",
+          "items": [
+            {
+              "label": "Benjamin Canac",
+              "suffix": "benjamincanac",
+              "avatar": {
+                "src": "https://github.com/benjamincanac.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Hugo Richard",
+              "suffix": "HugoRCD",
+              "avatar": {
+                "src": "https://github.com/HugoRCD.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "S\u00e9bastien Chopin",
+              "suffix": "atinux",
+              "avatar": {
+                "src": "https://github.com/atinux.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Romain Hamel",
+              "suffix": "romhml",
+              "avatar": {
+                "src": "https://github.com/romhml.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Sandro Circi",
+              "suffix": "sandros94",
+              "avatar": {
+                "src": "https://github.com/sandros94.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Jakub Mich\u00e1lek",
+              "suffix": "J-Michalek",
+              "avatar": {
+                "src": "https://github.com/J-Michalek.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Alex",
+              "suffix": "hywax",
+              "avatar": {
+                "src": "https://github.com/hywax.png",
+                "loading": "lazy"
+              }
+            },
+            {
+              "label": "Maxime Pauvert",
+              "suffix": "maximepvrt",
+              "avatar": {
+                "src": "https://github.com/maximepvrt.png",
+                "loading": "lazy"
+              }
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/selected-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"multiple\": true,\n  \"autofocus\": false,\n  \"modelValue\": [{\"label\":\"Benjamin Canac\",\"suffix\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}}],\n  \"selectedIcon\": \"i-lucide-circle-check\",\n  \"groups\": [{\"id\":\"users\",\"label\":\"Users\",\"items\":[{\"label\":\"Benjamin Canac\",\"suffix\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}},{\"label\":\"Hugo Richard\",\"suffix\":\"HugoRCD\",\"avatar\":{\"src\":\"https://github.com/HugoRCD.png\",\"loading\":\"lazy\"}},{\"label\":\"S\u00e9bastien Chopin\",\"suffix\":\"atinux\",\"avatar\":{\"src\":\"https://github.com/atinux.png\",\"loading\":\"lazy\"}},{\"label\":\"Romain Hamel\",\"suffix\":\"romhml\",\"avatar\":{\"src\":\"https://github.com/romhml.png\",\"loading\":\"lazy\"}},{\"label\":\"Sandro Circi\",\"suffix\":\"sandros94\",\"avatar\":{\"src\":\"https://github.com/sandros94.png\",\"loading\":\"lazy\"}},{\"label\":\"Jakub Mich\u00e1lek\",\"suffix\":\"J-Michalek\",\"avatar\":{\"src\":\"https://github.com/J-Michalek.png\",\"loading\":\"lazy\"}},{\"label\":\"Alex\",\"suffix\":\"hywax\",\"avatar\":{\"src\":\"https://github.com/hywax.png\",\"loading\":\"lazy\"}},{\"label\":\"Maxime Pauvert\",\"suffix\":\"maximepvrt\",\"avatar\":{\"src\":\"https://github.com/maximepvrt.png\",\"loading\":\"lazy\"}}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6b7e5735276c1184ea3edadb944a2a333358a28fe30fe8eda16b11917ca06aa1"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - class\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  trailingIcon: 'i-lucide-arrow-right'\n  groups:\n    - id: 'actions'\n      items:\n        - label: 'Share'\n          icon: 'i-lucide-share'\n          children:\n            - label: 'Email'\n              icon: 'i-lucide-mail'\n            - label: 'Copy'\n              icon: 'i-lucide-copy'\n            - label: 'Link'\n              icon: 'i-lucide-link'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "trailingIcon": "i-lucide-arrow-right",
+      "groups": [
+        {
+          "id": "actions",
+          "items": [
+            {
+              "label": "Share",
+              "icon": "i-lucide-share",
+              "children": [
+                {
+                  "label": "Email",
+                  "icon": "i-lucide-mail"
+                },
+                {
+                  "label": "Copy",
+                  "icon": "i-lucide-copy"
+                },
+                {
+                  "label": "Link",
+                  "icon": "i-lucide-link"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"trailingIcon\": \"i-lucide-arrow-right\",\n  \"groups\": [{\"id\":\"actions\",\"items\":[{\"label\":\"Share\",\"icon\":\"i-lucide-share\",\"children\":[{\"label\":\"Email\",\"icon\":\"i-lucide-mail\"},{\"label\":\"Copy\",\"icon\":\"i-lucide-copy\"},{\"label\":\"Link\",\"icon\":\"i-lucide-link\"}]}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "62ad26aa19b2daf290cc2b14a7c9496edb253f80cd9b2aeea279d8a8426aeb23"
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading.",
+    "docs_anchor": "#loading",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  loading: true\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "loading": true,
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/loading.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"loading\": true,\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4fee2c6c604b5041175288ff385472202c104806ce6f30f1de882b475bea2147"
+  },
+  {
+    "id": "loading-icon",
+    "title": "Loading Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading Icon.",
+    "docs_anchor": "#loading-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  loading: true\n  loadingIcon: 'i-lucide-loader'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "loading": true,
+      "loadingIcon": "i-lucide-loader",
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/loading-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"loading\": true,\n  \"loadingIcon\": \"i-lucide-loader\",\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8fa19290f54b7120427fcd17b63e3d42162813c523fc8abf2e253492d6ae9b10"
+  },
+  {
+    "id": "close",
+    "title": "Close",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Close.",
+    "docs_anchor": "#close",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\n  - close\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  close: true\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "close": true,
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/close.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"close\": true,\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9176e28084b1c5e5d3879d8ecdb61c3a3a9435d1ea4c76328c22ed8ff252cffe"
+  },
+  {
+    "id": "close-2",
+    "title": "Close",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Close.",
+    "docs_anchor": "#close",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nhide:\n  - autofocus\nignore:\n  - close.color\n  - close.variant\n  - groups\n  - class\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  close:\n    color: primary\n    variant: outline\n    class: 'rounded-full'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "close": {
+        "color": "primary",
+        "variant": "outline",
+        "class": "rounded-full"
+      },
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/close-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"close\": {\"color\":\"primary\",\"variant\":\"outline\",\"class\":\"rounded-full\"},\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "112cbaf050f93a6c954dc9500c67328a96a3a7cb62ec21061bed9d3ac4642521"
+  },
+  {
+    "id": "close-icon",
+    "title": "Close Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Close Icon.",
+    "docs_anchor": "#close-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\n  - close\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  close: true\n  closeIcon: 'i-lucide-arrow-right'\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "close": true,
+      "closeIcon": "i-lucide-arrow-right",
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/close-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"close\": true,\n  \"closeIcon\": \"i-lucide-arrow-right\",\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6f819ac20caebc0d3f6f2b5d62e5fc4bbe6b11bb131dd8c1f1a28c8b26ef7f1e"
+  },
+  {
+    "id": "back",
+    "title": "Back",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Back.",
+    "docs_anchor": "#back",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nhide:\n  - autofocus\nignore:\n  - back.color\n  - groups\n  - class\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  back:\n    color: primary\n  groups:\n    - id: 'actions'\n      items:\n        - label: 'Share'\n          icon: 'i-lucide-share'\n          children:\n            - label: 'Email'\n              icon: 'i-lucide-mail'\n            - label: 'Copy'\n              icon: 'i-lucide-copy'\n            - label: 'Link'\n              icon: 'i-lucide-link'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "back": {
+        "color": "primary"
+      },
+      "groups": [
+        {
+          "id": "actions",
+          "items": [
+            {
+              "label": "Share",
+              "icon": "i-lucide-share",
+              "children": [
+                {
+                  "label": "Email",
+                  "icon": "i-lucide-mail"
+                },
+                {
+                  "label": "Copy",
+                  "icon": "i-lucide-copy"
+                },
+                {
+                  "label": "Link",
+                  "icon": "i-lucide-link"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/back.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"back\": {\"color\":\"primary\"},\n  \"groups\": [{\"id\":\"actions\",\"items\":[{\"label\":\"Share\",\"icon\":\"i-lucide-share\",\"children\":[{\"label\":\"Email\",\"icon\":\"i-lucide-mail\"},{\"label\":\"Copy\",\"icon\":\"i-lucide-copy\"},{\"label\":\"Link\",\"icon\":\"i-lucide-link\"}]}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9e036955598fa0ba0350f7ddb3354155ba1ee5500f7be97540887f814f0d3042"
+  },
+  {
+    "id": "back-icon",
+    "title": "Back Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Back Icon.",
+    "docs_anchor": "#back-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - class\n  - groups\n  - back\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  back: true\n  backIcon: 'i-lucide-house'\n  groups:\n    - id: 'actions'\n      items:\n        - label: 'Share'\n          icon: 'i-lucide-share'\n          children:\n            - label: 'Email'\n              icon: 'i-lucide-mail'\n            - label: 'Copy'\n              icon: 'i-lucide-copy'\n            - label: 'Link'\n              icon: 'i-lucide-link'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "back": true,
+      "backIcon": "i-lucide-house",
+      "groups": [
+        {
+          "id": "actions",
+          "items": [
+            {
+              "label": "Share",
+              "icon": "i-lucide-share",
+              "children": [
+                {
+                  "label": "Email",
+                  "icon": "i-lucide-mail"
+                },
+                {
+                  "label": "Copy",
+                  "icon": "i-lucide-copy"
+                },
+                {
+                  "label": "Link",
+                  "icon": "i-lucide-link"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/back-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"back\": true,\n  \"backIcon\": \"i-lucide-house\",\n  \"groups\": [{\"id\":\"actions\",\"items\":[{\"label\":\"Share\",\"icon\":\"i-lucide-share\",\"children\":[{\"label\":\"Email\",\"icon\":\"i-lucide-mail\"},{\"label\":\"Copy\",\"icon\":\"i-lucide-copy\"},{\"label\":\"Link\",\"icon\":\"i-lucide-link\"}]}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b732271c496e3c902e5435e16328ffb1b20551d58901bd5e8f1ebd5df3fe24a1"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - autofocus\nignore:\n  - groups\n  - class\nexternal:\n  - groups\nexternalTypes:\n  - CommandPaletteGroup[]\nclass: '!p-0'\nprops:\n  autofocus: false\n  disabled: true\n  groups:\n    - id: 'apps'\n      items:\n        - label: 'Calendar'\n          icon: 'i-lucide-calendar'\n        - label: 'Music'\n          icon: 'i-lucide-music'\n        - label: 'Maps'\n          icon: 'i-lucide-map'\n  class: 'flex-1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autofocus": false,
+      "disabled": true,
+      "groups": [
+        {
+          "id": "apps",
+          "items": [
+            {
+              "label": "Calendar",
+              "icon": "i-lucide-calendar"
+            },
+            {
+              "label": "Music",
+              "icon": "i-lucide-music"
+            },
+            {
+              "label": "Maps",
+              "icon": "i-lucide-map"
+            }
+          ]
+        }
+      ],
+      "class": "flex-1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "command-palette/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autofocus\": false,\n  \"disabled\": true,\n  \"groups\": [{\"id\":\"apps\",\"items\":[{\"label\":\"Calendar\",\"icon\":\"i-lucide-calendar\"},{\"label\":\"Music\",\"icon\":\"i-lucide-music\"},{\"label\":\"Maps\",\"icon\":\"i-lucide-map\"}]}],\n  \"class\": \"flex-1\"\n})\n</script>\n\n<template>\n  <UCommandPalette v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c99a0410121c751031b86c94c4464a93c5cb6efae7b17057433ce9f748036aac"
+  },
+  {
+    "id": "select",
+    "title": "Control selected item(s)",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control selected item(s).",
+    "docs_anchor": "#control-selected-item-s",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteSelectExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteSelectExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst toast = useToast()\n\nconst groups = ref([\n  {\n    id: 'users',\n    label: 'Users',\n    items: [\n      {\n        label: 'Benjamin Canac',\n        suffix: 'benjamincanac',\n        to: 'https://github.com/benjamincanac',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/benjamincanac.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Hugo Richard',\n        suffix: 'HugoRCD',\n        to: 'https://github.com/HugoRCD',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/HugoRCD.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'S\u00e9bastien Chopin',\n        suffix: 'atinux',\n        to: 'https://github.com/atinux',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/atinux.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Romain Hamel',\n        suffix: 'romhml',\n        to: 'https://github.com/romhml',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/romhml.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Sandro Circi',\n        suffix: 'sandros94',\n        to: 'https://github.com/sandros94',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/sandros94.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Jakub Mich\u00e1lek',\n        suffix: 'J-Michalek',\n        to: 'https://github.com/J-Michalek',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/J-Michalek.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Alex',\n        suffix: 'hywax',\n        to: 'https://github.com/hywax',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/hywax.png',\n          loading: 'lazy' as const\n        }\n      },\n      {\n        label: 'Maxime Pauvert',\n        suffix: 'maximepvrt',\n        to: 'https://github.com/maximepvrt',\n        target: '_blank',\n        avatar: {\n          src: 'https://github.com/maximepvrt.png',\n          loading: 'lazy' as const\n        }\n      }\n    ]\n  },\n  {\n    id: 'actions',\n    items: [\n      {\n        label: 'Add new file',\n        suffix: 'Create a new file in the current directory or workspace.',\n        icon: 'i-lucide-file-plus',\n        kbds: [\n          'meta',\n          'N'\n        ],\n        onSelect() {\n          toast.add({ title: 'Add new file' })\n        }\n      },\n      {\n        label: 'Add new folder',\n        suffix: 'Create a new folder in the current directory or workspace.',\n        icon: 'i-lucide-folder-plus',\n        kbds: [\n          'meta',\n          'F'\n        ],\n        onSelect() {\n          toast.add({ title: 'Add new folder' })\n        }\n      },\n      {\n        label: 'Add hashtag',\n        suffix: 'Add a hashtag to the current item.',\n        icon: 'i-lucide-hash',\n        kbds: [\n          'meta',\n          'H'\n        ],\n        onSelect() {\n          toast.add({ title: 'Add hashtag' })\n        }\n      },\n      {\n        label: 'Add label',\n        suffix: 'Add a label to the current item.',\n        icon: 'i-lucide-tag',\n        kbds: [\n          'meta',\n          'L'\n        ],\n        onSelect() {\n          toast.add({ title: 'Add label' })\n        }\n      }\n    ]\n  }\n])\n\nfunction onSelect(item: any) {\n  console.log(item)\n}\n</script>\n\n<template>\n  <UCommandPalette\n    :groups=\"groups\"\n    class=\"flex-1 h-80\"\n    @update:model-value=\"onSelect\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-select-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/select.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2ad95d0bbe343439061eb6e120e18ec5f5beef45f37c35050438e51f6c16db1b",
+    "generated_sha256": "e7579414e9dde888e81bb8899adaa71453caf4bf1bb1843f8a7295e29cb12ad6",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "search-term",
+    "title": "Control search term",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control search term.",
+    "docs_anchor": "#control-search-term",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteSearchTermExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteSearchTermExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst users = [\n  {\n    label: 'Benjamin Canac',\n    suffix: 'benjamincanac',\n    to: 'https://github.com/benjamincanac',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Hugo Richard',\n    suffix: 'HugoRCD',\n    to: 'https://github.com/HugoRCD',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/HugoRCD.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'S\u00e9bastien Chopin',\n    suffix: 'atinux',\n    to: 'https://github.com/atinux',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Romain Hamel',\n    suffix: 'romhml',\n    to: 'https://github.com/romhml',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/romhml.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Sandro Circi',\n    suffix: 'sandros94',\n    to: 'https://github.com/sandros94',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/sandros94.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Jakub Mich\u00e1lek',\n    suffix: 'J-Michalek',\n    to: 'https://github.com/J-Michalek',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/J-Michalek.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Alex',\n    suffix: 'hywax',\n    to: 'https://github.com/hywax',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/hywax.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Maxime Pauvert',\n    suffix: 'maximepvrt',\n    to: 'https://github.com/maximepvrt',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/maximepvrt.png',\n      loading: 'lazy' as const\n    }\n  }\n]\n\nconst searchTerm = ref('B')\n\nfunction onSelect() {\n  searchTerm.value = ''\n}\n</script>\n\n<template>\n  <UCommandPalette\n    v-model:search-term=\"searchTerm\"\n    :groups=\"[{ id: 'users', items: users }]\"\n    class=\"flex-1\"\n    @update:model-value=\"onSelect\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-search-term-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/search-term.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "dce747785942de47b03250a9712d90f1f1afb8f02c2cbf0df2bffdcc86bcafa7",
+    "generated_sha256": "ecd695904b96498ba89c6ccb42f1f32352a06c283e7647680bb2f0f44b2c0994",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "items-children",
+    "title": "With children in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With children in items.",
+    "docs_anchor": "#with-children-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteItemsChildrenExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteItemsChildrenExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst toast = useToast()\n\nconst groups = [{\n  id: 'actions',\n  label: 'Actions',\n  items: [{\n    label: 'Create new',\n    icon: 'i-lucide-plus',\n    children: [{\n      label: 'New file',\n      icon: 'i-lucide-file-plus',\n      suffix: 'Create a new file in the current directory',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'New file created!' })\n      },\n      kbds: ['meta', 'N']\n    }, {\n      label: 'New folder',\n      icon: 'i-lucide-folder-plus',\n      suffix: 'Create a new folder in the current directory',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'New folder created!' })\n      },\n      kbds: ['meta', 'F']\n    }, {\n      label: 'New project',\n      icon: 'i-lucide-folder-git',\n      suffix: 'Create a new project from a template',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'New project created!' })\n      },\n      kbds: ['meta', 'P']\n    }]\n  }, {\n    label: 'Share',\n    icon: 'i-lucide-share',\n    children: [{\n      label: 'Copy link',\n      icon: 'i-lucide-link',\n      suffix: 'Copy a link to the current item',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'Link copied to clipboard!' })\n      },\n      kbds: ['meta', 'L']\n    }, {\n      label: 'Share via email',\n      icon: 'i-lucide-mail',\n      suffix: 'Share the current item via email',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'Share via email dialog opened!' })\n      }\n    }, {\n      label: 'Share on social',\n      icon: 'i-lucide-share-2',\n      suffix: 'Share the current item on social media',\n      children: [{\n        label: 'Twitter',\n        icon: 'i-simple-icons-twitter',\n        onSelect(e: Event) {\n          e.preventDefault()\n          toast.add({ title: 'Shared on Twitter!' })\n        }\n      }, {\n        label: 'LinkedIn',\n        icon: 'i-simple-icons-linkedin',\n        onSelect(e: Event) {\n          e.preventDefault()\n          toast.add({ title: 'Shared on LinkedIn!' })\n        }\n      }, {\n        label: 'Facebook',\n        icon: 'i-simple-icons-facebook',\n        onSelect(e: Event) {\n          e.preventDefault()\n          toast.add({ title: 'Shared on Facebook!' })\n        }\n      }]\n    }]\n  }, {\n    label: 'Settings',\n    icon: 'i-lucide-settings',\n    children: [{\n      label: 'General',\n      icon: 'i-lucide-sliders',\n      suffix: 'Configure general settings',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'General settings opened!' })\n      }\n    }, {\n      label: 'Appearance',\n      icon: 'i-lucide-palette',\n      suffix: 'Customize the appearance',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'Appearance settings opened!' })\n      }\n    }, {\n      label: 'Security',\n      icon: 'i-lucide-shield',\n      suffix: 'Manage security settings',\n      onSelect(e: Event) {\n        e.preventDefault()\n        toast.add({ title: 'Security settings opened!' })\n      }\n    }]\n  }]\n}]\n</script>\n\n<template>\n  <UCommandPalette :groups=\"groups\" class=\"flex-1\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-items-children-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/items-children.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "d6aa5743916d2b84e0498a9a161356b51de0c7b10328bc48ffe2001e7bc68293",
+    "generated_sha256": "8d3e806ba133e4c2be995d38deaa973936a245efff7f6732106dac4c10837f54",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "fetch",
+    "title": "With fetched items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With fetched items.",
+    "docs_anchor": "#with-fetched-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFetchExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFetchExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst searchTerm = ref('')\n\nconst { data: users, status } = useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'command-palette-users',\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({ id: user.id, label: user.name, suffix: user.email, avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const } })) || []\n  },\n  server: false\n})\n\nconst groups = computed(() => [{\n  id: 'users',\n  label: searchTerm.value ? `Users matching \u201c${searchTerm.value}\u201d...` : 'Users',\n  items: users.value || []\n}])\n</script>\n\n<template>\n  <UCommandPalette\n    v-model:search-term=\"searchTerm\"\n    :loading=\"status === 'pending' || status === 'idle'\"\n    :groups=\"groups\"\n    class=\"flex-1 h-80\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-fetch-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/fetch.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f315d2ff71b6b73dcfc615ff2ac80149b86f78e0bd45a0091bf6aca7e53db009",
+    "generated_sha256": "d234a642c9bb332db462e9b09ed3c51366a0e4056dbb10375ba0298bbbe57ea2",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "ignore-filter",
+    "title": "With ignore filter",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With ignore filter.",
+    "docs_anchor": "#with-ignore-filter",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteIgnoreFilterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteIgnoreFilterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { refDebounced } from '@vueuse/core'\n\nconst searchTerm = ref('')\nconst searchTermDebounced = refDebounced(searchTerm, 200)\n\nconst { data: users, status } = useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'command-palette-users-search',\n  query: { q: searchTermDebounced },\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({ id: user.id, label: user.name, suffix: user.email, avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const } })) || []\n  },\n  server: false\n})\n\nconst groups = computed(() => [{\n  id: 'users',\n  label: searchTerm.value ? `Users matching \u201c${searchTerm.value}\u201d...` : 'Users',\n  items: users.value || [],\n  ignoreFilter: true\n}])\n</script>\n\n<template>\n  <UCommandPalette\n    v-model:search-term=\"searchTerm\"\n    :loading=\"status === 'pending' || status === 'idle'\"\n    :groups=\"groups\"\n    class=\"flex-1 h-80\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-ignore-filter-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/ignore-filter.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "fa7ca233c298c09eb76118fa7bc15ccc7f04bfd404ec737971e9369a233d7231",
+    "generated_sha256": "5b5ba28f955604fa8bf26ca54560ec67aefb38357a06e77f3a75e7dc251df2af",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "post-filter",
+    "title": "With post-filtered items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With post-filtered items.",
+    "docs_anchor": "#with-post-filtered-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPalettePostFilterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPalettePostFilterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst items = [\n  {\n    id: '/',\n    label: 'Introduction',\n    level: 1\n  },\n  {\n    id: '/docs/getting-started#whats-new-in-v3',\n    label: 'What\\'s new in v3?',\n    level: 2\n  },\n  {\n    id: '/docs/getting-started#reka-ui',\n    label: 'Reka UI',\n    level: 3\n  },\n  {\n    id: '/docs/getting-started#tailwind-css',\n    label: 'Tailwind CSS',\n    level: 3\n  },\n  {\n    id: '/docs/getting-started#tailwind-variants',\n    label: 'Tailwind Variants',\n    level: 3\n  },\n  {\n    id: '/docs/getting-started/installation',\n    label: 'Installation',\n    level: 1\n  }\n]\n\nfunction postFilter(searchTerm: string, items: any[]) {\n  // Filter only first level items if no searchTerm\n  if (!searchTerm) {\n    return items?.filter(item => item.level === 1)\n  }\n\n  return items\n}\n</script>\n\n<template>\n  <UCommandPalette :groups=\"[{ id: 'files', items, postFilter }]\" class=\"flex-1\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-post-filter-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/post-filter.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f457fc96ec0a4264030e64ba015fa08b7adf812a537c92284497053c6853b331",
+    "generated_sha256": "a1092afde3f278420e872783a3c697e8715bd6ebeac3b7bf3940612400ab97d4",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "fuse",
+    "title": "With custom fuse search",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom fuse search.",
+    "docs_anchor": "#with-custom-fuse-search",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFuseExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFuseExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst { data: users } = useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'command-palette-users',\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({ id: user.id, label: user.name, suffix: user.email, avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const } })) || []\n  },\n  server: false\n})\n</script>\n\n<template>\n  <UCommandPalette\n    :groups=\"[{ id: 'users', items: users || [] }]\"\n    :fuse=\"{ fuseOptions: { includeMatches: true } }\"\n    class=\"flex-1 h-80\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-fuse-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/fuse.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "121633aec4659848a5f5eaf077a7a5db37056e74fa9d6141dffffd29388601c9",
+    "generated_sha256": "b212346b9105a0236c8a9824931a40087c1c8cccb9c5c91e5afef87a1857b341",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "virtualize",
+    "title": "With virtualization",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With virtualization.",
+    "docs_anchor": "#with-virtualization",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteVirtualizeExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteVirtualizeExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { CommandPaletteItem } from '@nuxt/ui'\n\nconst items: CommandPaletteItem[] = Array(1000)\n  .fill(0)\n  .map((_, value) => ({\n    label: `item-${value}`,\n    value\n  }))\n\nconst groups = [\n  {\n    id: 'items',\n    items\n  }\n]\n</script>\n\n<template>\n  <UCommandPalette\n    virtualize\n    :fuse=\"{ resultLimit: 1000 }\"\n    :groups=\"groups\"\n    class=\"flex-1 h-80\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-virtualize-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/virtualize.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "266c6ad5c760eb50d7182f89a2a1ab37fde5be4a5dfb62ff1fc11a4eca2a5a89",
+    "generated_sha256": "45ccabc81eaacb1f1c36b903c847bb3e651bd3eec76db641b9afdce10ef180ba",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "popover-command-palette",
+    "title": "Within a Popover",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a Popover.",
+    "docs_anchor": "#within-a-popover",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/popover/PopoverCommandPaletteExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/popover/PopoverCommandPaletteExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { CommandPaletteItem } from '@nuxt/ui'\n\nconst items = ref([\n  {\n    label: 'bug',\n    value: 'bug',\n    chip: {\n      color: 'error'\n    }\n  },\n  {\n    label: 'feature',\n    value: 'feature',\n    chip: {\n      color: 'success'\n    }\n  },\n  {\n    label: 'enhancement',\n    value: 'enhancement',\n    chip: {\n      color: 'info'\n    }\n  }\n] satisfies CommandPaletteItem[])\n\nconst label = ref([])\n</script>\n\n<template>\n  <UPopover :content=\"{ side: 'right', align: 'start' }\">\n    <UButton\n      icon=\"i-lucide-tag\"\n      label=\"Select labels\"\n      color=\"neutral\"\n      variant=\"subtle\"\n    />\n\n    <template #content>\n      <UCommandPalette\n        v-model=\"label\"\n        multiple\n        placeholder=\"Search labels...\"\n        :groups=\"[{ id: 'labels', items }]\"\n        :ui=\"{ input: '[&>input]:h-8 [&>input]:text-sm' }\"\n      />\n    </template>\n  </UPopover>\n</template>",
+    "directive": "component-example",
+    "official_example": "popover-command-palette-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/popover-command-palette.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "c1d589efd4160ca8d2d7ef00b89049369f809cf263b1b607aa4a785a1d7b0cee",
+    "generated_sha256": "188c7cb0ad1a01db8aa1136e9f88ccc2fc676ac5f38ab8aa129463ebd1f5958c",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "modal-command-palette",
+    "title": "Within a Modal",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a Modal.",
+    "docs_anchor": "#within-a-modal",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/modal/ModalCommandPaletteExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/modal/ModalCommandPaletteExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst searchTerm = ref('')\n\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'modal-command-palette-users',\n  query: { q: searchTerm },\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({ id: user.id, label: user.name, suffix: user.email, avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const } })) || []\n  },\n  immediate: false\n})\n\nconst groups = computed(() => [{\n  id: 'users',\n  label: searchTerm.value ? `Users matching \u201c${searchTerm.value}\u201d...` : 'Users',\n  items: users.value || [],\n  ignoreFilter: true\n}])\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n</script>\n\n<template>\n  <UModal @update:open=\"onOpen\">\n    <UButton\n      label=\"Search users...\"\n      color=\"neutral\"\n      variant=\"subtle\"\n      icon=\"i-lucide-search\"\n    />\n\n    <template #content>\n      <UCommandPalette\n        v-model:search-term=\"searchTerm\"\n        :loading=\"status === 'pending'\"\n        :groups=\"groups\"\n        placeholder=\"Search users...\"\n        class=\"h-80\"\n      />\n    </template>\n  </UModal>\n</template>",
+    "directive": "component-example",
+    "official_example": "modal-command-palette-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/modal-command-palette.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2d2aef6b3219b696d541e1b716fa80799f89ff90ec8726e4dfc1b50e492d14df",
+    "generated_sha256": "72f60679358540ee915cde9723438ea25aaa5c89c84cbd4113f29639def9b51a",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "drawer-command-palette",
+    "title": "Within a Drawer",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a Drawer.",
+    "docs_anchor": "#within-a-drawer",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/drawer/DrawerCommandPaletteExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/drawer/DrawerCommandPaletteExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst searchTerm = ref('')\n\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'drawer-command-palette-users',\n  query: { q: searchTerm },\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({ id: user.id, label: user.name, suffix: user.email, avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const } })) || []\n  },\n  immediate: false\n})\n\nconst groups = computed(() => [{\n  id: 'users',\n  label: searchTerm.value ? `Users matching \u201c${searchTerm.value}\u201d...` : 'Users',\n  items: users.value || [],\n  ignoreFilter: true\n}])\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n</script>\n\n<template>\n  <UDrawer :handle=\"false\" @update:open=\"onOpen\">\n    <UButton\n      label=\"Search users...\"\n      color=\"neutral\"\n      variant=\"subtle\"\n      icon=\"i-lucide-search\"\n    />\n\n    <template #content>\n      <UCommandPalette\n        v-model:search-term=\"searchTerm\"\n        :loading=\"status === 'pending'\"\n        :groups=\"groups\"\n        placeholder=\"Search users...\"\n        class=\"h-80\"\n      />\n    </template>\n  </UDrawer>\n</template>",
+    "directive": "component-example",
+    "official_example": "drawer-command-palette-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/drawer-command-palette.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "3e2e4b519ae46836b60f9c158dad1f6eb4ab062f434b1673e9d764b70ec01d56",
+    "generated_sha256": "392252da465400aac550c6cde0606bce228ce1a7df9b73d6da62a4689e4160b3",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "open",
+    "title": "Listen open state",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Listen open state.",
+    "docs_anchor": "#listen-open-state",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteOpenExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteOpenExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst open = ref(false)\n\nconst users = [\n  {\n    label: 'Benjamin Canac',\n    suffix: 'benjamincanac',\n    to: 'https://github.com/benjamincanac',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Hugo Richard',\n    suffix: 'HugoRCD',\n    to: 'https://github.com/HugoRCD',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/HugoRCD.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'S\u00e9bastien Chopin',\n    suffix: 'atinux',\n    to: 'https://github.com/atinux',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Romain Hamel',\n    suffix: 'romhml',\n    to: 'https://github.com/romhml',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/romhml.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Sandro Circi',\n    suffix: 'sandros94',\n    to: 'https://github.com/sandros94',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/sandros94.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Jakub Mich\u00e1lek',\n    suffix: 'J-Michalek',\n    to: 'https://github.com/J-Michalek',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/J-Michalek.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Alex',\n    suffix: 'hywax',\n    to: 'https://github.com/hywax',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/hywax.png',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'Maxime Pauvert',\n    suffix: 'maximepvrt',\n    to: 'https://github.com/maximepvrt',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/maximepvrt.png',\n      loading: 'lazy' as const\n    }\n  }\n]\n</script>\n\n<template>\n  <UModal v-model:open=\"open\">\n    <UButton\n      label=\"Search users...\"\n      color=\"neutral\"\n      variant=\"subtle\"\n      icon=\"i-lucide-search\"\n    />\n\n    <template #content>\n      <UCommandPalette close :groups=\"[{ id: 'users', items: users }]\" @update:open=\"open = $event\" />\n    </template>\n  </UModal>\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-open-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/open.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f6ffabc1c9e6ceaca8a04670703646bd50e1078354fae5e132147d53a2b70f4f",
+    "generated_sha256": "f3e752bd73db45704b632119de66192e04c5d797a77ea54f13e4386ee0b95da7",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "footer-slot",
+    "title": "With footer slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With footer slot.",
+    "docs_anchor": "#with-footer-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFooterSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteFooterSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst groups = [\n  {\n    id: 'actions',\n    items: [\n      {\n        label: 'Add new file',\n        suffix: 'Create a new file in the current directory',\n        icon: 'i-lucide-file-plus',\n        kbds: ['meta', 'N']\n      },\n      {\n        label: 'Add new folder',\n        suffix: 'Create a new folder in the current directory',\n        icon: 'i-lucide-folder-plus',\n        kbds: ['meta', 'F']\n      },\n      {\n        label: 'Search files',\n        suffix: 'Search across all files in the project',\n        icon: 'i-lucide-search',\n        kbds: ['meta', 'P']\n      },\n      {\n        label: 'Settings',\n        suffix: 'Open application settings',\n        icon: 'i-lucide-settings',\n        kbds: ['meta', ',']\n      }\n    ]\n  },\n  {\n    id: 'recent',\n    label: 'Recent',\n    items: [\n      {\n        label: 'project.vue',\n        suffix: 'components/',\n        icon: 'i-vscode-icons-file-type-vue'\n      },\n      {\n        label: 'readme.md',\n        suffix: 'docs/',\n        icon: 'i-vscode-icons-file-type-markdown'\n      },\n      {\n        label: 'package.json',\n        suffix: 'root/',\n        icon: 'i-vscode-icons-file-type-node'\n      }\n    ]\n  }\n]\n</script>\n\n<template>\n  <UCommandPalette :groups=\"groups\" class=\"flex-1 h-80\">\n    <template #footer>\n      <div class=\"flex items-center justify-between gap-2\">\n        <UIcon name=\"i-simple-icons-nuxtdotjs\" class=\"size-5 text-dimmed ml-1\" />\n        <div class=\"flex items-center gap-1\">\n          <UButton color=\"neutral\" variant=\"ghost\" label=\"Open Command\" class=\"text-dimmed\" size=\"xs\">\n            <template #trailing>\n              <UKbd value=\"enter\" />\n            </template>\n          </UButton>\n          <USeparator orientation=\"vertical\" class=\"h-4\" />\n          <UButton color=\"neutral\" variant=\"ghost\" label=\"Actions\" class=\"text-dimmed\" size=\"xs\">\n            <template #trailing>\n              <UKbd value=\"meta\" />\n              <UKbd value=\"k\" />\n            </template>\n          </UButton>\n        </div>\n      </div>\n    </template>\n  </UCommandPalette>\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-footer-slot-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/footer-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "78d3a124ce82b54c1c9c5197ffe501760dd491a211a20a47e56be13e06820b1c",
+    "generated_sha256": "b3713737c56de1ce121d1805a4ed9523ec64610e33bb40f6338443712a96688f",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/command-palette/CommandPaletteCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst groups = [\n  {\n    id: 'settings',\n    items: [\n      {\n        label: 'Profile',\n        icon: 'i-lucide-user',\n        kbds: ['meta', 'P']\n      },\n      {\n        label: 'Billing',\n        icon: 'i-lucide-credit-card',\n        kbds: ['meta', 'B'],\n        slot: 'billing' as const\n      },\n      {\n        label: 'Notifications',\n        icon: 'i-lucide-bell'\n      },\n      {\n        label: 'Security',\n        icon: 'i-lucide-lock'\n      }\n    ]\n  },\n  {\n    id: 'users',\n    label: 'Users',\n    slot: 'users' as const,\n    items: [\n      {\n        label: 'Benjamin Canac',\n        suffix: 'benjamincanac',\n        to: 'https://github.com/benjamincanac',\n        target: '_blank'\n      },\n      {\n        label: 'Romain Hamel',\n        suffix: 'romhml',\n        to: 'https://github.com/romhml',\n        target: '_blank'\n      },\n      {\n        label: 'S\u00e9bastien Chopin',\n        suffix: 'atinux',\n        to: 'https://github.com/atinux',\n        target: '_blank'\n      },\n      {\n        label: 'Hugo Richard',\n        suffix: 'HugoRCD',\n        to: 'https://github.com/HugoRCD',\n        target: '_blank'\n      },\n      {\n        label: 'Sandro Circi',\n        suffix: 'sandros94',\n        to: 'https://github.com/sandros94',\n        target: '_blank'\n      },\n      {\n        label: 'Daniel Roe',\n        suffix: 'danielroe',\n        to: 'https://github.com/danielroe',\n        target: '_blank'\n      },\n      {\n        label: 'Jakub Mich\u00e1lek',\n        suffix: 'J-Michalek',\n        to: 'https://github.com/J-Michalek',\n        target: '_blank'\n      },\n      {\n        label: 'Eugen Istoc',\n        suffix: 'genu',\n        to: 'https://github.com/genu',\n        target: '_blank'\n      }\n    ]\n  }\n]\n</script>\n\n<template>\n  <UCommandPalette :groups=\"groups\" class=\"flex-1 h-80\">\n    <template #users-leading=\"{ item }\">\n      <UAvatar :src=\"`https://github.com/${item.suffix}.png`\" size=\"2xs\" loading=\"lazy\" />\n    </template>\n\n    <template #billing-label=\"{ item }\">\n      <span class=\"font-medium text-primary\">{{ item.label }}</span>\n\n      <UBadge variant=\"subtle\" size=\"sm\">\n        50% off\n      </UBadge>\n    </template>\n  </UCommandPalette>\n</template>",
+    "directive": "component-example",
+    "official_example": "command-palette-custom-slot-example",
+    "preview": true,
+    "example_props": {
+      "autofocus": false
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "command-palette/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "fad8e4a68f30cd3ef20c120831005fe1099c035c233e81839c30450607c2d892",
+    "generated_sha256": "384e9e05156a8ddd55e011dd0fd5e0cbef67b518dfbe3a456cfce85b51244889",
+    "sync_source": "github-archive"
+  }
+]

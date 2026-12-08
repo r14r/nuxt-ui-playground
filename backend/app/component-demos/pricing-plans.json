@@ -1,0 +1,248 @@
+[
+  {
+    "id": "plans",
+    "title": "Plans",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Plans.",
+    "docs_anchor": "#plans",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - plans\nexternal:\n  - plans\nexternalTypes:\n  - PricingPlanProps[]\nprops:\n  plans:\n    - title: Solo\n      description: 'Tailored for indie hackers.'\n      price: '$249'\n      features:\n        - 'One developer'\n        - 'Lifetime access'\n      button:\n        label: 'Buy now'\n    - title: Startup\n      description: 'Best suited for small teams.'\n      price: '$499'\n      features:\n        - 'Up to 5 developers'\n        - 'Everything in Solo'\n      button:\n        label: 'Buy now'\n    - title: Organization\n      description: 'Ideal for larger teams and organizations.'\n      price: '$999'\n      features:\n        - 'Up to 20 developers'\n        - 'Everything in Startup'\n      button:\n        label: 'Buy now'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "plans": [
+        {
+          "title": "Solo",
+          "description": "Tailored for indie hackers.",
+          "price": "$249",
+          "features": [
+            "One developer",
+            "Lifetime access"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Startup",
+          "description": "Best suited for small teams.",
+          "price": "$499",
+          "features": [
+            "Up to 5 developers",
+            "Everything in Solo"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Organization",
+          "description": "Ideal for larger teams and organizations.",
+          "price": "$999",
+          "features": [
+            "Up to 20 developers",
+            "Everything in Startup"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plans/plans.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"plans\": [{\"title\":\"Solo\",\"description\":\"Tailored for indie hackers.\",\"price\":\"$249\",\"features\":[\"One developer\",\"Lifetime access\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Startup\",\"description\":\"Best suited for small teams.\",\"price\":\"$499\",\"features\":[\"Up to 5 developers\",\"Everything in Solo\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Organization\",\"description\":\"Ideal for larger teams and organizations.\",\"price\":\"$999\",\"features\":[\"Up to 20 developers\",\"Everything in Startup\"],\"button\":{\"label\":\"Buy now\"}}]\n})\n</script>\n\n<template>\n  <UPricingPlans v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "404a7db5a42b119cd81ba5b90ee62045bae12fb14f3aabf8926f793a8b589404"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - plans\nexternal:\n  - plans\nexternalTypes:\n  - PricingPlanProps[]\nprops:\n  orientation: vertical\n  plans:\n    - title: Solo\n      description: 'Tailored for indie hackers.'\n      price: '$249'\n      features:\n        - 'One developer'\n        - 'Lifetime access'\n      button:\n        label: 'Buy now'\n    - title: Startup\n      description: 'Best suited for small teams.'\n      price: '$499'\n      features:\n        - 'Up to 5 developers'\n        - 'Everything in Solo'\n      button:\n        label: 'Buy now'\n    - title: Organization\n      description: 'Ideal for larger teams and organizations.'\n      price: '$999'\n      features:\n        - 'Up to 20 developers'\n        - 'Everything in Startup'\n      button:\n        label: 'Buy now'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "plans": [
+        {
+          "title": "Solo",
+          "description": "Tailored for indie hackers.",
+          "price": "$249",
+          "features": [
+            "One developer",
+            "Lifetime access"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Startup",
+          "description": "Best suited for small teams.",
+          "price": "$499",
+          "features": [
+            "Up to 5 developers",
+            "Everything in Solo"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Organization",
+          "description": "Ideal for larger teams and organizations.",
+          "price": "$999",
+          "features": [
+            "Up to 20 developers",
+            "Everything in Startup"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plans/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"plans\": [{\"title\":\"Solo\",\"description\":\"Tailored for indie hackers.\",\"price\":\"$249\",\"features\":[\"One developer\",\"Lifetime access\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Startup\",\"description\":\"Best suited for small teams.\",\"price\":\"$499\",\"features\":[\"Up to 5 developers\",\"Everything in Solo\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Organization\",\"description\":\"Ideal for larger teams and organizations.\",\"price\":\"$999\",\"features\":[\"Up to 20 developers\",\"Everything in Startup\"],\"button\":{\"label\":\"Buy now\"}}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPricingPlans v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "fbe0990d446ab4aa34397f8c1f7dc53cd7d2e8112a690c304baf06b9862b9407"
+  },
+  {
+    "id": "compact",
+    "title": "Compact",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Compact.",
+    "docs_anchor": "#compact",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - plans\n  - compact\nexternal:\n  - plans\nexternalTypes:\n  - PricingPlanProps[]\nclass: 'p-8'\nprops:\n  compact: true\n  plans:\n    - title: Solo\n      description: 'Tailored for indie hackers.'\n      price: '$249'\n      features:\n        - 'One developer'\n        - 'Lifetime access'\n      button:\n        label: 'Buy now'\n    - title: Startup\n      description: 'Best suited for small teams.'\n      price: '$499'\n      scale: true\n      features:\n        - 'Up to 5 developers'\n        - 'Everything in Solo'\n      button:\n        label: 'Buy now'\n    - title: Organization\n      description: 'Ideal for larger teams and organizations.'\n      price: '$999'\n      features:\n        - 'Up to 20 developers'\n        - 'Everything in Startup'\n      button:\n        label: 'Buy now'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "compact": true,
+      "plans": [
+        {
+          "title": "Solo",
+          "description": "Tailored for indie hackers.",
+          "price": "$249",
+          "features": [
+            "One developer",
+            "Lifetime access"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Startup",
+          "description": "Best suited for small teams.",
+          "price": "$499",
+          "scale": true,
+          "features": [
+            "Up to 5 developers",
+            "Everything in Solo"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Organization",
+          "description": "Ideal for larger teams and organizations.",
+          "price": "$999",
+          "features": [
+            "Up to 20 developers",
+            "Everything in Startup"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plans/compact.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"compact\": true,\n  \"plans\": [{\"title\":\"Solo\",\"description\":\"Tailored for indie hackers.\",\"price\":\"$249\",\"features\":[\"One developer\",\"Lifetime access\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Startup\",\"description\":\"Best suited for small teams.\",\"price\":\"$499\",\"scale\":true,\"features\":[\"Up to 5 developers\",\"Everything in Solo\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Organization\",\"description\":\"Ideal for larger teams and organizations.\",\"price\":\"$999\",\"features\":[\"Up to 20 developers\",\"Everything in Startup\"],\"button\":{\"label\":\"Buy now\"}}]\n})\n</script>\n\n<template>\n  <UPricingPlans v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c9298075314061dc6a9b1e9e7c7ba4e04934fc3cf45c94c2ee3bac819999f07a"
+  },
+  {
+    "id": "scale",
+    "title": "Scale",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Scale.",
+    "docs_anchor": "#scale",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - plans\n  - scale\nexternal:\n  - plans\nexternalTypes:\n  - PricingPlanProps[]\nclass: 'p-8'\nprops:\n  scale: true\n  plans:\n    - title: Solo\n      description: 'Tailored for indie hackers.'\n      price: '$249'\n      features:\n        - 'One developer'\n        - 'Lifetime access'\n      button:\n        label: 'Buy now'\n    - title: Startup\n      description: 'Best suited for small teams.'\n      price: '$499'\n      scale: true\n      features:\n        - 'Up to 5 developers'\n        - 'Everything in Solo'\n      button:\n        label: 'Buy now'\n    - title: Organization\n      description: 'Ideal for larger teams and organizations.'\n      price: '$999'\n      features:\n        - 'Up to 20 developers'\n        - 'Everything in Startup'\n      button:\n        label: 'Buy now'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "scale": true,
+      "plans": [
+        {
+          "title": "Solo",
+          "description": "Tailored for indie hackers.",
+          "price": "$249",
+          "features": [
+            "One developer",
+            "Lifetime access"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Startup",
+          "description": "Best suited for small teams.",
+          "price": "$499",
+          "scale": true,
+          "features": [
+            "Up to 5 developers",
+            "Everything in Solo"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "title": "Organization",
+          "description": "Ideal for larger teams and organizations.",
+          "price": "$999",
+          "features": [
+            "Up to 20 developers",
+            "Everything in Startup"
+          ],
+          "button": {
+            "label": "Buy now"
+          }
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plans/scale.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"scale\": true,\n  \"plans\": [{\"title\":\"Solo\",\"description\":\"Tailored for indie hackers.\",\"price\":\"$249\",\"features\":[\"One developer\",\"Lifetime access\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Startup\",\"description\":\"Best suited for small teams.\",\"price\":\"$499\",\"scale\":true,\"features\":[\"Up to 5 developers\",\"Everything in Solo\"],\"button\":{\"label\":\"Buy now\"}},{\"title\":\"Organization\",\"description\":\"Ideal for larger teams and organizations.\",\"price\":\"$999\",\"features\":[\"Up to 20 developers\",\"Everything in Startup\"],\"button\":{\"label\":\"Buy now\"}}]\n})\n</script>\n\n<template>\n  <UPricingPlans v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "79ebb287ec3d500c1a5c57339f1ad2e01249a8fc29b1ec9831b67fe59a37163a"
+  }
+]

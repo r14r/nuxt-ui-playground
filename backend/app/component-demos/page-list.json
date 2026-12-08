@@ -1,0 +1,50 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/page/PageListExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/page/PageListExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst users = ref([\n  {\n    name: 'Benjamin Canac',\n    description: 'benjamincanac',\n    to: 'https://github.com/benjamincanac',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      alt: 'benjamincanac',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Hugo Richard',\n    description: 'HugoRCD',\n    to: 'https://github.com/HugoRCD',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/HugoRCD.png',\n      alt: 'HugoRCD',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'S\u00e9bastien Chopin',\n    description: 'atinux',\n    to: 'https://github.com/atinux',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      alt: 'atinux',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Romain Hamel',\n    description: 'romhml',\n    to: 'https://github.com/romhml',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/romhml.png',\n      alt: 'romhml',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Sandro Circi',\n    description: 'sandros94',\n    to: 'https://github.com/sandros94',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/sandros94.png',\n      alt: 'sandros94',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Jakub Mich\u00e1lek',\n    description: 'J-Michalek',\n    to: 'https://github.com/J-Michalek',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/J-Michalek.png',\n      alt: 'J-Michalek',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Alex',\n    description: 'hywax',\n    to: 'https://github.com/hywax',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/hywax.png',\n      alt: 'hywax',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Maxime Pauvert',\n    description: 'maximepvrt',\n    to: 'https://github.com/maximepvrt',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/maximepvrt.png',\n      alt: 'maximepvrt',\n      loading: 'lazy' as const\n    }\n  }\n])\n</script>\n\n<template>\n  <UPageList>\n    <UPageCard\n      v-for=\"(user, index) in users\"\n      :key=\"index\"\n      variant=\"ghost\"\n      :to=\"user.to\"\n      :target=\"user.target\"\n    >\n      <template #body>\n        <UUser :name=\"user.name\" :description=\"user.description\" :avatar=\"user.avatar\" size=\"xl\" class=\"relative\" />\n      </template>\n    </UPageCard>\n  </UPageList>\n</template>",
+    "directive": "component-example",
+    "official_example": "page-list-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "page-list/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "9fa92eee302a88dd61ebf5746bb349b694af056b3ffc22d151ec959fa0434dbe",
+    "generated_sha256": "a9286492afe9303db61d08bbde11775203730bfca53a5624d80b6eda1c372f3a",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "divide",
+    "title": "Divide",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Divide.",
+    "docs_anchor": "#divide",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/page/PageListDivideExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/page/PageListDivideExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst users = ref([\n  {\n    name: 'Benjamin Canac',\n    description: 'benjamincanac',\n    to: 'https://github.com/benjamincanac',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      alt: 'benjamincanac',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Hugo Richard',\n    description: 'HugoRCD',\n    to: 'https://github.com/HugoRCD',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/HugoRCD.png',\n      alt: 'HugoRCD',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'S\u00e9bastien Chopin',\n    description: 'atinux',\n    to: 'https://github.com/atinux',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      alt: 'atinux',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Romain Hamel',\n    description: 'romhml',\n    to: 'https://github.com/romhml',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/romhml.png',\n      alt: 'romhml',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Sandro Circi',\n    description: 'sandros94',\n    to: 'https://github.com/sandros94',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/sandros94.png',\n      alt: 'sandros94',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Jakub Mich\u00e1lek',\n    description: 'J-Michalek',\n    to: 'https://github.com/J-Michalek',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/J-Michalek.png',\n      alt: 'J-Michalek',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Alex',\n    description: 'hywax',\n    to: 'https://github.com/hywax',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/hywax.png',\n      alt: 'hywax',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    name: 'Maxime Pauvert',\n    description: 'maximepvrt',\n    to: 'https://github.com/maximepvrt',\n    target: '_blank',\n    avatar: {\n      src: 'https://github.com/maximepvrt.png',\n      alt: 'maximepvrt',\n      loading: 'lazy' as const\n    }\n  }\n])\n</script>\n\n<template>\n  <UPageList divide>\n    <UPageCard\n      v-for=\"(user, index) in users\"\n      :key=\"index\"\n      variant=\"ghost\"\n      :to=\"user.to\"\n      :target=\"user.target\"\n    >\n      <template #body>\n        <UUser :name=\"user.name\" :description=\"user.description\" :avatar=\"user.avatar\" size=\"xl\" />\n      </template>\n    </UPageCard>\n  </UPageList>\n</template>",
+    "directive": "component-example",
+    "official_example": "page-list-divide-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "page-list/divide.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2350330e32888655b54d06c3dfcb9d14d23fe7cded5252f640fdfbff0951d70d",
+    "generated_sha256": "14d25b5efa0242c5c4ed8712371fbc04cc6330618ab4ccb88d9c00d81b1e93b8",
+    "sync_source": "github-archive"
+  }
+]

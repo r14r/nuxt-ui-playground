@@ -1,0 +1,87 @@
+[
+  {
+    "id": "posts",
+    "title": "Posts",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Posts.",
+    "docs_anchor": "#posts",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - posts\nexternal:\n  - posts\nexternalTypes:\n  - BlogPostProps[]\nprops:\n  posts:\n    - title: Nuxt Icon v1\n      description: 'Discover Nuxt Icon v1!'\n      image: https://nuxt.com/assets/blog/nuxt-icon/cover.png\n      date: 2024-11-25\n    - title: Nuxt 3.14\n      description: 'Nuxt 3.14 is out!'\n      image: https://nuxt.com/assets/blog/v3.14.png\n      date: 2024-11-04\n    - title: Nuxt 3.13\n      description: 'Nuxt 3.13 is out!'\n      image: https://nuxt.com/assets/blog/v3.13.png\n      date: 2024-08-22\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "posts": [
+        {
+          "title": "Nuxt Icon v1",
+          "description": "Discover Nuxt Icon v1!",
+          "image": "https://nuxt.com/assets/blog/nuxt-icon/cover.png",
+          "date": "2024-11-25"
+        },
+        {
+          "title": "Nuxt 3.14",
+          "description": "Nuxt 3.14 is out!",
+          "image": "https://nuxt.com/assets/blog/v3.14.png",
+          "date": "2024-11-04"
+        },
+        {
+          "title": "Nuxt 3.13",
+          "description": "Nuxt 3.13 is out!",
+          "image": "https://nuxt.com/assets/blog/v3.13.png",
+          "date": "2024-08-22"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "blog-posts/posts.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"posts\": [{\"title\":\"Nuxt Icon v1\",\"description\":\"Discover Nuxt Icon v1!\",\"image\":\"https://nuxt.com/assets/blog/nuxt-icon/cover.png\",\"date\":\"2024-11-25\"},{\"title\":\"Nuxt 3.14\",\"description\":\"Nuxt 3.14 is out!\",\"image\":\"https://nuxt.com/assets/blog/v3.14.png\",\"date\":\"2024-11-04\"},{\"title\":\"Nuxt 3.13\",\"description\":\"Nuxt 3.13 is out!\",\"image\":\"https://nuxt.com/assets/blog/v3.13.png\",\"date\":\"2024-08-22\"}]\n})\n</script>\n\n<template>\n  <UBlogPosts v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "02154b4af531774355c471e0bdbe75d2c6f94cad18a6233728e6cf3da4ab3338"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - posts\nexternal:\n  - posts\nexternalTypes:\n  - BlogPostProps[]\nprops:\n  orientation: vertical\n  posts:\n    - title: Nuxt Icon v1\n      description: 'Discover Nuxt Icon v1!'\n      image: https://nuxt.com/assets/blog/nuxt-icon/cover.png\n      date: 2024-11-25\n    - title: Nuxt 3.14\n      description: 'Nuxt 3.14 is out!'\n      image: https://nuxt.com/assets/blog/v3.14.png\n      date: 2024-11-04\n    - title: Nuxt 3.13\n      description: 'Nuxt 3.13 is out!'\n      image: https://nuxt.com/assets/blog/v3.13.png\n      date: 2024-08-22\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "posts": [
+        {
+          "title": "Nuxt Icon v1",
+          "description": "Discover Nuxt Icon v1!",
+          "image": "https://nuxt.com/assets/blog/nuxt-icon/cover.png",
+          "date": "2024-11-25"
+        },
+        {
+          "title": "Nuxt 3.14",
+          "description": "Nuxt 3.14 is out!",
+          "image": "https://nuxt.com/assets/blog/v3.14.png",
+          "date": "2024-11-04"
+        },
+        {
+          "title": "Nuxt 3.13",
+          "description": "Nuxt 3.13 is out!",
+          "image": "https://nuxt.com/assets/blog/v3.13.png",
+          "date": "2024-08-22"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "blog-posts/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"posts\": [{\"title\":\"Nuxt Icon v1\",\"description\":\"Discover Nuxt Icon v1!\",\"image\":\"https://nuxt.com/assets/blog/nuxt-icon/cover.png\",\"date\":\"2024-11-25\"},{\"title\":\"Nuxt 3.14\",\"description\":\"Nuxt 3.14 is out!\",\"image\":\"https://nuxt.com/assets/blog/v3.14.png\",\"date\":\"2024-11-04\"},{\"title\":\"Nuxt 3.13\",\"description\":\"Nuxt 3.13 is out!\",\"image\":\"https://nuxt.com/assets/blog/v3.13.png\",\"date\":\"2024-08-22\"}]\n})\n</script>\n\n<template>\n  <UBlogPosts v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "cb098d1fcbee482cee2604f09202dd683344e8f72210fd35b42bbbee5b1163da"
+  }
+]

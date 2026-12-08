@@ -1,0 +1,374 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bf44e142e948cb2c2aa1d76c51eab3e5436d8e3da848f46669fbaf1cfdd93dd5"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bf44e142e948cb2c2aa1d76c51eab3e5436d8e3da848f46669fbaf1cfdd93dd5"
+  },
+  {
+    "id": "items-2",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - RadioGroupItem[]\nprops:\n  modelValue: 'system'\n  items:\n    - label: 'System'\n      description: 'Matches your device settings.'\n      value: 'system'\n    - label: 'Light'\n      description: 'Always uses the light theme.'\n      value: 'light'\n    - label: 'Dark'\n      description: 'Always uses the dark theme.'\n      value: 'dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "system",
+      "items": [
+        {
+          "label": "System",
+          "description": "Matches your device settings.",
+          "value": "system"
+        },
+        {
+          "label": "Light",
+          "description": "Always uses the light theme.",
+          "value": "light"
+        },
+        {
+          "label": "Dark",
+          "description": "Always uses the dark theme.",
+          "value": "dark"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/items-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"system\",\n  \"items\": [{\"label\":\"System\",\"description\":\"Matches your device settings.\",\"value\":\"system\"},{\"label\":\"Light\",\"description\":\"Always uses the light theme.\",\"value\":\"light\"},{\"label\":\"Dark\",\"description\":\"Always uses the dark theme.\",\"value\":\"dark\"}]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "88caa6c795b18f16d50fe19770d63ea3dd36c6cb52ce197ab85f2883ee466ccc"
+  },
+  {
+    "id": "value-key",
+    "title": "Value Key",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Value Key.",
+    "docs_anchor": "#value-key",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\n  - valueKey\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - RadioGroupItem[]\nprops:\n  modelValue: 'light'\n  valueKey: 'id'\n  items:\n    - label: 'System'\n      description: 'Matches your device settings.'\n      id: 'system'\n    - label: 'Light'\n      description: 'Always uses the light theme.'\n      id: 'light'\n    - label: 'Dark'\n      description: 'Always uses the dark theme.'\n      id: 'dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "light",
+      "valueKey": "id",
+      "items": [
+        {
+          "label": "System",
+          "description": "Matches your device settings.",
+          "id": "system"
+        },
+        {
+          "label": "Light",
+          "description": "Always uses the light theme.",
+          "id": "light"
+        },
+        {
+          "label": "Dark",
+          "description": "Always uses the dark theme.",
+          "id": "dark"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/value-key.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"light\",\n  \"valueKey\": \"id\",\n  \"items\": [{\"label\":\"System\",\"description\":\"Matches your device settings.\",\"id\":\"system\"},{\"label\":\"Light\",\"description\":\"Always uses the light theme.\",\"id\":\"light\"},{\"label\":\"Dark\",\"description\":\"Always uses the dark theme.\",\"id\":\"dark\"}]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "771c19c861d1a5c5ffeeb1d39ed0f4022cd923288a9df1fcf5eff7ab168ef7ea"
+  },
+  {
+    "id": "legend",
+    "title": "Legend",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Legend.",
+    "docs_anchor": "#legend",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  legend: 'Theme'\n  defaultValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "legend": "Theme",
+      "defaultValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/legend.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"legend\": \"Theme\",\n  \"defaultValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9018a3da1270b7944b476dea453c607cc2a200f2fde91dd7aa52cea609748ff4"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  color: neutral\n  defaultValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "defaultValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"defaultValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "49e328490dfff369066e6279e592a5c7a98adc90de52d2b5ebe629e87ba80d1d"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nexternalTypes:\n  - RadioGroupItem[]\nprops:\n  color: 'primary'\n  variant: 'card'\n  defaultValue: 'system'\n  items:\n    - label: 'System'\n      value: 'system'\n      description: 'Matches your device settings.'\n    - label: 'Light'\n      value: 'light'\n      description: 'Always uses the light theme.'\n    - label: 'Dark'\n      value: 'dark'\n      description: 'Always uses the dark theme.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "primary",
+      "variant": "card",
+      "defaultValue": "system",
+      "items": [
+        {
+          "label": "System",
+          "value": "system",
+          "description": "Matches your device settings."
+        },
+        {
+          "label": "Light",
+          "value": "light",
+          "description": "Always uses the light theme."
+        },
+        {
+          "label": "Dark",
+          "value": "dark",
+          "description": "Always uses the dark theme."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"primary\",\n  \"variant\": \"card\",\n  \"defaultValue\": \"system\",\n  \"items\": [{\"label\":\"System\",\"value\":\"system\",\"description\":\"Matches your device settings.\"},{\"label\":\"Light\",\"value\":\"light\",\"description\":\"Always uses the light theme.\"},{\"label\":\"Dark\",\"value\":\"dark\",\"description\":\"Always uses the dark theme.\"}]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e5838d053d8de6f6adb24c04499c2486c5be15470635ff4a5e8f86f686e6cccc"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  size: 'xl'\n  variant: 'list'\n  defaultValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "variant": "list",
+      "defaultValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"variant\": \"list\",\n  \"defaultValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "046cf001bdc9f714dc94afb3bb2b8a925f5ffb68613d2f162b16d4cf6ef22cdc"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  orientation: 'horizontal'\n  variant: 'list'\n  defaultValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "horizontal",
+      "variant": "list",
+      "defaultValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"horizontal\",\n  \"variant\": \"list\",\n  \"defaultValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "74a83ae1ba09b04b5340e5ef958abfc5f619306677ba1a24983497b7d9cdc7a8"
+  },
+  {
+    "id": "indicator",
+    "title": "Indicator",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Indicator.",
+    "docs_anchor": "#indicator",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nexternalTypes:\n  - RadioGroupItem[]\nitems:\n  indicator:\n    - start\n    - end\n    - hidden\n  variant:\n    - list\n    - card\n    - table\nprops:\n  indicator: 'hidden'\n  orientation: 'horizontal'\n  variant: 'table'\n  defaultValue: 'System'\n  items:\n    - label: 'System'\n      icon: 'i-lucide-monitor'\n      value: 'System'\n      class: 'w-20'\n    - label: 'Light'\n      icon: 'i-lucide-sun'\n      value: 'Light'\n      class: 'w-20'\n    - label: 'Dark'\n      icon: 'i-lucide-moon'\n      value: 'Dark'\n      class: 'w-20'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "indicator": "hidden",
+      "orientation": "horizontal",
+      "variant": "table",
+      "defaultValue": "System",
+      "items": [
+        {
+          "label": "System",
+          "icon": "i-lucide-monitor",
+          "value": "System",
+          "class": "w-20"
+        },
+        {
+          "label": "Light",
+          "icon": "i-lucide-sun",
+          "value": "Light",
+          "class": "w-20"
+        },
+        {
+          "label": "Dark",
+          "icon": "i-lucide-moon",
+          "value": "Dark",
+          "class": "w-20"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/indicator.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"indicator\": \"hidden\",\n  \"orientation\": \"horizontal\",\n  \"variant\": \"table\",\n  \"defaultValue\": \"System\",\n  \"items\": [{\"label\":\"System\",\"icon\":\"i-lucide-monitor\",\"value\":\"System\",\"class\":\"w-20\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\",\"value\":\"Light\",\"class\":\"w-20\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\",\"value\":\"Dark\",\"class\":\"w-20\"}]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "24139fec1e21a496b2038d0d16dfe1eda6ee215162a013149b194d74cc3eb9d5"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  disabled: true\n  defaultValue: 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "defaultValue": "System",
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "radio-group/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"defaultValue\": \"System\",\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <URadioGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c147ff94d9e9bb1c4aa4b85b6899142f53ce8e3af9a20c8623ca60416c0d6081"
+  }
+]

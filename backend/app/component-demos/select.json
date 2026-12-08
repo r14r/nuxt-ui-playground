@@ -1,0 +1,881 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - modelValue\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bb18a5682b88d8be73b2e4cd351737659dd933713913cd7430ab1b966faea0aa"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bb18a5682b88d8be73b2e4cd351737659dd933713913cd7430ab1b966faea0aa"
+  },
+  {
+    "id": "items-2",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - SelectItem[]\nprops:\n  modelValue: 'backlog'\n  items:\n    - label: 'Backlog'\n      value: 'backlog'\n    - label: 'Todo'\n      value: 'todo'\n    - label: 'In Progress'\n      value: 'in_progress'\n    - label: 'Done'\n      value: 'done'\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "backlog",
+      "items": [
+        {
+          "label": "Backlog",
+          "value": "backlog"
+        },
+        {
+          "label": "Todo",
+          "value": "todo"
+        },
+        {
+          "label": "In Progress",
+          "value": "in_progress"
+        },
+        {
+          "label": "Done",
+          "value": "done"
+        }
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/items-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"backlog\",\n  \"items\": [{\"label\":\"Backlog\",\"value\":\"backlog\"},{\"label\":\"Todo\",\"value\":\"todo\"},{\"label\":\"In Progress\",\"value\":\"in_progress\"},{\"label\":\"Done\",\"value\":\"done\"}],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9e1aadbe5aefb4608bab64be95ffd288361e26cda687d85fac2249c6b14aa4dc"
+  },
+  {
+    "id": "items-3",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Apple'\n  items:\n    - - Apple\n      - Banana\n      - Blueberry\n      - Grapes\n      - Pineapple\n    - - Aubergine\n      - Broccoli\n      - Carrot\n      - Courgette\n      - Leek\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Apple",
+      "items": [
+        "- Apple"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/items-3.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Apple\",\n  \"items\": [\"- Apple\"]\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3168e70e1429a340e076f1e032792b057cadc27c3cd0a6470d0ff374d6f3fa11"
+  },
+  {
+    "id": "value-key",
+    "title": "Value Key",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Value Key.",
+    "docs_anchor": "#value-key",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - valueKey\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - SelectItem[]\nprops:\n  modelValue: 'backlog'\n  valueKey: 'id'\n  items:\n    - label: 'Backlog'\n      id: 'backlog'\n    - label: 'Todo'\n      id: 'todo'\n    - label: 'In Progress'\n      id: 'in_progress'\n    - label: 'Done'\n      id: 'done'\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "backlog",
+      "valueKey": "id",
+      "items": [
+        {
+          "label": "Backlog",
+          "id": "backlog"
+        },
+        {
+          "label": "Todo",
+          "id": "todo"
+        },
+        {
+          "label": "In Progress",
+          "id": "in_progress"
+        },
+        {
+          "label": "Done",
+          "id": "done"
+        }
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/value-key.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"backlog\",\n  \"valueKey\": \"id\",\n  \"items\": [{\"label\":\"Backlog\",\"id\":\"backlog\"},{\"label\":\"Todo\",\"id\":\"todo\"},{\"label\":\"In Progress\",\"id\":\"in_progress\"},{\"label\":\"Done\",\"id\":\"done\"}],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0184bd439d3a3d11e928fec69823794b9060c9c8c6a514eee69e5d2c24d6a1e9"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\n  - multiple\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue:\n    - Backlog\n    - Todo\n  multiple: true\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Backlog",
+        "Todo"
+      ],
+      "multiple": true,
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Backlog\",\"Todo\"],\n  \"multiple\": true,\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "25d74e52dbca4037678bbcb8233729fe3658ec6cbdb1740cd7a2562ff6ac0e89"
+  },
+  {
+    "id": "placeholder",
+    "title": "Placeholder",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Placeholder.",
+    "docs_anchor": "#placeholder",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nprops:\n  placeholder: 'Select status'\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "placeholder": "Select status",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/placeholder.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"placeholder\": \"Select status\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9243c372ace64027733614bdd0f8d311c21a86b1e76812b211afb09148117155"
+  },
+  {
+    "id": "content",
+    "title": "Content",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Content.",
+    "docs_anchor": "#content",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nitems:\n  content.align:\n    - start\n    - center\n    - end\n  content.side:\n    - right\n    - left\n    - top\n    - bottom\nprops:\n  modelValue: 'Backlog'\n  content:\n    align: center\n    side: bottom\n    sideOffset: 8\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "content": {
+        "align": "center",
+        "side": "bottom",
+        "sideOffset": 8
+      },
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/content.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"content\": {\"align\":\"center\",\"side\":\"bottom\",\"sideOffset\":8},\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a6856daedd424b01d2a48fe0cdc8583e6f22e739f04de57f88c8b46fc03b2cf9"
+  },
+  {
+    "id": "position",
+    "title": "Position",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Position.",
+    "docs_anchor": "#position",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nitems:\n  content.position:\n    - item-aligned\n    - popper\nprops:\n  modelValue: 'Todo'\n  content:\n    position: item-aligned\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Todo",
+      "content": {
+        "position": "item-aligned"
+      },
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/position.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Todo\",\n  \"content\": {\"position\":\"item-aligned\"},\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f301f23846ce61c1236db40cd5d58c07049daaf1ab4ac14e2dda0d42b3cf874f"
+  },
+  {
+    "id": "arrow",
+    "title": "Arrow",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Arrow.",
+    "docs_anchor": "#arrow",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\n  - arrow\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  arrow: true\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "arrow": true,
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/arrow.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"arrow\": true,\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "79338ada5268b7367272023ed3a729187cedc05509b9888f142eca4c9cad9e72"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  color: neutral\n  highlight: true\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "color": "neutral",
+      "highlight": true,
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"color\": \"neutral\",\n  \"highlight\": true,\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "73a572db4f1f2b49aec3919ac1a915e218ed2c93ba119a65a19a431cd09d11c6"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  color: neutral\n  variant: subtle\n  highlight: false\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "color": "neutral",
+      "variant": "subtle",
+      "highlight": false,
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"color\": \"neutral\",\n  \"variant\": \"subtle\",\n  \"highlight\": false,\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4a3900d3d62d09bf31f0ade021adc722600377f7d77704f539d1e77002447bb8"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  size: xl\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "size": "xl",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"size\": \"xl\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "62e37cf31b2c1895b0db1301aad836a05989773804a52af79f3aeb67b94f4ea5"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  icon: 'i-lucide-search'\n  size: md\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "icon": "i-lucide-search",
+      "size": "md",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"icon\": \"i-lucide-search\",\n  \"size\": \"md\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e7c4b16a5153cb7f8a664c92af25110c9fc42669fc3dc196d87a28e354bd1cdc"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  trailingIcon: 'i-lucide-arrow-down'\n  size: md\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "trailingIcon": "i-lucide-arrow-down",
+      "size": "md",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"trailingIcon\": \"i-lucide-arrow-down\",\n  \"size\": \"md\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ab43bef001d4a4c1ef27b0fb2d00406751c43a61403359602ef2501f24b37e5c"
+  },
+  {
+    "id": "selected-icon",
+    "title": "Selected Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Selected Icon.",
+    "docs_anchor": "#selected-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  selectedIcon: 'i-lucide-flame'\n  size: md\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "selectedIcon": "i-lucide-flame",
+      "size": "md",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/selected-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"selectedIcon\": \"i-lucide-flame\",\n  \"size\": \"md\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a5b257aa7ec1fb9a6174bc6c684d245edbddbd1cec99bedfd15f1e00722eeae9"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\n  - avatar.loading\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Nuxt'\n  avatar:\n    src: 'https://github.com/nuxt.png'\n    loading: lazy\n  items:\n    - Nuxt\n    - NuxtHub\n    - NuxtLabs\n    - Nuxt Modules\n    - Nuxt Community\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Nuxt",
+      "avatar": {
+        "src": "https://github.com/nuxt.png",
+        "loading": "lazy"
+      },
+      "items": [
+        "Nuxt",
+        "NuxtHub",
+        "NuxtLabs",
+        "Nuxt Modules",
+        "Nuxt Community"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/avatar.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Nuxt\",\n  \"avatar\": {\"src\":\"https://github.com/nuxt.png\",\"loading\":\"lazy\"},\n  \"items\": [\"Nuxt\",\"NuxtHub\",\"NuxtLabs\",\"Nuxt Modules\",\"Nuxt Community\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "369e8e520d4842152c4f69258a6c30bf6164fe18f445b1eaf54a50a0c9bdf254"
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading.",
+    "docs_anchor": "#loading",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  loading: true\n  trailing: false\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "loading": true,
+      "trailing": false,
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/loading.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"loading\": true,\n  \"trailing\": false,\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f372cb26288f992ad387062a9b6ba4e619f02a13a026d084748a8916d31c8294"
+  },
+  {
+    "id": "loading-icon",
+    "title": "Loading Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading Icon.",
+    "docs_anchor": "#loading-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - modelValue\n  - class\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue: 'Backlog'\n  loading: true\n  loadingIcon: 'i-lucide-loader'\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Backlog",
+      "loading": true,
+      "loadingIcon": "i-lucide-loader",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/loading-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Backlog\",\n  \"loading\": true,\n  \"loadingIcon\": \"i-lucide-loader\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d0b3a5d4b5d5c25b9c8d13485e2449c25c3f9802f6e61b51036b888201b99d24"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - items\n  - placeholder\n  - class\nexternal:\n  - items\nprops:\n  disabled: true\n  placeholder: 'Select status'\n  items:\n    - Backlog\n    - Todo\n    - In Progress\n    - Done\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "placeholder": "Select status",
+      "items": [
+        "Backlog",
+        "Todo",
+        "In Progress",
+        "Done"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"placeholder\": \"Select status\",\n  \"items\": [\"Backlog\",\"Todo\",\"In Progress\",\"Done\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d6043c39dca9b0e8e08ef7f79193b05088c352c217f6fd3abdb1aca00bd35409"
+  },
+  {
+    "id": "with-items-type",
+    "title": "With items type",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With items type.",
+    "docs_anchor": "#with-items-type",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - modelValue\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - SelectItem[]\nprops:\n  modelValue: 'Apple'\n  items:\n    - type: 'label'\n      label: 'Fruits'\n    - Apple\n    - Banana\n    - Blueberry\n    - Grapes\n    - Pineapple\n    - type: 'separator'\n    - type: 'label'\n      label: 'Vegetables'\n    - Aubergine\n    - Broccoli\n    - Carrot\n    - Courgette\n    - Leek\n  class: 'w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "Apple",
+      "items": [
+        {
+          "type": "label",
+          "label": "Fruits"
+        },
+        "Apple",
+        "Banana",
+        "Blueberry",
+        "Grapes",
+        "Pineapple",
+        {
+          "type": "separator"
+        },
+        {
+          "type": "label",
+          "label": "Vegetables"
+        },
+        "Aubergine",
+        "Broccoli",
+        "Carrot",
+        "Courgette",
+        "Leek"
+      ],
+      "class": "w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "select/with-items-type.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"Apple\",\n  \"items\": [{\"type\":\"label\",\"label\":\"Fruits\"},\"Apple\",\"Banana\",\"Blueberry\",\"Grapes\",\"Pineapple\",{\"type\":\"separator\"},{\"type\":\"label\",\"label\":\"Vegetables\"},\"Aubergine\",\"Broccoli\",\"Carrot\",\"Courgette\",\"Leek\"],\n  \"class\": \"w-48\"\n})\n</script>\n\n<template>\n  <USelect v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d8cf619d2678cd9962c2c42a3f8e7ddf3d415792797f4eaeee7f26b6bbc7b1d8"
+  },
+  {
+    "id": "items-icon",
+    "title": "With icon in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With icon in items.",
+    "docs_anchor": "#with-icon-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectItemsIconExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectItemsIconExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SelectItem } from '@nuxt/ui'\n\nconst items = ref([\n  {\n    label: 'Backlog',\n    value: 'backlog',\n    icon: 'i-lucide-circle-help'\n  },\n  {\n    label: 'Todo',\n    value: 'todo',\n    icon: 'i-lucide-circle-plus'\n  },\n  {\n    label: 'In Progress',\n    value: 'in_progress',\n    icon: 'i-lucide-circle-arrow-up'\n  },\n  {\n    label: 'Done',\n    value: 'done',\n    icon: 'i-lucide-circle-check'\n  }\n] satisfies SelectItem[])\n\nconst value = ref(items.value[0]?.value)\n\nconst icon = computed(() => items.value.find(item => item.value === value.value)?.icon)\n</script>\n\n<template>\n  <USelect v-model=\"value\" :items=\"items\" value-key=\"value\" :icon=\"icon\" class=\"w-48\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "select-items-icon-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/items-icon.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "55e859a376d94a09647d57186e1b288ad2e60bf12024fe86409507d6f9478723",
+    "generated_sha256": "9d7f4e146de262f0c4ebc718323d9b041e8e6c76917d7647f76cd82ebb835a8f",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "items-avatar",
+    "title": "With avatar in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With avatar in items.",
+    "docs_anchor": "#with-avatar-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectItemsAvatarExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectItemsAvatarExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SelectItem } from '@nuxt/ui'\n\nconst items = ref([\n  {\n    label: 'benjamincanac',\n    value: 'benjamincanac',\n    avatar: {\n      src: 'https://github.com/benjamincanac.png',\n      alt: 'benjamincanac',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'HugoRCD',\n    value: 'HugoRCD',\n    avatar: {\n      src: 'https://github.com/HugoRCD.png',\n      alt: 'HugoRCD',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'atinux',\n    value: 'atinux',\n    avatar: {\n      src: 'https://github.com/atinux.png',\n      alt: 'atinux',\n      loading: 'lazy' as const\n    }\n  },\n  {\n    label: 'romhml',\n    value: 'romhml',\n    avatar: {\n      src: 'https://github.com/romhml.png',\n      alt: 'romhml',\n      loading: 'lazy' as const\n    }\n  }\n] satisfies SelectItem[])\n\nconst value = ref(items.value[0]?.value)\n\nconst avatar = computed(() => items.value.find(item => item.value === value.value)?.avatar)\n</script>\n\n<template>\n  <USelect v-model=\"value\" :items=\"items\" value-key=\"value\" :avatar=\"avatar\" class=\"w-48\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "select-items-avatar-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/items-avatar.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "7941eb9fa80364f70a63f003318bf34d27821d1ee464515a48ef891f8babef2d",
+    "generated_sha256": "38774a3991a7255c8f9e92832b9126415e86de9e69638d8defa0daf820c178d8",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "items-chip",
+    "title": "With chip in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With chip in items.",
+    "docs_anchor": "#with-chip-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectItemsChipExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectItemsChipExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SelectItem, ChipProps } from '@nuxt/ui'\n\nconst items = ref([\n  {\n    label: 'bug',\n    value: 'bug',\n    chip: {\n      color: 'error'\n    }\n  },\n  {\n    label: 'feature',\n    value: 'feature',\n    chip: {\n      color: 'success'\n    }\n  },\n  {\n    label: 'enhancement',\n    value: 'enhancement',\n    chip: {\n      color: 'info'\n    }\n  }\n] satisfies SelectItem[])\n\nconst value = ref(items.value[0]?.value)\n</script>\n\n<template>\n  <USelect v-model=\"value\" :items=\"items\" value-key=\"value\" class=\"w-48\">\n    <template #leading=\"{ item, ui }\">\n      <UChip\n        v-if=\"item\"\n        v-bind=\"item.chip\"\n        inset\n        standalone\n        :size=\"(ui.itemLeadingChipSize() as ChipProps['size'])\"\n        :class=\"ui.itemLeadingChip()\"\n      />\n    </template>\n  </USelect>\n</template>",
+    "directive": "component-example",
+    "official_example": "select-items-chip-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/items-chip.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "16f53a2a930f33e3320a09343a8ac68ed3e25efba3a4567c8e6e886382764bbe",
+    "generated_sha256": "b32a72a92dfa750c77165a0c1f6f15a22b11ae3e51135bb3d7cd561ce7670550",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "open",
+    "title": "Control open state",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control open state.",
+    "docs_anchor": "#control-open-state",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectOpenExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectOpenExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst open = ref(false)\nconst items = ref(['Backlog', 'Todo', 'In Progress', 'Done'])\nconst value = ref('Backlog')\n\ndefineShortcuts({\n  o: () => open.value = !open.value\n})\n</script>\n\n<template>\n  <USelect v-model=\"value\" v-model:open=\"open\" :items=\"items\" class=\"w-48\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "select-open-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/open.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "ec568b9a830c8b8836dbe1da423288a882ef04708c7887d418784a5377942a73",
+    "generated_sha256": "8b34f76b853c081f1d1f68b0636f13b6d7580b5cfd720395db771b7c9e288bf2",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "icon-2",
+    "title": "With rotating icon",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With rotating icon.",
+    "docs_anchor": "#with-rotating-icon",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectIconExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectIconExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst items = ref(['Backlog', 'Todo', 'In Progress', 'Done'])\nconst value = ref('Backlog')\n</script>\n\n<template>\n  <USelect\n    v-model=\"value\"\n    :items=\"items\"\n    :ui=\"{\n      trailingIcon: 'group-data-[state=open]:rotate-180 transition-transform duration-200'\n    }\"\n    class=\"w-48\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "select-icon-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/icon-2.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "c105547fac02b98fbd139611d8f1ebb339e910ddf5465db70bec459a8051915a",
+    "generated_sha256": "d4abaf034193467e53476f59e2d0f1d1525dd68c0d319cd80308b3bdbd660c39",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "fetch",
+    "title": "With fetched items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With fetched items.",
+    "docs_anchor": "#with-fetched-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectFetchExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectFetchExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AvatarProps } from '@nuxt/ui'\n\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'typicode-users',\n  transform: (data: { id: number, name: string }[]) => {\n    return data?.map(user => ({\n      label: user.name,\n      value: String(user.id),\n      avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const }\n    }))\n  },\n  immediate: false\n})\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n</script>\n\n<template>\n  <USelect\n    :items=\"users\"\n    :loading=\"status === 'pending'\"\n    icon=\"i-lucide-user\"\n    placeholder=\"Select user\"\n    value-key=\"value\"\n    class=\"w-48\"\n    @update:open=\"onOpen\"\n  >\n    <template #leading=\"{ item, ui }\">\n      <UAvatar\n        v-if=\"item\"\n        v-bind=\"item.avatar\"\n        :size=\"(ui.leadingAvatarSize() as AvatarProps['size'])\"\n        :class=\"ui.leadingAvatar()\"\n      />\n    </template>\n  </USelect>\n</template>",
+    "directive": "component-example",
+    "official_example": "select-fetch-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/fetch.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "5805978fbe1f868b601177e2cd46c6f1f49a87ea499078a24cdde720a148cffb",
+    "generated_sha256": "de14022c4cb1b6264445b9d141de307afdd8d5ab5b5895b9acb340c2ea623ee0",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "infinite-scroll",
+    "title": "With infinite scroll",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With infinite scroll.",
+    "docs_anchor": "#with-infinite-scroll",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectInfiniteScrollExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectInfiniteScrollExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { useInfiniteScroll } from '@vueuse/core'\n\ntype User = {\n  firstName: string\n}\n\ntype UserResponse = {\n  users: User[]\n  total: number\n  skip: number\n  limit: number\n}\n\nconst skip = ref(0)\n\nconst { data, status, execute } = await useLazyFetch('https://dummyjson.com/users?limit=10&select=firstName', {\n  key: 'select-users-infinite-scroll',\n  query: { skip },\n  transform: (data?: UserResponse) => {\n    return data?.users.map(user => user.firstName)\n  },\n  immediate: false\n})\n\nconst users = ref<string[]>([])\n\nwatch(data, () => {\n  users.value = [\n    ...users.value,\n    ...(data.value || [])\n  ]\n})\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n\nconst select = useTemplateRef('select')\n\nonMounted(() => {\n  useInfiniteScroll(() => select.value?.viewportRef, () => {\n    skip.value += 10\n  }, {\n    canLoadMore: () => {\n      return status.value !== 'pending'\n    }\n  })\n})\n</script>\n\n<template>\n  <USelect\n    ref=\"select\"\n    placeholder=\"Select user\"\n    :items=\"users\"\n    @update:open=\"onOpen\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "select-infinite-scroll-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/infinite-scroll.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "b2f4947f1e88132511270abc322fa9c179136e76b1a4f65abc96d55bcb05bd55",
+    "generated_sha256": "1070f9deab96d61b06ea6df7331b85f0eec8cb400abfd011b36a8ae1476e643d",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "content-width",
+    "title": "With full content width",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With full content width.",
+    "docs_anchor": "#with-full-content-width",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/select/SelectContentWidthExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/select/SelectContentWidthExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst value = ref<string>()\n\nconst { data: users, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'typicode-users-email',\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({\n      label: user.name,\n      email: user.email,\n      value: String(user.id),\n      avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const }\n    }))\n  },\n  immediate: false\n})\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n</script>\n\n<template>\n  <USelect\n    v-model=\"value\"\n    :items=\"users\"\n    placeholder=\"Select user\"\n    value-key=\"value\"\n    :ui=\"{ content: 'min-w-fit' }\"\n    class=\"w-48\"\n    @update:open=\"onOpen\"\n  >\n    <template #item-label=\"{ item }\">\n      {{ item.label }}\n\n      <span class=\"text-muted\">\n        {{ item.email }}\n      </span>\n    </template>\n  </USelect>\n</template>",
+    "directive": "component-example",
+    "official_example": "select-content-width-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "select/content-width.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "b45f8805da019ccc506543f4189a9d0a6a6a36823bdbbf552488c298936269f4",
+    "generated_sha256": "d125f4fd8c7baa94fe3f2c89c3a9385e69b62fc377fad33338789d8a0c262ddd",
+    "sync_source": "github-archive"
+  }
+]

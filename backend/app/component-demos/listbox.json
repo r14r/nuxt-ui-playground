@@ -1,0 +1,845 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - modelValue.label\n  - modelValue.icon\n  - modelValue.value\n  - items\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - ListboxItem[]\nprops:\n  modelValue:\n    label: 'France'\n    icon: 'i-lucide-map-pin'\n    value: 'FR'\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n    - label: 'Netherlands'\n      icon: 'i-lucide-map-pin'\n      value: 'NL'\n    - label: 'Poland'\n      icon: 'i-lucide-map-pin'\n      value: 'PL'\n    - label: 'Belgium'\n      icon: 'i-lucide-map-pin'\n      value: 'BE'\n    - label: 'Portugal'\n      icon: 'i-lucide-map-pin'\n      value: 'PT'\n    - label: 'Austria'\n      icon: 'i-lucide-map-pin'\n      value: 'AT'\n    - label: 'Sweden'\n      icon: 'i-lucide-map-pin'\n      value: 'SE'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": {
+        "label": "France",
+        "icon": "i-lucide-map-pin",
+        "value": "FR"
+      },
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        },
+        {
+          "label": "Netherlands",
+          "icon": "i-lucide-map-pin",
+          "value": "NL"
+        },
+        {
+          "label": "Poland",
+          "icon": "i-lucide-map-pin",
+          "value": "PL"
+        },
+        {
+          "label": "Belgium",
+          "icon": "i-lucide-map-pin",
+          "value": "BE"
+        },
+        {
+          "label": "Portugal",
+          "icon": "i-lucide-map-pin",
+          "value": "PT"
+        },
+        {
+          "label": "Austria",
+          "icon": "i-lucide-map-pin",
+          "value": "AT"
+        },
+        {
+          "label": "Sweden",
+          "icon": "i-lucide-map-pin",
+          "value": "SE"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": {\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"},{\"label\":\"Netherlands\",\"icon\":\"i-lucide-map-pin\",\"value\":\"NL\"},{\"label\":\"Poland\",\"icon\":\"i-lucide-map-pin\",\"value\":\"PL\"},{\"label\":\"Belgium\",\"icon\":\"i-lucide-map-pin\",\"value\":\"BE\"},{\"label\":\"Portugal\",\"icon\":\"i-lucide-map-pin\",\"value\":\"PT\"},{\"label\":\"Austria\",\"icon\":\"i-lucide-map-pin\",\"value\":\"AT\"},{\"label\":\"Sweden\",\"icon\":\"i-lucide-map-pin\",\"value\":\"SE\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4069a43aebbb59aff6b750efa09c809cb6cfbccdf79864e09fa8b58641f05d27"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  items:\n    - label: 'France'\n      description: 'The Hexagon'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      description: 'The Federal Republic'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      description: 'The Boot'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      description: 'The Bull Skin'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "France",
+          "description": "The Hexagon",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "description": "The Federal Republic",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "description": "The Boot",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "description": "The Bull Skin",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"France\",\"description\":\"The Hexagon\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"description\":\"The Federal Republic\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"description\":\"The Boot\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"description\":\"The Bull Skin\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c816a6b062e48892ec00592f73fb50d83b524d3e355a9d85b03735fbbfbdd02c"
+  },
+  {
+    "id": "items-2",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[][]\nprops:\n  items:\n    - - label: 'France'\n        icon: 'i-lucide-map-pin'\n        value: 'FR'\n      - label: 'Germany'\n        icon: 'i-lucide-map-pin'\n        value: 'DE'\n      - label: 'Italy'\n        icon: 'i-lucide-map-pin'\n        value: 'IT'\n    - - label: 'Brazil'\n        icon: 'i-lucide-map-pin'\n        value: 'BR'\n      - label: 'Argentina'\n        icon: 'i-lucide-map-pin'\n        value: 'AR'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "- label": "Brazil",
+          "icon": "i-lucide-map-pin",
+          "value": "BR"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/items-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"- label\":\"Brazil\",\"icon\":\"i-lucide-map-pin\",\"value\":\"BR\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "efaca144dad03066ff80923f3af4969981f1642c5fe583278892f989140343df"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\n  - multiple\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  multiple: true\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "multiple": true,
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"multiple\": true,\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6a63a17e3147072d1ed9b5aa0b406ff9e1309a8a54944aba0447b9eb36ca9948"
+  },
+  {
+    "id": "value-key",
+    "title": "Value Key",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Value Key.",
+    "docs_anchor": "#value-key",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - modelValue\n  - valueKey\n  - items\n  - class\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - ListboxItem[]\nprops:\n  modelValue: 'FR'\n  valueKey: 'value'\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "FR",
+      "valueKey": "value",
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/value-key.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"FR\",\n  \"valueKey\": \"value\",\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4f25684f3b81bfb4989bb6d946f63311d5e205723425a8cda2e45d436c70fcca"
+  },
+  {
+    "id": "filter",
+    "title": "Filter",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Filter.",
+    "docs_anchor": "#filter",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  filter:\n    placeholder: 'Filter...'\n    icon: 'i-lucide-search'\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n    - label: 'Netherlands'\n      icon: 'i-lucide-map-pin'\n      value: 'NL'\n    - label: 'Poland'\n      icon: 'i-lucide-map-pin'\n      value: 'PL'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "filter": {
+        "placeholder": "Filter...",
+        "icon": "i-lucide-search"
+      },
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        },
+        {
+          "label": "Netherlands",
+          "icon": "i-lucide-map-pin",
+          "value": "NL"
+        },
+        {
+          "label": "Poland",
+          "icon": "i-lucide-map-pin",
+          "value": "PL"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/filter.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"filter\": {\"placeholder\":\"Filter...\",\"icon\":\"i-lucide-search\"},\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"},{\"label\":\"Netherlands\",\"icon\":\"i-lucide-map-pin\",\"value\":\"NL\"},{\"label\":\"Poland\",\"icon\":\"i-lucide-map-pin\",\"value\":\"PL\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d360049941c6b531d5685a7ce209d6b68725500b1b5fd631e1526830597f4d6e"
+  },
+  {
+    "id": "selected-icon",
+    "title": "Selected Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Selected Icon.",
+    "docs_anchor": "#selected-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - modelValue\n  - valueKey\n  - class\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - ListboxItem[]\nprops:\n  modelValue: 'FR'\n  selectedIcon: 'i-lucide-flame'\n  valueKey: 'value'\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "FR",
+      "selectedIcon": "i-lucide-flame",
+      "valueKey": "value",
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/selected-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"FR\",\n  \"selectedIcon\": \"i-lucide-flame\",\n  \"valueKey\": \"value\",\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "eb00d006ecaddc20a6c286f552d080d7b036924051a793d20aeda0c2672c1048"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  size: xl\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e7ae00b08d0607d61e20b2652e42b0f47eae896c8226cf0f0d66e24128570706"
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading.",
+    "docs_anchor": "#loading",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  loading: true\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "loading": true,
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/loading.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"loading\": true,\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "fbfb41163dc3a672cfc6bdbceb8832c2bf0ab55ba398c66c8e85b471876b3c93"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  disabled: true\n  items:\n    - label: 'France'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "items": [
+        {
+          "label": "France",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"items\": [{\"label\":\"France\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8be49906d0aa65b4fce094b575cb29642dd32336093fa3cf9e7a1eb5327ed5c3"
+  },
+  {
+    "id": "with-items-type",
+    "title": "With items type",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With items type.",
+    "docs_anchor": "#with-items-type",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[][]\nprops:\n  items:\n    - - type: 'label'\n        label: 'Fruits'\n      - label: 'Apple'\n      - label: 'Banana'\n      - label: 'Blueberry'\n      - label: 'Grapes'\n      - label: 'Pineapple'\n    - - type: 'label'\n        label: 'Vegetables'\n      - label: 'Aubergine'\n      - label: 'Broccoli'\n      - label: 'Carrot'\n      - label: 'Courgette'\n      - label: 'Leek'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- type": "label",
+          "label": "Fruits"
+        },
+        {
+          "- type": "label",
+          "label": "Vegetables"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/with-items-type.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- type\":\"label\",\"label\":\"Fruits\"},{\"- type\":\"label\",\"label\":\"Vegetables\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e0a533bfc2d3e64ea261371fcb40beef02dce0ad710ad7bbce8ae7e9405b50cf"
+  },
+  {
+    "id": "with-icon-in-items",
+    "title": "With icon in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With icon in items.",
+    "docs_anchor": "#with-icon-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  items:\n    - label: 'Backlog'\n      icon: 'i-lucide-circle-help'\n      value: 'backlog'\n    - label: 'Todo'\n      icon: 'i-lucide-circle-plus'\n      value: 'todo'\n    - label: 'In Progress'\n      icon: 'i-lucide-circle-arrow-up'\n      value: 'in_progress'\n    - label: 'Done'\n      icon: 'i-lucide-circle-check'\n      value: 'done'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Backlog",
+          "icon": "i-lucide-circle-help",
+          "value": "backlog"
+        },
+        {
+          "label": "Todo",
+          "icon": "i-lucide-circle-plus",
+          "value": "todo"
+        },
+        {
+          "label": "In Progress",
+          "icon": "i-lucide-circle-arrow-up",
+          "value": "in_progress"
+        },
+        {
+          "label": "Done",
+          "icon": "i-lucide-circle-check",
+          "value": "done"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/with-icon-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Backlog\",\"icon\":\"i-lucide-circle-help\",\"value\":\"backlog\"},{\"label\":\"Todo\",\"icon\":\"i-lucide-circle-plus\",\"value\":\"todo\"},{\"label\":\"In Progress\",\"icon\":\"i-lucide-circle-arrow-up\",\"value\":\"in_progress\"},{\"label\":\"Done\",\"icon\":\"i-lucide-circle-check\",\"value\":\"done\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "517dff40f1dd699c48dfb6798fd9fdfd76f43483c678a6845acf95109e2b79bb"
+  },
+  {
+    "id": "with-avatar-in-items",
+    "title": "With avatar in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With avatar in items.",
+    "docs_anchor": "#with-avatar-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  items:\n    - label: 'benjamincanac'\n      avatar:\n        src: 'https://github.com/benjamincanac.png'\n    - label: 'HugoRCD'\n      avatar:\n        src: 'https://github.com/HugoRCD.png'\n    - label: 'atinux'\n      avatar:\n        src: 'https://github.com/atinux.png'\n    - label: 'romhml'\n      avatar:\n        src: 'https://github.com/romhml.png'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "benjamincanac",
+          "avatar": {
+            "src": "https://github.com/benjamincanac.png"
+          }
+        },
+        {
+          "label": "HugoRCD",
+          "avatar": {
+            "src": "https://github.com/HugoRCD.png"
+          }
+        },
+        {
+          "label": "atinux",
+          "avatar": {
+            "src": "https://github.com/atinux.png"
+          }
+        },
+        {
+          "label": "romhml",
+          "avatar": {
+            "src": "https://github.com/romhml.png"
+          }
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/with-avatar-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\"}},{\"label\":\"HugoRCD\",\"avatar\":{\"src\":\"https://github.com/HugoRCD.png\"}},{\"label\":\"atinux\",\"avatar\":{\"src\":\"https://github.com/atinux.png\"}},{\"label\":\"romhml\",\"avatar\":{\"src\":\"https://github.com/romhml.png\"}}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "04ef179454a451c7e56283ee54f4dcd79eb0f79ee0933967cba00778ea499c33"
+  },
+  {
+    "id": "with-chip-in-items",
+    "title": "With chip in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With chip in items.",
+    "docs_anchor": "#with-chip-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  items:\n    - label: 'bug'\n      chip:\n        color: 'error'\n    - label: 'feature'\n      chip:\n        color: 'success'\n    - label: 'enhancement'\n      chip:\n        color: 'info'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "bug",
+          "chip": {
+            "color": "error"
+          }
+        },
+        {
+          "label": "feature",
+          "chip": {
+            "color": "success"
+          }
+        },
+        {
+          "label": "enhancement",
+          "chip": {
+            "color": "info"
+          }
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/with-chip-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"bug\",\"chip\":{\"color\":\"error\"}},{\"label\":\"feature\",\"chip\":{\"color\":\"success\"}},{\"label\":\"enhancement\",\"chip\":{\"color\":\"info\"}}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c9695a5c4c3b95f43712f7051484d7e8e9727e1310b7d222583b4946b6178b8b"
+  },
+  {
+    "id": "with-description-in-items",
+    "title": "With description in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With description in items.",
+    "docs_anchor": "#with-description-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ListboxItem[]\nprops:\n  items:\n    - label: 'France'\n      description: 'The Hexagon'\n      icon: 'i-lucide-map-pin'\n      value: 'FR'\n    - label: 'Germany'\n      description: 'The Federal Republic'\n      icon: 'i-lucide-map-pin'\n      value: 'DE'\n    - label: 'Italy'\n      description: 'The Boot'\n      icon: 'i-lucide-map-pin'\n      value: 'IT'\n    - label: 'Spain'\n      description: 'The Bull Skin'\n      icon: 'i-lucide-map-pin'\n      value: 'ES'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "France",
+          "description": "The Hexagon",
+          "icon": "i-lucide-map-pin",
+          "value": "FR"
+        },
+        {
+          "label": "Germany",
+          "description": "The Federal Republic",
+          "icon": "i-lucide-map-pin",
+          "value": "DE"
+        },
+        {
+          "label": "Italy",
+          "description": "The Boot",
+          "icon": "i-lucide-map-pin",
+          "value": "IT"
+        },
+        {
+          "label": "Spain",
+          "description": "The Bull Skin",
+          "icon": "i-lucide-map-pin",
+          "value": "ES"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "listbox/with-description-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"France\",\"description\":\"The Hexagon\",\"icon\":\"i-lucide-map-pin\",\"value\":\"FR\"},{\"label\":\"Germany\",\"description\":\"The Federal Republic\",\"icon\":\"i-lucide-map-pin\",\"value\":\"DE\"},{\"label\":\"Italy\",\"description\":\"The Boot\",\"icon\":\"i-lucide-map-pin\",\"value\":\"IT\"},{\"label\":\"Spain\",\"description\":\"The Bull Skin\",\"icon\":\"i-lucide-map-pin\",\"value\":\"ES\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UListbox v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c816a6b062e48892ec00592f73fb50d83b524d3e355a9d85b03735fbbfbdd02c"
+  },
+  {
+    "id": "model-value",
+    "title": "Control selected item(s)",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control selected item(s).",
+    "docs_anchor": "#control-selected-item-s",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxModelValueExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxModelValueExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ListboxItem } from '@nuxt/ui'\n\nconst items: ListboxItem[] = [\n  { label: 'France', icon: 'i-lucide-map-pin', value: 'FR' },\n  { label: 'Germany', icon: 'i-lucide-map-pin', value: 'DE' },\n  { label: 'Italy', icon: 'i-lucide-map-pin', value: 'IT' },\n  { label: 'Spain', icon: 'i-lucide-map-pin', value: 'ES' },\n  { label: 'Netherlands', icon: 'i-lucide-map-pin', value: 'NL' },\n  { label: 'Poland', icon: 'i-lucide-map-pin', value: 'PL' }\n]\n\nconst value = ref<ListboxItem>(items[2]!)\n</script>\n\n<template>\n  <UListbox\n    v-model=\"value\"\n    :items=\"items\"\n    class=\"w-full\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-model-value-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/model-value.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "005f9b86800f7909569294b2731175fc3f32696b38de7d33963ae8c6931e8a89",
+    "generated_sha256": "0ddbc50c60ec9006b1cb600e75d9a17265cad1a9c5951128be32b5817f8383fa",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "search-term",
+    "title": "Control search term",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control search term.",
+    "docs_anchor": "#control-search-term",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxSearchTermExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxSearchTermExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst searchTerm = ref('F')\nconst items = ref([\n  { label: 'France', icon: 'i-lucide-map-pin', value: 'FR' },\n  { label: 'Germany', icon: 'i-lucide-map-pin', value: 'DE' },\n  { label: 'Italy', icon: 'i-lucide-map-pin', value: 'IT' },\n  { label: 'Spain', icon: 'i-lucide-map-pin', value: 'ES' },\n  { label: 'Netherlands', icon: 'i-lucide-map-pin', value: 'NL' },\n  { label: 'Poland', icon: 'i-lucide-map-pin', value: 'PL' }\n])\nconst value = ref()\n</script>\n\n<template>\n  <UListbox v-model=\"value\" v-model:search-term=\"searchTerm\" filter :items=\"items\" class=\"w-full\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-search-term-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/search-term.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "837d66651f151eef671263688728bd6f635e26a6994a53b21b6aabd7e7cac2dc",
+    "generated_sha256": "f9d062faf6aeeba22d2b2aef75c362cfc655d08608deaca07dc3f277bf83142a",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "ignore-filter",
+    "title": "With ignore filter",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With ignore filter.",
+    "docs_anchor": "#with-ignore-filter",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxIgnoreFilterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxIgnoreFilterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { refDebounced } from '@vueuse/core'\n\nconst searchTerm = ref('')\nconst searchTermDebounced = refDebounced(searchTerm, 200)\n\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'listbox-users-search',\n  query: { q: searchTermDebounced },\n  transform: (data: { id: number, name: string }[]) => {\n    return data?.map(user => ({\n      label: user.name,\n      value: String(user.id),\n      avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const }\n    }))\n  },\n  immediate: false\n})\n\nonMounted(() => {\n  execute()\n})\n</script>\n\n<template>\n  <UListbox\n    v-model:search-term=\"searchTerm\"\n    :items=\"users || []\"\n    :filter=\"{\n      icon: 'i-lucide-search',\n      loading: status === 'pending'\n    }\"\n    ignore-filter\n    class=\"w-full\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-ignore-filter-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/ignore-filter.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "ecb99a4cdf3a59beccfeca09e0e65855374971f28cb7e5ab473ea3d76c0c3901",
+    "generated_sha256": "a58a7c0c2a0f3002f9f5c1c3884b4ff50772a280f31a521dfe1406ee75050aa0",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "filter-fields",
+    "title": "With filter fields",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With filter fields.",
+    "docs_anchor": "#with-filter-fields",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxFilterFieldsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxFilterFieldsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'typicode-users-email',\n  transform: (data: { id: number, name: string, email: string }[]) => {\n    return data?.map(user => ({\n      label: user.name,\n      email: user.email,\n      value: String(user.id),\n      avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const }\n    }))\n  },\n  immediate: false\n})\n\nonMounted(() => {\n  execute()\n})\n</script>\n\n<template>\n  <UListbox\n    :items=\"users || []\"\n    :loading=\"status === 'pending'\"\n    :filter-fields=\"['label', 'email']\"\n    filter\n    class=\"w-full\"\n  >\n    <template #item-label=\"{ item }\">\n      {{ item.label }}\n\n      <span class=\"text-muted\">\n        {{ item.email }}\n      </span>\n    </template>\n  </UListbox>\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-filter-fields-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/filter-fields.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "1efb2a4f0938be0ecfd214a20323ebc624892e7b489b2417d1125dfabf71ef00",
+    "generated_sha256": "0bf1891c30fa30d0c421c82ac6eee490ccc235c6fcae5ba0044186d0e1f8ce28",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "virtualize",
+    "title": "With virtualization",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With virtualization.",
+    "docs_anchor": "#with-virtualization",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxVirtualizeExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxVirtualizeExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ListboxItem } from '@nuxt/ui'\n\nconst items: ListboxItem[] = Array.from({ length: 1000 }, (_, i) => ({\n  label: `Item ${i + 1}`,\n  icon: 'i-lucide-file',\n  value: i + 1\n}))\n\nconst value = ref<ListboxItem[]>([])\n</script>\n\n<template>\n  <UListbox\n    v-model=\"value\"\n    :items=\"items\"\n    multiple\n    virtualize\n    class=\"w-full\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-virtualize-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/virtualize.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "5f46c7c157cd4b45a938bf70a9e9f030f5de4f42d285966094685ec4a3f31a3f",
+    "generated_sha256": "fd86bef50dbc33d999b52a51667d4e88a2f1883435466c349442614546a31b18",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "transfer-list",
+    "title": "As a transfer list",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: As a transfer list.",
+    "docs_anchor": "#as-a-transfer-list",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/listbox/ListboxTransferListExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/listbox/ListboxTransferListExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ListboxItem } from '@nuxt/ui'\n\nconst items: ListboxItem[] = [\n  { label: 'France', icon: 'i-lucide-map-pin', value: 'FR' },\n  { label: 'Germany', icon: 'i-lucide-map-pin', value: 'DE' },\n  { label: 'Italy', icon: 'i-lucide-map-pin', value: 'IT' },\n  { label: 'Spain', icon: 'i-lucide-map-pin', value: 'ES' },\n  { label: 'Netherlands', icon: 'i-lucide-map-pin', value: 'NL' },\n  { label: 'Poland', icon: 'i-lucide-map-pin', value: 'PL' },\n  { label: 'Belgium', icon: 'i-lucide-map-pin', value: 'BE' },\n  { label: 'Portugal', icon: 'i-lucide-map-pin', value: 'PT' }\n]\n\nconst targetItems = ref<ListboxItem[]>([])\nconst sourceSelection = ref<ListboxItem[]>([])\nconst targetSelection = ref<ListboxItem[]>([])\n\nconst sourceItems = computed(() => items.filter(item => !targetItems.value.some(t => t.value === item.value)))\n\nfunction transferSelected() {\n  targetItems.value = [...targetItems.value, ...sourceSelection.value]\n  sourceSelection.value = []\n}\n\nfunction removeSelected() {\n  targetItems.value = targetItems.value.filter(item => !targetSelection.value.some(t => t.value === item.value))\n  targetSelection.value = []\n}\n</script>\n\n<template>\n  <div class=\"flex items-stretch gap-4 w-full\">\n    <div class=\"flex flex-col flex-1 gap-1\">\n      <span class=\"text-sm font-medium text-highlighted\">Available</span>\n\n      <UListbox\n        v-model=\"sourceSelection\"\n        :items=\"sourceItems\"\n        multiple\n        filter\n        class=\"size-full\"\n      />\n    </div>\n\n    <div class=\"flex flex-col items-center justify-center gap-1\">\n      <UButton\n        icon=\"i-lucide-chevron-right\"\n        color=\"neutral\"\n        variant=\"outline\"\n        :disabled=\"!sourceSelection.length\"\n        @click=\"transferSelected\"\n      />\n      <UButton\n        icon=\"i-lucide-chevron-left\"\n        color=\"neutral\"\n        variant=\"outline\"\n        :disabled=\"!targetSelection.length\"\n        @click=\"removeSelected\"\n      />\n    </div>\n\n    <div class=\"flex flex-col flex-1 gap-1\">\n      <span class=\"text-sm font-medium text-highlighted\">Selected</span>\n\n      <UListbox\n        v-model=\"targetSelection\"\n        :items=\"targetItems\"\n        multiple\n        filter\n        class=\"size-full\"\n      />\n    </div>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "listbox-transfer-list-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "listbox/transfer-list.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "1af6f4885b019d0bf6a9967b5337a78122a816d2f5105e994ca206d137288982",
+    "generated_sha256": "6cf2fb9fe49713a4a28589e9779a290c381cbc0355d27a7789ebf3a93a4fb464",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dashboard/DashboardPanelExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dashboard/DashboardPanelExample.vue",
+    "source_code": "<template>\n  <UDashboardPanel resizable>\n    <template #header>\n      <UDashboardNavbar title=\"Inbox\">\n        <template #leading>\n          <UDashboardSidebarCollapse />\n        </template>\n      </UDashboardNavbar>\n    </template>\n\n    <template #body>\n      <Placeholder class=\"h-full\" />\n    </template>\n  </UDashboardPanel>\n</template>",
+    "directive": "component-example",
+    "official_example": "dashboard-panel-example",
+    "preview": true,
+    "example_props": {
+      "minSize": 22,
+      "defaultSize": 35,
+      "maxSize": 40,
+      "class": "!min-h-96 h-136"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dashboard-panel/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2fb34593cac3f37a17d1a7d40b21c9e8f5de6da9491cfd5d42beb3734851b028",
+    "generated_sha256": "0dbb8363bc5f85b9e483053f3c90348a133e15aff76430b418799c9886252f42",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "resizable",
+    "title": "Resizable",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Resizable.",
+    "docs_anchor": "#resizable",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - minSize\n  - defaultSize\n  - maxSize\n  - class\nprops:\n  resizable: true\n  minSize: 22\n  defaultSize: 35\n  maxSize: 40\n  class: '!min-h-96'\nslots:\n  body: |\n\n    <Placeholder class=\"h-96\" />\nclass: '!p-0 !justify-start'\n---\n\n#body\n:placeholder{class=\"h-96\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "resizable": true,
+      "minSize": 22,
+      "defaultSize": 35,
+      "maxSize": 40,
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-panel/resizable.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"resizable\": true,\n  \"minSize\": 22,\n  \"defaultSize\": 35,\n  \"maxSize\": 40,\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UDashboardPanel v-bind=\"demoProps\">\n    <template #body>\n      <Placeholder class=\"h-96\" />\n    </template>\n  </UDashboardPanel>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "da126e1d56df1340eba04536c9e71c2b07e0c801695505f8a6738fd59a1dea55"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - resizable\nhide:\n  - class\nprops:\n  resizable: true\n  minSize: 22\n  defaultSize: 35\n  maxSize: 40\n  class: '!min-h-96'\nslots:\n  body: |\n\n    <Placeholder class=\"h-96\" />\nclass: '!p-0 !justify-start'\n---\n\n#body\n:placeholder{class=\"h-96\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "resizable": true,
+      "minSize": 22,
+      "defaultSize": 35,
+      "maxSize": 40,
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-panel/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"resizable\": true,\n  \"minSize\": 22,\n  \"defaultSize\": 35,\n  \"maxSize\": 40,\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UDashboardPanel v-bind=\"demoProps\">\n    <template #body>\n      <Placeholder class=\"h-96\" />\n    </template>\n  </UDashboardPanel>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "da126e1d56df1340eba04536c9e71c2b07e0c801695505f8a6738fd59a1dea55"
+  }
+]

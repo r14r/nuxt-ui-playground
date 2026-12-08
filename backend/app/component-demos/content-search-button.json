@@ -1,0 +1,75 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nignore:\n  - variant\nprops:\n  variant: 'subtle'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "subtle"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-search-button/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"subtle\"\n})\n</script>\n\n<template>\n  <UContentSearchButton v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9434080d52858f2c2c3f5d23b272c91a1bad9dd3c3c361c995171f0a23db4699"
+  },
+  {
+    "id": "collapsed",
+    "title": "Collapsed",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Collapsed.",
+    "docs_anchor": "#collapsed",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\nprops:\n  collapsed: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "collapsed": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-search-button/collapsed.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"collapsed\": false\n})\n</script>\n\n<template>\n  <UContentSearchButton v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "941511dc654f182b85d4cb21b931e9302ee1f8647afa6ca23919b9b3e208a6cc"
+  },
+  {
+    "id": "kbds",
+    "title": "Kbds",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Kbds.",
+    "docs_anchor": "#kbds",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\nignore:\n  - kbds\nprops:\n  collapsed: false\n  kbds:\n    - 'alt'\n    - 'O'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "collapsed": false,
+      "kbds": [
+        "alt",
+        "O"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-search-button/kbds.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"collapsed\": false,\n  \"kbds\": [\"alt\",\"O\"]\n})\n</script>\n\n<template>\n  <UContentSearchButton v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f34d3b811215cdf68d2655d3d375a0c582a166023ebeed050d791112fac72cb6"
+  }
+]

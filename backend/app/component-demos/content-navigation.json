@@ -1,0 +1,187 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/content/ContentNavigationExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/content/ContentNavigationExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContentNavigationItem } from '@nuxt/content'\n\nconst navigation = inject<Ref<ContentNavigationItem[]>>('navigation')\n</script>\n\n<template>\n  <UContentNavigation :navigation=\"navigation\" highlight />\n</template>",
+    "directive": "component-example",
+    "official_example": "content-navigation-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "catalog-renderer",
+    "generated_component": null,
+    "source_kind": "official-vue-example-needs-adapter",
+    "runtime_status": "ADAPTER REQUIRED",
+    "adapter_reasons": [
+      "Nuxt Content dependency"
+    ],
+    "source_sha256": "7d084ec35b435d11a4a91171875658b7e50f4aaae2c5350a6c10e45e00a5a990",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "type",
+    "title": "Type",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Type.",
+    "docs_anchor": "#type",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nexternal:\n  - navigation\nexternalTypes:\n  - ContentNavigationLink[]\nitems:\n  type:\n  - 'single'\n  - 'multiple'\nhide:\n  - class\n  - navigation\nprops:\n  class: 'w-full'\n  type: 'single'\n  navigation:\n    - title: 'Guide'\n      icon: 'i-lucide-book-open'\n      path: '#getting-started'\n      children:\n        - title: 'Introduction'\n          path: '#introduction'\n          active: true\n        - title: 'Installation'\n          path: '#installation'\n    - title: 'Composables'\n      icon: 'i-lucide-database'\n      path: '#composables'\n      children:\n        - title: 'defineShortcuts'\n          path: '#defineshortcuts'\n        - title: 'useModal'\n          path: '#usemodal'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-navigation/type.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n\n})\n</script>\n\n<template>\n  <UContentNavigation v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "73f196ff0782f2f6d055882f9fa5c8d291e60a9b0c691728b591bf9eca3733c3"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nexternal:\n  - navigation\nexternalTypes:\n  - ContentNavigationLink[]\nhide:\n  - class\n  - navigation\nprops:\n  class: 'w-full'\n  color: 'neutral'\n  navigation:\n    - title: 'Guide'\n      icon: 'i-lucide-book-open'\n      path: '#getting-started'\n      children:\n      - title: 'Introduction'\n        path: '#introduction'\n        active: true\n      - title: 'Installation'\n        path: '#installation'\n    - title: 'Composables'\n      icon: 'i-lucide-database'\n      path: '#composables'\n      children:\n      - title: 'defineShortcuts'\n        path: '#defineshortcuts'\n      - title: 'useModal'\n        path: '#usemodal'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full",
+      "color": "neutral",
+      "navigation": [
+        {
+          "title": "Guide",
+          "icon": "i-lucide-book-open",
+          "path": "#getting-started",
+          "children": null
+        },
+        {
+          "title": "Composables",
+          "icon": "i-lucide-database",
+          "path": "#composables",
+          "children": null
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-navigation/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\",\n  \"color\": \"neutral\",\n  \"navigation\": [{\"title\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"path\":\"#getting-started\",\"children\":null},{\"title\":\"Composables\",\"icon\":\"i-lucide-database\",\"path\":\"#composables\",\"children\":null}]\n})\n</script>\n\n<template>\n  <UContentNavigation v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bcac4823cca8ea268675b66e83b2f932f2dd34f977835255321128d0bdf039e4"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nexternal:\n  - navigation\nexternalTypes:\n  - ContentNavigationLink[]\nhide:\n  - class\n  - navigation\nitems:\n  variant:\n  - 'link'\n  - 'pill'\nprops:\n  class: 'w-full'\n  variant: 'link'\n  navigation:\n    - title: 'Guide'\n      icon: 'i-lucide-book-open'\n      path: '#getting-started'\n      children:\n      - title: 'Introduction'\n        path: '#introduction'\n        active: true\n      - title: 'Installation'\n        path: '#installation'\n    - title: 'Composables'\n      icon: 'i-lucide-database'\n      path: '#composables'\n      children:\n      - title: 'defineShortcuts'\n        path: '#defineshortcuts'\n      - title: 'useModal'\n        path: '#usemodal'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-navigation/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n\n})\n</script>\n\n<template>\n  <UContentNavigation v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "73f196ff0782f2f6d055882f9fa5c8d291e60a9b0c691728b591bf9eca3733c3"
+  },
+  {
+    "id": "highlight",
+    "title": "Highlight",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight.",
+    "docs_anchor": "#highlight",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nexternal:\n  - navigation\nexternalTypes:\n  - ContentNavigationLink[]\nhide:\n  - class\n  - navigation\nprops:\n  class: 'w-full'\n  highlight: true\n  highlightColor: 'primary'\n  color: 'primary'\n  variant: 'pill'\n  navigation:\n    - title: 'Guide'\n      icon: 'i-lucide-book-open'\n      path: '#getting-started'\n      children:\n      - title: 'Introduction'\n        path: '#introduction'\n        active: true\n      - title: 'Installation'\n        path: '#installation'\n    - title: 'Composables'\n      icon: 'i-lucide-database'\n      path: '#composables'\n      children:\n      - title: 'defineShortcuts'\n        path: '#defineshortcuts'\n      - title: 'useModal'\n        path: '#usemodal'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full",
+      "highlight": true,
+      "highlightColor": "primary",
+      "color": "primary",
+      "variant": "pill",
+      "navigation": [
+        {
+          "title": "Guide",
+          "icon": "i-lucide-book-open",
+          "path": "#getting-started",
+          "children": null
+        },
+        {
+          "title": "Composables",
+          "icon": "i-lucide-database",
+          "path": "#composables",
+          "children": null
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-navigation/highlight.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\",\n  \"highlight\": true,\n  \"highlightColor\": \"primary\",\n  \"color\": \"primary\",\n  \"variant\": \"pill\",\n  \"navigation\": [{\"title\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"path\":\"#getting-started\",\"children\":null},{\"title\":\"Composables\",\"icon\":\"i-lucide-database\",\"path\":\"#composables\",\"children\":null}]\n})\n</script>\n\n<template>\n  <UContentNavigation v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "58155b88f9d8d51eb88195eab9bf65159040279ab6f30f88c336c7872d7904d0"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nexternal:\n  - navigation\nexternalTypes:\n  - ContentNavigationLink[]\nhide:\n  - class\n  - navigation\nprops:\n  class: 'w-full'\n  trailingIcon: 'i-lucide-arrow-up'\n  navigation:\n    - title: 'Guide'\n      icon: 'i-lucide-book-open'\n      path: '#getting-started'\n      children:\n      - title: 'Introduction'\n        path: '#introduction'\n        active: true\n      - title: 'Installation'\n        path: '#installation'\n    - title: 'Composables'\n      icon: 'i-lucide-database'\n      path: '#composables'\n      children:\n      - title: 'defineShortcuts'\n        path: '#defineshortcuts'\n      - title: 'useModal'\n        path: '#usemodal'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full",
+      "trailingIcon": "i-lucide-arrow-up",
+      "navigation": [
+        {
+          "title": "Guide",
+          "icon": "i-lucide-book-open",
+          "path": "#getting-started",
+          "children": null
+        },
+        {
+          "title": "Composables",
+          "icon": "i-lucide-database",
+          "path": "#composables",
+          "children": null
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-navigation/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\",\n  \"trailingIcon\": \"i-lucide-arrow-up\",\n  \"navigation\": [{\"title\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"path\":\"#getting-started\",\"children\":null},{\"title\":\"Composables\",\"icon\":\"i-lucide-database\",\"path\":\"#composables\",\"children\":null}]\n})\n</script>\n\n<template>\n  <UContentNavigation v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c621a2f07047e7cc5ac17feb3b21a819039813037e65e16653d6057c2457cacf"
+  }
+]

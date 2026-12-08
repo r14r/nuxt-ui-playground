@@ -1,0 +1,175 @@
+[
+  {
+    "id": "tiers",
+    "title": "Tiers",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Tiers.",
+    "docs_anchor": "#tiers",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nexternal:\n  - tiers\nexternalTypes:\n  - PricingTableTier[]\nhide:\n  - class\nignore:\n  - tiers\nprops:\n  tiers:\n    - id: 'solo'\n      title: 'Solo'\n      description: 'For indie hackers.'\n      price: '$249'\n      billingCycle: '/month'\n      billingPeriod: 'billed annually'\n      badge: 'Most popular'\n      button:\n        label: 'Buy now'\n        variant: 'subtle'\n    - id: 'team'\n      title: 'Team'\n      description: 'For growing teams.'\n      price: '$499'\n      billingCycle: '/month'\n      billingPeriod: 'billed annually'\n      button:\n        label: 'Buy now'\n      highlight: true\n    - id: 'enterprise'\n      title: 'Enterprise'\n      description: 'For large organizations.'\n      price: 'Custom'\n      button:\n        label: 'Contact sales'\n        color: 'neutral'\n  class: 'border-b border-default'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "tiers": [
+        {
+          "id": "solo",
+          "title": "Solo",
+          "description": "For indie hackers.",
+          "price": "$249",
+          "billingCycle": "/month",
+          "billingPeriod": "billed annually",
+          "badge": "Most popular",
+          "button": {
+            "label": "Buy now",
+            "variant": "subtle"
+          }
+        },
+        {
+          "id": "team",
+          "title": "Team",
+          "description": "For growing teams.",
+          "price": "$499",
+          "billingCycle": "/month",
+          "billingPeriod": "billed annually",
+          "button": {
+            "label": "Buy now"
+          },
+          "highlight": true
+        },
+        {
+          "id": "enterprise",
+          "title": "Enterprise",
+          "description": "For large organizations.",
+          "price": "Custom",
+          "button": {
+            "label": "Contact sales",
+            "color": "neutral"
+          }
+        }
+      ],
+      "class": "border-b border-default"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-table/tiers.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"tiers\": [{\"id\":\"solo\",\"title\":\"Solo\",\"description\":\"For indie hackers.\",\"price\":\"$249\",\"billingCycle\":\"/month\",\"billingPeriod\":\"billed annually\",\"badge\":\"Most popular\",\"button\":{\"label\":\"Buy now\",\"variant\":\"subtle\"}},{\"id\":\"team\",\"title\":\"Team\",\"description\":\"For growing teams.\",\"price\":\"$499\",\"billingCycle\":\"/month\",\"billingPeriod\":\"billed annually\",\"button\":{\"label\":\"Buy now\"},\"highlight\":true},{\"id\":\"enterprise\",\"title\":\"Enterprise\",\"description\":\"For large organizations.\",\"price\":\"Custom\",\"button\":{\"label\":\"Contact sales\",\"color\":\"neutral\"}}],\n  \"class\": \"border-b border-default\"\n})\n</script>\n\n<template>\n  <UPricingTable v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e95588fb91ab030768533e40826cd20004a3c66a9ca105617f05d32113284376"
+  },
+  {
+    "id": "sections",
+    "title": "Sections",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Sections.",
+    "docs_anchor": "#sections",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nexternal:\n  - tiers\n  - sections\nexternalTypes:\n  - PricingTableTier[]\n  - PricingTableSection[]\nhide:\n  - class\nignore:\n  - tiers\n  - sections\nprops:\n  tiers:\n    - id: 'solo'\n      title: 'Solo'\n      price: '$249'\n      description: 'For indie hackers.'\n      billingCycle: '/month'\n      button:\n        label: 'Buy now'\n        variant: 'subtle'\n    - id: 'team'\n      title: 'Team'\n      price: '$499'\n      description: 'For growing teams.'\n      billingCycle: '/month'\n      button:\n        label: 'Buy now'\n    - id: 'enterprise'\n      title: 'Enterprise'\n      price: 'Custom'\n      description: 'For large organizations.'\n      button:\n        label: 'Contact sales'\n        color: 'neutral'\n  sections:\n    - title: 'Features'\n      features:\n        - title: 'Number of developers'\n          tiers:\n            solo: '1'\n            team: '5'\n            enterprise: 'Unlimited'\n        - title: 'Projects'\n          tiers:\n            solo: true\n            team: true\n            enterprise: true\n    - title: 'Security'\n      features:\n        - title: 'SSO'\n          tiers:\n            solo: false\n            team: true\n            enterprise: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "tiers": [
+        {
+          "id": "solo",
+          "title": "Solo",
+          "price": "$249",
+          "description": "For indie hackers.",
+          "billingCycle": "/month",
+          "button": {
+            "label": "Buy now",
+            "variant": "subtle"
+          }
+        },
+        {
+          "id": "team",
+          "title": "Team",
+          "price": "$499",
+          "description": "For growing teams.",
+          "billingCycle": "/month",
+          "button": {
+            "label": "Buy now"
+          }
+        },
+        {
+          "id": "enterprise",
+          "title": "Enterprise",
+          "price": "Custom",
+          "description": "For large organizations.",
+          "button": {
+            "label": "Contact sales",
+            "color": "neutral"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "title": "Features",
+          "features": [
+            {
+              "title": "Number of developers",
+              "tiers": {
+                "solo": "1",
+                "team": "5",
+                "enterprise": "Unlimited"
+              }
+            },
+            {
+              "title": "Projects",
+              "tiers": {
+                "solo": true,
+                "team": true,
+                "enterprise": true
+              }
+            }
+          ]
+        },
+        {
+          "title": "Security",
+          "features": [
+            {
+              "title": "SSO",
+              "tiers": {
+                "solo": false,
+                "team": true,
+                "enterprise": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-table/sections.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"tiers\": [{\"id\":\"solo\",\"title\":\"Solo\",\"price\":\"$249\",\"description\":\"For indie hackers.\",\"billingCycle\":\"/month\",\"button\":{\"label\":\"Buy now\",\"variant\":\"subtle\"}},{\"id\":\"team\",\"title\":\"Team\",\"price\":\"$499\",\"description\":\"For growing teams.\",\"billingCycle\":\"/month\",\"button\":{\"label\":\"Buy now\"}},{\"id\":\"enterprise\",\"title\":\"Enterprise\",\"price\":\"Custom\",\"description\":\"For large organizations.\",\"button\":{\"label\":\"Contact sales\",\"color\":\"neutral\"}}],\n  \"sections\": [{\"title\":\"Features\",\"features\":[{\"title\":\"Number of developers\",\"tiers\":{\"solo\":\"1\",\"team\":\"5\",\"enterprise\":\"Unlimited\"}},{\"title\":\"Projects\",\"tiers\":{\"solo\":true,\"team\":true,\"enterprise\":true}}]},{\"title\":\"Security\",\"features\":[{\"title\":\"SSO\",\"tiers\":{\"solo\":false,\"team\":true,\"enterprise\":true}}]}]\n})\n</script>\n\n<template>\n  <UPricingTable v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "38a879f74d99dd3b66362269eca65f97b1f320ef31f1fc24ea99549a4730e086"
+  },
+  {
+    "id": "slots",
+    "title": "With slots",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With slots.",
+    "docs_anchor": "#with-slots",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/pricing-table/PricingTableSlotsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/pricing-table/PricingTableSlotsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst tiers = [\n  {\n    id: 'solo',\n    title: 'Solo',\n    price: '$249',\n    description: 'For indie hackers.',\n    billingCycle: '/month',\n    button: { label: 'Buy now', variant: 'subtle' as const }\n  },\n  {\n    id: 'team',\n    title: 'Team',\n    price: '$499',\n    description: 'For growing teams.',\n    billingCycle: '/month',\n    button: { label: 'Buy now' },\n    highlight: true\n  },\n  {\n    id: 'enterprise',\n    title: 'Enterprise',\n    price: 'Custom',\n    description: 'For large organizations.',\n    button: { label: 'Contact sales', color: 'neutral' as const }\n  }\n]\n\nconst sections = [\n  {\n    id: 'features',\n    title: 'Features',\n    features: [\n      {\n        id: 'developers',\n        title: 'Number of developers',\n        tiers: { solo: '1', team: '5', enterprise: 'Unlimited' }\n      },\n      {\n        id: 'projects',\n        title: 'Projects',\n        tiers: { solo: true, team: true, enterprise: true }\n      }\n    ]\n  },\n  {\n    id: 'security',\n    title: 'Security',\n    features: [\n      {\n        title: 'SSO',\n        tiers: { solo: false, team: true, enterprise: true }\n      }\n    ]\n  }\n]\n</script>\n\n<template>\n  <UPricingTable :tiers=\"tiers\" :sections=\"sections\">\n    <!-- Customize specific tier title -->\n    <template #team-title=\"{ tier }\">\n      <div class=\"flex items-center gap-2\">\n        <UIcon name=\"i-lucide-crown\" class=\"size-4 text-amber-500\" />\n        {{ tier.title }}\n      </div>\n    </template>\n\n    <!-- Customize specific section title -->\n    <template #section-security-title=\"{ section }\">\n      <div class=\"flex items-center gap-2\">\n        <UIcon name=\"i-lucide-shield-check\" class=\"size-4 text-green-500\" />\n        <span class=\"font-semibold text-green-700\">{{ section.title }}</span>\n      </div>\n    </template>\n\n    <!-- Customize specific feature value -->\n    <template #feature-developers-value=\"{ feature, tier }\">\n      <template v-if=\"feature.tiers?.[tier.id]\">\n        <UBadge :label=\"String(feature.tiers[tier.id])\" color=\"primary\" variant=\"soft\" />\n      </template>\n      <UIcon v-else name=\"i-lucide-x\" class=\"size-4 text-muted\" />\n    </template>\n  </UPricingTable>\n</template>",
+    "directive": "component-example",
+    "official_example": "pricing-table-slots-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "pricing-table/slots.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "25b26a994c1bd9725c5fe885af29eb22c074d584efcb179836e9b76f3e83d91d",
+    "generated_sha256": "2faeea3a299b45a11226db315d84e085c96b92b15d5f7dcc6bf66b554bc74035",
+    "sync_source": "github-archive"
+  }
+]

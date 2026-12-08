@@ -1,0 +1,15 @@
+<script setup lang="ts">
+// @ts-nocheck
+
+import { reactive } from 'vue'
+const demoProps = reactive({
+  "title": "Introducing Nuxt UI v3",
+  "description": "Nuxt UI v3 is out! After 1500+ commits, this major redesign brings improved accessibility, Tailwind CSS support, and full Vue compatibility.",
+  "class": "w-full",
+  "ui.container": "max-w-lg"
+})
+</script>
+
+<template>
+  <UChangelogVersion v-bind="demoProps" />
+</template>

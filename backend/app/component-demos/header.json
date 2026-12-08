@@ -1,0 +1,227 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/header/HeaderExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/header/HeaderExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst route = useRoute()\n\nconst items = computed<NavigationMenuItem[]>(() => [{\n  label: 'Docs',\n  to: '/docs/getting-started',\n  active: route.path.startsWith('/docs/getting-started')\n}, {\n  label: 'Components',\n  to: '/docs/components',\n  active: route.path.startsWith('/docs/components')\n}, {\n  label: 'Figma',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}])\n</script>\n\n<template>\n  <UHeader>\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n\n    <UNavigationMenu :items=\"items\" />\n\n    <template #right>\n      <UColorModeButton />\n\n      <UTooltip text=\"Open on GitHub\" :kbds=\"['meta', 'G']\">\n        <UButton\n          color=\"neutral\"\n          variant=\"ghost\"\n          to=\"https://github.com/nuxt/ui\"\n          target=\"_blank\"\n          icon=\"i-simple-icons-github\"\n          aria-label=\"GitHub\"\n        />\n      </UTooltip>\n    </template>\n  </UHeader>\n</template>",
+    "directive": "component-example",
+    "official_example": "header-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "header/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "1940f8203df95ad30e4d5533575e2974c85db25a140f3829a65699e3fb0fe29e",
+    "generated_sha256": "260d92a7edf72184ce431b0874e377c14c2f9b5be0e95cebd240cf6305bf0338",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprops:\n  title: 'Nuxt UI'\n  class: 'w-full'\nclass: '!px-0 !pt-0'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Nuxt UI",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "header/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Nuxt UI\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d3547e1328b19071431af46f1a0e220685c4d17c1f0042604ddb03c6318c5c7f"
+  },
+  {
+    "id": "title-2",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\noverflowHidden: true\nhide:\n  - class\nprops:\n  class: 'w-full'\nslots:\n  title: |\n\n    <Logo class=\"h-6 w-auto\" />\nclass: '!px-0 !pt-0'\n---\n\n#title\n:logo{class=\"h-6 w-auto\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "header/title-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UHeader v-bind=\"demoProps\">\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n  </UHeader>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4a81f2e77f43ee4d9a17e38c2a74c4fa1fae9a093545ba58658d2036104c97d9"
+  },
+  {
+    "id": "to",
+    "title": "To",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: To.",
+    "docs_anchor": "#to",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nclass: '!px-0 !pt-0'\nprops:\n  to: '/docs'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "to": "/docs",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "header/to.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"to\": \"/docs\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d550b82646637af579125210a6e263dc768f4c1985f225d8e42bf40d55a5cb3e"
+  },
+  {
+    "id": "to-2",
+    "title": "To",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: To.",
+    "docs_anchor": "#to",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\noverflowHidden: true\nhide:\n  - class\nclass: '!px-0 !pt-0'\nprops:\n  class: 'w-full'\nslots:\n  left: |\n\n    <NuxtLink to=\"/docs\">\n      <Logo class=\"h-6 w-auto\" />\n    </NuxtLink>\n---\n\n#left\n::nuxt-link{to=\"/docs\"}\n:logo{class=\"h-6 w-auto\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "header/to-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UHeader v-bind=\"demoProps\">\n    <template #left>\n      <NuxtLink to=\"/docs\">\n  <Logo class=\"h-6 w-auto\" />\n  </NuxtLink>\n    </template>\n  </UHeader>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e02e798e7d3a16d9556d7a2988874e4c1380775f6c4af58b68af28d11606aa40"
+  },
+  {
+    "id": "menu",
+    "title": "Mode",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Mode.",
+    "docs_anchor": "#mode",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/header/HeaderMenuExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/header/HeaderMenuExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst route = useRoute()\n\nconst items = computed<NavigationMenuItem[]>(() => [{\n  label: 'Docs',\n  to: '/docs/getting-started',\n  icon: 'i-lucide-book-open',\n  active: route.path.startsWith('/docs/getting-started')\n}, {\n  label: 'Components',\n  to: '/docs/components',\n  icon: 'i-lucide-box',\n  active: route.path.startsWith('/docs/components')\n}, {\n  label: 'Figma',\n  icon: 'i-simple-icons-figma',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  icon: 'i-lucide-rocket',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}])\n</script>\n\n<template>\n  <UHeader>\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n\n    <UNavigationMenu :items=\"items\" />\n\n    <template #right>\n      <UColorModeButton />\n\n      <UTooltip text=\"Open on GitHub\" :kbds=\"['meta', 'G']\">\n        <UButton\n          color=\"neutral\"\n          variant=\"ghost\"\n          to=\"https://github.com/nuxt/ui\"\n          target=\"_blank\"\n          icon=\"i-simple-icons-github\"\n          aria-label=\"GitHub\"\n        />\n      </UTooltip>\n    </template>\n\n    <template #body>\n      <UNavigationMenu :items=\"items\" orientation=\"vertical\" class=\"-mx-2.5\" />\n    </template>\n  </UHeader>\n</template>",
+    "directive": "component-example",
+    "official_example": "header-menu-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [
+      {
+        "name": "mode",
+        "label": "mode",
+        "default": "drawer",
+        "items": [
+          "modal",
+          "slideover",
+          "drawer"
+        ]
+      }
+    ],
+    "runtime_mode": "official-source",
+    "generated_component": "header/menu.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2350e80ffb1a5dd1a2fdeb2e2afead6bb08bde37d8eb8ff60454ee9168c8bec7",
+    "generated_sha256": "630146aad17af1023970c1008f2e9d93c9ece4bb76bbc9bf25620f9b01827ea4",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "toggle",
+    "title": "Toggle",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Toggle.",
+    "docs_anchor": "#toggle",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/header/HeaderToggleExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/header/HeaderToggleExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst route = useRoute()\n\nconst items = computed<NavigationMenuItem[]>(() => [{\n  label: 'Docs',\n  to: '/docs/getting-started',\n  icon: 'i-lucide-book-open',\n  active: route.path.startsWith('/docs/getting-started')\n}, {\n  label: 'Components',\n  to: '/docs/components',\n  icon: 'i-lucide-box',\n  active: route.path.startsWith('/docs/components')\n}, {\n  label: 'Figma',\n  icon: 'i-simple-icons-figma',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  icon: 'i-lucide-rocket',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}])\n</script>\n\n<template>\n  <UHeader\n    :toggle=\"{\n      color: 'primary',\n      variant: 'subtle',\n      class: 'rounded-full'\n    }\"\n  >\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n\n    <UNavigationMenu :items=\"items\" />\n\n    <template #right>\n      <UColorModeButton />\n\n      <UTooltip text=\"Open on GitHub\" :kbds=\"['meta', 'G']\">\n        <UButton\n          color=\"neutral\"\n          variant=\"ghost\"\n          to=\"https://github.com/nuxt/ui\"\n          target=\"_blank\"\n          icon=\"i-simple-icons-github\"\n          aria-label=\"GitHub\"\n        />\n      </UTooltip>\n    </template>\n\n    <template #body>\n      <UNavigationMenu :items=\"items\" orientation=\"vertical\" class=\"-mx-2.5\" />\n    </template>\n  </UHeader>\n</template>",
+    "directive": "component-example",
+    "official_example": "header-toggle-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "header/toggle.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "578dbe5ee612342ae31f861d540547e22c3ae4768729e9cc739ef2e8b4f2f6b3",
+    "generated_sha256": "865f19a2d29f8da5fdf7476448623e3f26cc2412d5d3aa6a445ccd40daf5beff",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "toggle-side",
+    "title": "Toggle Side",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Toggle Side.",
+    "docs_anchor": "#toggle-side",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/header/HeaderToggleSideExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/header/HeaderToggleSideExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst route = useRoute()\n\nconst items = computed<NavigationMenuItem[]>(() => [{\n  label: 'Docs',\n  to: '/docs/getting-started',\n  icon: 'i-lucide-book-open',\n  active: route.path.startsWith('/docs/getting-started')\n}, {\n  label: 'Components',\n  to: '/docs/components',\n  icon: 'i-lucide-box',\n  active: route.path.startsWith('/docs/components')\n}, {\n  label: 'Figma',\n  icon: 'i-simple-icons-figma',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  icon: 'i-lucide-rocket',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}])\n</script>\n\n<template>\n  <UHeader toggle-side=\"left\">\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n\n    <UNavigationMenu :items=\"items\" />\n\n    <template #right>\n      <UColorModeButton />\n\n      <UTooltip text=\"Open on GitHub\" :kbds=\"['meta', 'G']\">\n        <UButton\n          color=\"neutral\"\n          variant=\"ghost\"\n          to=\"https://github.com/nuxt/ui\"\n          target=\"_blank\"\n          icon=\"i-simple-icons-github\"\n          aria-label=\"GitHub\"\n        />\n      </UTooltip>\n    </template>\n\n    <template #body>\n      <UNavigationMenu :items=\"items\" orientation=\"vertical\" class=\"-mx-2.5\" />\n    </template>\n  </UHeader>\n</template>",
+    "directive": "component-example",
+    "official_example": "header-toggle-side-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "header/toggle-side.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2e8fab86e74d1655bec61ba32fb895a3e354476d4e5f7974f18319d43bb95fb7",
+    "generated_sha256": "be8383f8f09071272cbd5bb23600f8513fde185198b30e4ca553e7542c65ab67",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "toggle-animated",
+    "title": "With animated toggle",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With animated toggle.",
+    "docs_anchor": "#with-animated-toggle",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/header/HeaderToggleAnimatedExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/header/HeaderToggleAnimatedExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { motion } from 'motion-v'\nimport type { VariantType } from 'motion-v'\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst route = useRoute()\n\nconst items = computed<NavigationMenuItem[]>(() => [{\n  label: 'Docs',\n  to: '/docs/getting-started',\n  icon: 'i-lucide-book-open',\n  active: route.path.startsWith('/docs/getting-started')\n}, {\n  label: 'Components',\n  to: '/docs/components',\n  icon: 'i-lucide-box',\n  active: route.path.startsWith('/docs/components')\n}, {\n  label: 'Figma',\n  icon: 'i-simple-icons-figma',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  icon: 'i-lucide-rocket',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}])\n\nconst variants: { [k: string]: VariantType | ((custom: unknown) => VariantType) } = {\n  normal: {\n    rotate: 0,\n    y: 0,\n    opacity: 1\n  },\n  close: (custom: unknown) => {\n    const c = custom as number\n    return {\n      rotate: c === 1 ? 45 : c === 3 ? -45 : 0,\n      y: c === 1 ? 6 : c === 3 ? -6 : 0,\n      opacity: c === 2 ? 0 : 1,\n      transition: {\n        type: 'spring',\n        stiffness: 260,\n        damping: 20\n      }\n    }\n  }\n}\n</script>\n\n<template>\n  <UHeader>\n    <template #title>\n      <Logo class=\"h-6 w-auto\" />\n    </template>\n\n    <UNavigationMenu :items=\"items\" />\n\n    <template #right>\n      <UColorModeButton />\n\n      <UTooltip text=\"Open on GitHub\" :kbds=\"['meta', 'G']\">\n        <UButton\n          color=\"neutral\"\n          variant=\"ghost\"\n          to=\"https://github.com/nuxt/ui\"\n          target=\"_blank\"\n          icon=\"i-simple-icons-github\"\n          aria-label=\"GitHub\"\n        />\n      </UTooltip>\n    </template>\n\n    <template #toggle=\"{ open, toggle, ui }\">\n      <UButton\n        size=\"sm\"\n        variant=\"ghost\"\n        color=\"neutral\"\n        square\n        :class=\"ui.toggle({ toggleSide: 'right' })\"\n        @click=\"toggle\"\n      >\n        <svg\n          xmlns=\"http://www.w3.org/2000/svg\"\n          class=\"size-5\"\n          viewBox=\"0 0 24 24\"\n          fill=\"none\"\n          stroke=\"currentColor\"\n          stroke-width=\"2\"\n          stroke-linecap=\"round\"\n          stroke-linejoin=\"round\"\n        >\n          <motion.line\n            x1=\"4\"\n            y1=\"6\"\n            x2=\"20\"\n            y2=\"6\"\n            :variants=\"variants\"\n            :animate=\"open ? 'close' : 'normal'\"\n            :custom=\"1\"\n            tabindex=\"-1\"\n          />\n          <motion.line\n            x1=\"4\"\n            y1=\"12\"\n            x2=\"20\"\n            y2=\"12\"\n            :variants=\"variants\"\n            :animate=\"open ? 'close' : 'normal'\"\n            :custom=\"2\"\n            tabindex=\"-1\"\n          />\n          <motion.line\n            x1=\"4\"\n            y1=\"18\"\n            x2=\"20\"\n            y2=\"18\"\n            :variants=\"variants\"\n            :animate=\"open ? 'close' : 'normal'\"\n            :custom=\"3\"\n            tabindex=\"-1\"\n          />\n        </svg>\n      </UButton>\n    </template>\n\n    <template #body>\n      <UNavigationMenu :items=\"items\" orientation=\"vertical\" class=\"-mx-2.5\" />\n    </template>\n  </UHeader>\n</template>",
+    "directive": "component-example",
+    "official_example": "header-toggle-animated-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "header/toggle-animated.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "781391cf5b56b79728710cf7ef2de088ec38899a3514c578c4b1285aeed262a0",
+    "generated_sha256": "f8cda7096737525a75e250cff339ce990dab05cf30b987ab94410feb1e40e8b7",
+    "sync_source": "github-archive"
+  }
+]

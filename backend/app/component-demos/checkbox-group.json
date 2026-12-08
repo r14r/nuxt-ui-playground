@@ -1,0 +1,428 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c9fcdf234a03cba51ebc7c2d95627a8a073af7f697e14deb71f8575996ae2532"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nprops:\n  modelValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c9fcdf234a03cba51ebc7c2d95627a8a073af7f697e14deb71f8575996ae2532"
+  },
+  {
+    "id": "items-2",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - CheckboxGroupItem[]\nprops:\n  modelValue:\n    - 'system'\n  items:\n    - label: 'System'\n      description: 'Matches your device settings.'\n      value: 'system'\n    - label: 'Light'\n      description: 'Always uses the light theme.'\n      value: 'light'\n    - label: 'Dark'\n      description: 'Always uses the dark theme.'\n      value: 'dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "system"
+      ],
+      "items": [
+        {
+          "label": "System",
+          "description": "Matches your device settings.",
+          "value": "system"
+        },
+        {
+          "label": "Light",
+          "description": "Always uses the light theme.",
+          "value": "light"
+        },
+        {
+          "label": "Dark",
+          "description": "Always uses the dark theme.",
+          "value": "dark"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/items-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"system\"],\n  \"items\": [{\"label\":\"System\",\"description\":\"Matches your device settings.\",\"value\":\"system\"},{\"label\":\"Light\",\"description\":\"Always uses the light theme.\",\"value\":\"light\"},{\"label\":\"Dark\",\"description\":\"Always uses the dark theme.\",\"value\":\"dark\"}]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "224abbcd0d33deec361942968c823529dfa7a3ab1cbdaafefacfd5f6882e41dd"
+  },
+  {
+    "id": "value-key",
+    "title": "Value Key",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Value Key.",
+    "docs_anchor": "#value-key",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\n  - valueKey\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - CheckboxGroupItem[]\nprops:\n  modelValue:\n    - 'light'\n  valueKey: 'id'\n  items:\n    - label: 'System'\n      description: 'Matches your device settings.'\n      id: 'system'\n    - label: 'Light'\n      description: 'Always uses the light theme.'\n      id: 'light'\n    - label: 'Dark'\n      description: 'Always uses the dark theme.'\n      id: 'dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "light"
+      ],
+      "valueKey": "id",
+      "items": [
+        {
+          "label": "System",
+          "description": "Matches your device settings.",
+          "id": "system"
+        },
+        {
+          "label": "Light",
+          "description": "Always uses the light theme.",
+          "id": "light"
+        },
+        {
+          "label": "Dark",
+          "description": "Always uses the dark theme.",
+          "id": "dark"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/value-key.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"light\"],\n  \"valueKey\": \"id\",\n  \"items\": [{\"label\":\"System\",\"description\":\"Matches your device settings.\",\"id\":\"system\"},{\"label\":\"Light\",\"description\":\"Always uses the light theme.\",\"id\":\"light\"},{\"label\":\"Dark\",\"description\":\"Always uses the dark theme.\",\"id\":\"dark\"}]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3c06fa22d7ee751d92f05488717e087035103a5bd8cb22d7b89d1de5b846e87b"
+  },
+  {
+    "id": "legend",
+    "title": "Legend",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Legend.",
+    "docs_anchor": "#legend",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  legend: 'Theme'\n  defaultValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "legend": "Theme",
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/legend.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"legend\": \"Theme\",\n  \"defaultValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c89308da230a4c170a0730f67fd0b24e37df416e9abbb1a9bc7c111dbb7a3d7e"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nitems:\n  color:\n    - primary\n    - secondary\n    - success\n    - info\n    - warning\n    - error\n    - neutral\nprops:\n  color: neutral\n  defaultValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"defaultValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "67db379c584467ff49a76db30de7e98cdb304c33334c9697dfbe5295c5aa7020"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nexternalTypes:\n  - CheckboxGroupItem[]\nitems:\n  color:\n    - primary\n    - secondary\n    - success\n    - info\n    - warning\n    - error\n    - neutral\n  variant:\n    - list\n    - card\n    - table\nprops:\n  color: 'primary'\n  variant: 'card'\n  defaultValue:\n    - 'system'\n  items:\n    - label: 'System'\n      value: 'system'\n      description: 'Matches your device settings.'\n    - label: 'Light'\n      value: 'light'\n      description: 'Always uses the light theme.'\n    - label: 'Dark'\n      value: 'dark'\n      description: 'Always uses the dark theme.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "primary",
+      "variant": "card",
+      "defaultValue": [
+        "system"
+      ],
+      "items": [
+        {
+          "label": "System",
+          "value": "system",
+          "description": "Matches your device settings."
+        },
+        {
+          "label": "Light",
+          "value": "light",
+          "description": "Always uses the light theme."
+        },
+        {
+          "label": "Dark",
+          "value": "dark",
+          "description": "Always uses the dark theme."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"primary\",\n  \"variant\": \"card\",\n  \"defaultValue\": [\"system\"],\n  \"items\": [{\"label\":\"System\",\"value\":\"system\",\"description\":\"Matches your device settings.\"},{\"label\":\"Light\",\"value\":\"light\",\"description\":\"Always uses the light theme.\"},{\"label\":\"Dark\",\"value\":\"dark\",\"description\":\"Always uses the dark theme.\"}]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "60f40143d55fe58bd5d294262cd8d7fc462db5cb50c7f66a15cb94fcea36f2ba"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nitems:\n  variant:\n    - list\n    - card\n    - table\nprops:\n  size: 'xl'\n  variant: 'list'\n  defaultValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "variant": "list",
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"variant\": \"list\",\n  \"defaultValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "83bfac689924b68cc3fc73b71dc2cef10e779bd09306c882b5513c8493a5ef4f"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nitems:\n  variant:\n    - list\n    - card\n    - table\nprops:\n  orientation: 'horizontal'\n  variant: 'list'\n  defaultValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "horizontal",
+      "variant": "list",
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"horizontal\",\n  \"variant\": \"list\",\n  \"defaultValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3757b5097266372594abd671c934f92226638a2f056442f720c5e4411f0d0d83"
+  },
+  {
+    "id": "indicator",
+    "title": "Indicator",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Indicator.",
+    "docs_anchor": "#indicator",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nexternalTypes:\n  - CheckboxGroupItem[]\nitems:\n  indicator:\n    - start\n    - end\n    - hidden\n  variant:\n    - list\n    - card\n    - table\nprops:\n  indicator: 'hidden'\n  orientation: 'horizontal'\n  variant: 'table'\n  defaultValue:\n    - 'System'\n  items:\n    - label: 'System'\n      icon: 'i-lucide-monitor'\n      value: 'System'\n      class: 'w-20'\n    - label: 'Light'\n      icon: 'i-lucide-sun'\n      class: 'w-20'\n      value: 'Light'\n    - label: 'Dark'\n      icon: 'i-lucide-moon'\n      class: 'w-20'\n      value: 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "indicator": "hidden",
+      "orientation": "horizontal",
+      "variant": "table",
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        {
+          "label": "System",
+          "icon": "i-lucide-monitor",
+          "value": "System",
+          "class": "w-20"
+        },
+        {
+          "label": "Light",
+          "icon": "i-lucide-sun",
+          "class": "w-20",
+          "value": "Light"
+        },
+        {
+          "label": "Dark",
+          "icon": "i-lucide-moon",
+          "class": "w-20",
+          "value": "Dark"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/indicator.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"indicator\": \"hidden\",\n  \"orientation\": \"horizontal\",\n  \"variant\": \"table\",\n  \"defaultValue\": [\"System\"],\n  \"items\": [{\"label\":\"System\",\"icon\":\"i-lucide-monitor\",\"value\":\"System\",\"class\":\"w-20\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\",\"class\":\"w-20\",\"value\":\"Light\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\",\"class\":\"w-20\",\"value\":\"Dark\"}]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e33098c5e541923d2d195fdd42461ae6ce99e5639cdf5c25f7c05bad80c917a5"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  disabled: true\n  defaultValue:\n    - 'System'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "defaultValue": [
+        "System"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"defaultValue\": [\"System\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1a2813228ec1cb8b86856c03090224ce1b471fb261497d30a307b78900eefa7a"
+  },
+  {
+    "id": "max",
+    "title": "Max",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Max.",
+    "docs_anchor": "#max",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nprops:\n  max: 2\n  defaultValue:\n    - 'System'\n    - 'Light'\n  items:\n    - 'System'\n    - 'Light'\n    - 'Dark'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "max": 2,
+      "defaultValue": [
+        "System",
+        "Light"
+      ],
+      "items": [
+        "System",
+        "Light",
+        "Dark"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "checkbox-group/max.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"max\": 2,\n  \"defaultValue\": [\"System\",\"Light\"],\n  \"items\": [\"System\",\"Light\",\"Dark\"]\n})\n</script>\n\n<template>\n  <UCheckboxGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "79d0c02fba15ffcb43d8cdf0a522935f14740fceb6f1094f7cc1f6d9c4c47fd9"
+  }
+]

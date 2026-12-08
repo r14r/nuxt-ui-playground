@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "define-locale",
+    "name": "defineLocale",
+    "description": "A utility to create a custom locale for your app."
+  },
+  {
+    "slug": "define-shortcuts",
+    "name": "defineShortcuts",
+    "description": "A composable to define keyboard shortcuts in your app."
+  },
+  {
+    "slug": "extend-locale",
+    "name": "extendLocale",
+    "description": "A utility to extend an existing locale with custom translations."
+  },
+  {
+    "slug": "extract-shortcuts",
+    "name": "extractShortcuts",
+    "description": "A utility to extract keyboard shortcuts from menu items."
+  },
+  {
+    "slug": "use-overlay",
+    "name": "useOverlay",
+    "description": "A composable to programmatically control overlays."
+  },
+  {
+    "slug": "use-scroll-shadow",
+    "name": "useScrollShadow",
+    "description": "A composable to apply scroll shadow effects on any scrollable element."
+  },
+  {
+    "slug": "use-toast",
+    "name": "useToast",
+    "description": "A composable to display toast notifications in your app."
+  },
+  {
+    "slug": "use-tour",
+    "name": "useTour",
+    "description": "A composable to build guided tours by re-anchoring a single Popover across steps."
+  }
+]

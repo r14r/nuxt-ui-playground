@@ -1,0 +1,590 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[][]\nprops:\n  items:\n    - - label: Benjamin\n        avatar:\n          src: 'https://github.com/benjamincanac.png'\n          loading: lazy\n        type: label\n    - - label: Profile\n        icon: i-lucide-user\n      - label: Billing\n        icon: i-lucide-credit-card\n      - label: Settings\n        icon: i-lucide-cog\n        kbds:\n          - ','\n      - label: Keyboard shortcuts\n        icon: i-lucide-monitor\n    - - label: Team\n        icon: i-lucide-users\n        filter:\n          placeholder: 'Search members...'\n        children:\n          - - label: benjamincanac\n              avatar:\n                src: 'https://github.com/benjamincanac.png'\n                loading: lazy\n            - label: HugoRCD\n              avatar:\n                src: 'https://github.com/HugoRCD.png'\n                loading: lazy\n            - label: atinux\n              avatar:\n                src: 'https://github.com/atinux.png'\n                loading: lazy\n            - label: romhml\n              avatar:\n                src: 'https://github.com/romhml.png'\n                loading: lazy\n            - label: sandros94\n              avatar:\n                src: 'https://github.com/sandros94.png'\n                loading: lazy\n            - label: J-Michalek\n              avatar:\n                src: 'https://github.com/J-Michalek.png'\n                loading: lazy\n            - label: hywax\n              avatar:\n                src: 'https://github.com/hywax.png'\n                loading: lazy\n      - label: Invite users\n        icon: i-lucide-user-plus\n        children:\n          - - label: Email\n              icon: i-lucide-mail\n            - label: Message\n              icon: i-lucide-message-square\n          - - label: More\n              icon: i-lucide-circle-plus\n              children:\n                - label: Import from Slack\n                  icon: i-simple-icons-slack\n                  to: 'https://slack.com'\n                  target: _blank\n                - label: Import from Trello\n                  icon: i-simple-icons-trello\n                - label: Import from Asana\n                  icon: i-simple-icons-asana\n      - label: New team\n        icon: i-lucide-plus\n        kbds:\n          - meta\n          - n\n    - - label: GitHub\n        icon: i-simple-icons-github\n        to: 'https://github.com/nuxt/ui'\n        target: _blank\n      - label: Support\n        icon: i-lucide-life-buoy\n        to: '/docs/components/dropdown-menu'\n      - label: API\n        icon: i-lucide-cloud\n        disabled: true\n    - - label: Logout\n        icon: i-lucide-log-out\n        color: error\n        kbds:\n          - shift\n          - meta\n          - q\nslots:\n  default: |\n\n    <UButton icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- label": "Benjamin",
+          "avatar": {
+            "src": "https://github.com/benjamincanac.png",
+            "loading": "lazy"
+          },
+          "type": "label"
+        },
+        {
+          "- label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "- label": "Team",
+          "icon": "i-lucide-users",
+          "filter": {
+            "placeholder": "Search members..."
+          },
+          "children": [
+            {
+              "- label": "benjamincanac",
+              "avatar": {
+                "src": "https://github.com/benjamincanac.png",
+                "loading": "lazy"
+              }
+            }
+          ]
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        },
+        {
+          "- label": "Logout",
+          "icon": "i-lucide-log-out",
+          "color": "error",
+          "kbds": [
+            "shift",
+            "meta",
+            "q"
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- label\":\"Benjamin\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"},\"type\":\"label\"},{\"- label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"- label\":\"Team\",\"icon\":\"i-lucide-users\",\"filter\":{\"placeholder\":\"Search members...\"},\"children\":[{\"- label\":\"benjamincanac\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}}]},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"},{\"- label\":\"Logout\",\"icon\":\"i-lucide-log-out\",\"color\":\"error\",\"kbds\":[\"shift\",\"meta\",\"q\"]}]\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6da0b15bf74a7d57488007a598cf164180ac79456d886861da5d25f8a89205de"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[][]\nprops:\n  items:\n    - - label: Benjamin\n        avatar:\n          src: 'https://github.com/benjamincanac.png'\n          loading: lazy\n        type: label\n    - - label: Profile\n        icon: i-lucide-user\n      - label: Billing\n        icon: i-lucide-credit-card\n      - label: Settings\n        icon: i-lucide-cog\n        kbds:\n          - ','\n      - label: Keyboard shortcuts\n        icon: i-lucide-monitor\n    - - label: Team\n        icon: i-lucide-users\n      - label: Invite users\n        icon: i-lucide-user-plus\n        children:\n          - - label: Email\n              icon: i-lucide-mail\n            - label: Message\n              icon: i-lucide-message-square\n          - - label: More\n              icon: i-lucide-circle-plus\n              children:\n                - label: Import from Slack\n                  icon: i-simple-icons-slack\n                  to: 'https://slack.com'\n                  target: _blank\n                - label: Import from Trello\n                  icon: i-simple-icons-trello\n                - label: Import from Asana\n                  icon: i-simple-icons-asana\n      - label: New team\n        icon: i-lucide-plus\n        kbds:\n          - meta\n          - n\n    - - label: GitHub\n        icon: i-simple-icons-github\n        to: 'https://github.com/nuxt/ui'\n        target: _blank\n      - label: Support\n        icon: i-lucide-life-buoy\n        to: '/docs/components/dropdown-menu'\n      - label: API\n        icon: i-lucide-cloud\n        disabled: true\n    - - label: Logout\n        icon: i-lucide-log-out\n        kbds:\n          - shift\n          - meta\n          - q\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- label": "Benjamin",
+          "avatar": {
+            "src": "https://github.com/benjamincanac.png",
+            "loading": "lazy"
+          },
+          "type": "label"
+        },
+        {
+          "- label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "- label": "Team",
+          "icon": "i-lucide-users"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        },
+        {
+          "- label": "Logout",
+          "icon": "i-lucide-log-out",
+          "kbds": [
+            "shift",
+            "meta",
+            "q"
+          ]
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- label\":\"Benjamin\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"},\"type\":\"label\"},{\"- label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"- label\":\"Team\",\"icon\":\"i-lucide-users\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"},{\"- label\":\"Logout\",\"icon\":\"i-lucide-log-out\",\"kbds\":[\"shift\",\"meta\",\"q\"]}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c4aacf6a6c54a00f637e5c9a2fe4be1b155b46c38070f4360fcf4706b2729629"
+  },
+  {
+    "id": "content",
+    "title": "Content",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Content.",
+    "docs_anchor": "#content",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nitems:\n  content.align:\n    - start\n    - center\n    - end\n  content.side:\n    - right\n    - left\n    - top\n    - bottom\nprops:\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n  content:\n    align: start\n    side: bottom\n    sideOffset: 8\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        }
+      ],
+      "content": {
+        "align": "start",
+        "side": "bottom",
+        "sideOffset": 8
+      },
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/content.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"}],\n  \"content\": {\"align\":\"start\",\"side\":\"bottom\",\"sideOffset\":8},\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b576a17dc345126548c691d1003d69b5448411872792d3029d0f3e4a61ab8fba"
+  },
+  {
+    "id": "filter",
+    "title": "Filter",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Filter.",
+    "docs_anchor": "#filter",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - filter.icon\n  - content.align\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nprops:\n  filter:\n    icon: i-lucide-search\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n    - label: Team\n      icon: i-lucide-users\n    - label: Invite users\n      icon: i-lucide-user-plus\n    - label: New team\n      icon: i-lucide-plus\n  content:\n    align: start\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "filter": {
+        "icon": "i-lucide-search"
+      },
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        },
+        {
+          "label": "Team",
+          "icon": "i-lucide-users"
+        },
+        {
+          "label": "Invite users",
+          "icon": "i-lucide-user-plus"
+        },
+        {
+          "label": "New team",
+          "icon": "i-lucide-plus"
+        }
+      ],
+      "content": {
+        "align": "start"
+      },
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/filter.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"filter\": {\"icon\":\"i-lucide-search\"},\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"},{\"label\":\"Team\",\"icon\":\"i-lucide-users\"},{\"label\":\"Invite users\",\"icon\":\"i-lucide-user-plus\"},{\"label\":\"New team\",\"icon\":\"i-lucide-plus\"}],\n  \"content\": {\"align\":\"start\"},\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c24fa60c916856f015bd0ad1e5930b6df23175d2832f17c298af992359fe32d1"
+  },
+  {
+    "id": "arrow",
+    "title": "Arrow",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Arrow.",
+    "docs_anchor": "#arrow",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - arrow\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nprops:\n  arrow: true\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "arrow": true,
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/arrow.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"arrow\": true,\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ea1de869a56ebf0f8e5b91309b77d6b30b6d152f4cd92880d92d996a9d49e813"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - content.align\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nprops:\n  size: xl\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n  content:\n    align: start\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton size=\"xl\" label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{size=\"xl\" label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        }
+      ],
+      "content": {
+        "align": "start"
+      },
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"}],\n  \"content\": {\"align\":\"start\"},\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton size=\"xl\" label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d537212bc02ca2d5057e17e5ee976370c26fccea93c78f45188c000494f3f94a"
+  },
+  {
+    "id": "modal",
+    "title": "Modal",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Modal.",
+    "docs_anchor": "#modal",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nprops:\n  modal: false\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modal": false,
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/modal.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modal\": false,\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b8e7bcf00bd0535d1b99c6e65961412deb8ae8f1203830f10826608f8e338027"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - DropdownMenuItem[]\nprops:\n  disabled: true\n  items:\n    - label: Profile\n      icon: i-lucide-user\n    - label: Billing\n      icon: i-lucide-credit-card\n    - label: Settings\n      icon: i-lucide-cog\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n---\n\n:u-button{label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "items": [
+        {
+          "label": "Profile",
+          "icon": "i-lucide-user"
+        },
+        {
+          "label": "Billing",
+          "icon": "i-lucide-credit-card"
+        },
+        {
+          "label": "Settings",
+          "icon": "i-lucide-cog"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dropdown-menu/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"items\": [{\"label\":\"Profile\",\"icon\":\"i-lucide-user\"},{\"label\":\"Billing\",\"icon\":\"i-lucide-credit-card\"},{\"label\":\"Settings\",\"icon\":\"i-lucide-cog\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UDropdownMenu v-bind=\"demoProps\">\n    <UButton label=\"Open\" icon=\"i-lucide-menu\" color=\"neutral\" variant=\"outline\" />\n  </UDropdownMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "863a59d43ff5a298c241eac871ee7c9820a8284d1ea0535652926ec641295c7e"
+  },
+  {
+    "id": "checkbox-items",
+    "title": "With checkbox items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With checkbox items.",
+    "docs_anchor": "#with-checkbox-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuCheckboxItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuCheckboxItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst showBookmarks = ref(true)\nconst showHistory = ref(false)\nconst showDownloads = ref(false)\n\nconst items = computed(() => [{\n  label: 'Interface',\n  icon: 'i-lucide-app-window',\n  type: 'label' as const\n}, {\n  type: 'separator' as const\n}, {\n  label: 'Show Bookmarks',\n  icon: 'i-lucide-bookmark',\n  type: 'checkbox' as const,\n  checked: showBookmarks.value,\n  onUpdateChecked(checked: boolean) {\n    showBookmarks.value = checked\n  },\n  onSelect(e: Event) {\n    e.preventDefault()\n  }\n}, {\n  label: 'Show History',\n  icon: 'i-lucide-clock',\n  type: 'checkbox' as const,\n  checked: showHistory.value,\n  onUpdateChecked(checked: boolean) {\n    showHistory.value = checked\n  }\n}, {\n  label: 'Show Downloads',\n  icon: 'i-lucide-download',\n  type: 'checkbox' as const,\n  checked: showDownloads.value,\n  onUpdateChecked(checked: boolean) {\n    showDownloads.value = checked\n  }\n}] satisfies DropdownMenuItem[])\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :content=\"{ align: 'start' }\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-checkbox-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/checkbox-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "635ec84f41287974738e243f4713858e934c0a5edc96b4df898ac960f65b7a48",
+    "generated_sha256": "a381cec9dd7589bbafaf863524449d79e035a846e593b2256979896951146fc2",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "color-items",
+    "title": "With color items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With color items.",
+    "docs_anchor": "#with-color-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuColorItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuColorItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst items: DropdownMenuItem[][] = [\n  [\n    {\n      label: 'View',\n      icon: 'i-lucide-eye'\n    },\n    {\n      label: 'Copy',\n      icon: 'i-lucide-copy'\n    },\n    {\n      label: 'Edit',\n      icon: 'i-lucide-pencil'\n    }\n  ],\n  [\n    {\n      label: 'Delete',\n      color: 'error',\n      icon: 'i-lucide-trash'\n    }\n  ]\n]\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-color-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/color-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "543bf9e46fd853e221346376102fdcffa6b8c43a55a173bd5d3d68af4cb1ab6b",
+    "generated_sha256": "13eacf72c5a3449e5c1cd59b61b1feaa1d8ab4e93c8a0ea72bd4c9da039aef2f",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "filter-items",
+    "title": "With filter items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With filter items.",
+    "docs_anchor": "#with-filter-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuFilterItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuFilterItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst items: DropdownMenuItem[][] = [[{\n  label: 'Profile',\n  icon: 'i-lucide-user'\n}, {\n  label: 'Billing',\n  icon: 'i-lucide-credit-card'\n}, {\n  label: 'Settings',\n  icon: 'i-lucide-cog'\n}], [{\n  label: 'Team',\n  icon: 'i-lucide-users',\n  filter: {\n    placeholder: 'Search members...'\n  },\n  children: [\n    {\n      label: 'benjamincanac',\n      avatar: { src: 'https://github.com/benjamincanac.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'HugoRCD',\n      avatar: { src: 'https://github.com/HugoRCD.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'atinux',\n      avatar: { src: 'https://github.com/atinux.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'romhml',\n      avatar: { src: 'https://github.com/romhml.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'sandros94',\n      avatar: { src: 'https://github.com/sandros94.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'J-Michalek',\n      avatar: { src: 'https://github.com/J-Michalek.png', loading: 'lazy' as const }\n    },\n    {\n      label: 'hywax',\n      avatar: { src: 'https://github.com/hywax.png', loading: 'lazy' as const }\n    }\n  ]\n}, {\n  label: 'Invite users',\n  icon: 'i-lucide-user-plus',\n  children: [{\n    label: 'Invite by email',\n    icon: 'i-lucide-mail'\n  }, {\n    label: 'Invite by link',\n    icon: 'i-lucide-link'\n  }, {\n    label: 'Invite by SMS',\n    icon: 'i-lucide-message-square'\n  }, {\n    label: 'Invite by WhatsApp',\n    icon: 'i-simple-icons-whatsapp'\n  }]\n}, {\n  label: 'New team',\n  icon: 'i-lucide-plus'\n}]]\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :content=\"{ align: 'start' }\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-filter-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/filter-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "fa0a28dcfc6d461d3448df5232bab794eb12e7fa7e12afa0446d4c5f0810eadf",
+    "generated_sha256": "2f3ac652836ece4d1586c4f38822de9ff4c8eb735d2f5dfbd7fa70c14012fb8c",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "open",
+    "title": "Control open state",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control open state.",
+    "docs_anchor": "#control-open-state",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuOpenExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuOpenExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst open = ref(false)\n\ndefineShortcuts({\n  o: () => open.value = !open.value\n})\n\nconst items: DropdownMenuItem[] = [\n  {\n    label: 'Profile',\n    icon: 'i-lucide-user'\n  }, {\n    label: 'Billing',\n    icon: 'i-lucide-credit-card'\n  }, {\n    label: 'Settings',\n    icon: 'i-lucide-cog'\n  }\n]\n</script>\n\n<template>\n  <UDropdownMenu v-model:open=\"open\" :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-open-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/open.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "b8b9d6dbac55c03a7a8e9819e155ab1ce2b817b043775ba2f72021f43b72959a",
+    "generated_sha256": "a44da18ff2e676fef56ae2f9d7b52d67e05e48e809026bc98a66e879a5be4a90",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'Profile',\n    icon: 'i-lucide-user',\n    slot: 'profile' as const\n  }, {\n    label: 'Billing',\n    icon: 'i-lucide-credit-card'\n  }, {\n    label: 'Settings',\n    icon: 'i-lucide-cog'\n  }\n] satisfies DropdownMenuItem[]\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n\n    <template #profile-trailing>\n      <UIcon name=\"i-lucide-badge-check\" class=\"shrink-0 size-5 text-primary\" />\n    </template>\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-custom-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a211fed7a81fd1344756028a0541d94ccecf4d9920dad2be9d6cbf8f4e945622",
+    "generated_sha256": "7b049416dc63f98f5dc6e186f52279ceda256d95e716f9a377dfad21d298e25f",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "switch-items",
+    "title": "With switch in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With switch in items.",
+    "docs_anchor": "#with-switch-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuSwitchItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuSwitchItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst showBookmarks = ref(true)\nconst showHistory = ref(false)\nconst showDownloads = ref(false)\n\nconst items = computed(() => [{\n  label: 'Show Bookmarks',\n  icon: 'i-lucide-bookmark',\n  slot: 'switch' as const,\n  checked: showBookmarks.value,\n  onSelect(e: Event) {\n    e.preventDefault()\n    showBookmarks.value = !showBookmarks.value\n  }\n}, {\n  label: 'Show History',\n  icon: 'i-lucide-clock',\n  slot: 'switch' as const,\n  checked: showHistory.value,\n  onSelect(e: Event) {\n    e.preventDefault()\n    showHistory.value = !showHistory.value\n  }\n}, {\n  label: 'Show Downloads',\n  icon: 'i-lucide-download',\n  slot: 'switch' as const,\n  checked: showDownloads.value,\n  onSelect(e: Event) {\n    e.preventDefault()\n    showDownloads.value = !showDownloads.value\n  }\n}] satisfies DropdownMenuItem[])\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :content=\"{ align: 'start' }\" :ui=\"{ content: 'w-48' }\">\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n\n    <template #switch-trailing=\"{ item }\">\n      <USwitch :model-value=\"item.checked\" tabindex=\"-1\" />\n    </template>\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-switch-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/switch-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "777eff732d70798cff757f81c6d8835981ab2eff59494ca3fe9b667ab71c6199",
+    "generated_sha256": "e4d67d089a301c7c345919a0eb452d207e103bbebc2c1918bf90b29c726ea369",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "ignore-filter",
+    "title": "With ignore filter",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With ignore filter.",
+    "docs_anchor": "#with-ignore-filter",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuIgnoreFilterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuIgnoreFilterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { refDebounced } from '@vueuse/core'\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst searchTerm = ref('')\nconst searchTermDebounced = refDebounced(searchTerm, 200)\n\nconst { data: users, status, execute } = await useLazyFetch('https://jsonplaceholder.typicode.com/users', {\n  key: 'dropdown-menu-users-search',\n  query: { q: searchTermDebounced },\n  transform: (data: { id: number, name: string }[]) => {\n    return data?.map(user => ({\n      label: user.name,\n      avatar: { src: `https://i.pravatar.cc/120?img=${user.id}`, loading: 'lazy' as const }\n    })) as DropdownMenuItem[]\n  },\n  immediate: false\n})\n\nfunction onOpen() {\n  if (!users.value?.length) {\n    execute()\n  }\n}\n</script>\n\n<template>\n  <UDropdownMenu\n    v-model:search-term=\"searchTerm\"\n    :items=\"users || []\"\n    :filter=\"{\n      icon: 'i-lucide-search',\n      loading: status === 'pending'\n    }\"\n    ignore-filter\n    :content=\"{ align: 'start' }\"\n    :ui=\"{ content: 'w-48' }\"\n    @update:open=\"onOpen\"\n  >\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-ignore-filter-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/ignore-filter.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "9ad86a2b1b26e1d2faa63df876f56cebcf95dd13e1fe2e05b3b1d9e006253985",
+    "generated_sha256": "339627f35fcb06dea709274c342c81ea63710a89f7004c86afc09ec249e8a390",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "filter-fields",
+    "title": "With filter fields",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With filter fields.",
+    "docs_anchor": "#with-filter-fields",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuFilterFieldsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuFilterFieldsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst items: DropdownMenuItem[] = [{\n  label: 'Leanne Graham',\n  description: 'Sincere@april.biz'\n}, {\n  label: 'Ervin Howell',\n  description: 'Shanna@melissa.tv'\n}, {\n  label: 'Clementine Bauch',\n  description: 'Nathan@yesenia.net'\n}, {\n  label: 'Patricia Lebsack',\n  description: 'Julianne.OConner@kory.org'\n}, {\n  label: 'Chelsey Dietrich',\n  description: 'Lucio_Hettinger@annie.me'\n}]\n</script>\n\n<template>\n  <UDropdownMenu\n    :items=\"items\"\n    filter\n    :filter-fields=\"['label', 'description']\"\n    :content=\"{ align: 'start' }\"\n    :ui=\"{ content: 'w-64' }\"\n  >\n    <UButton label=\"Open\" color=\"neutral\" variant=\"outline\" icon=\"i-lucide-menu\" />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-filter-fields-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/filter-fields.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "3692c152b4f631115470d4205f3fade1d6f1ef086af04556aa9738b5a8f03bcd",
+    "generated_sha256": "f6b7745d322d0cdae14364bf353616c6425eb9856b4d5df9b5e3f942a211f961",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "content-width",
+    "title": "With trigger content width",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With trigger content width.",
+    "docs_anchor": "#with-trigger-content-width",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuContentWidthExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dropdown-menu/DropdownMenuContentWidthExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { DropdownMenuItem } from '@nuxt/ui'\n\nconst items: DropdownMenuItem[][] = [\n  [\n    {\n      label: 'View',\n      icon: 'i-lucide-eye'\n    },\n    {\n      label: 'Copy',\n      icon: 'i-lucide-copy'\n    },\n    {\n      label: 'Edit',\n      icon: 'i-lucide-pencil'\n    }\n  ],\n  [\n    {\n      label: 'Delete',\n      color: 'error',\n      icon: 'i-lucide-trash'\n    }\n  ]\n]\n</script>\n\n<template>\n  <UDropdownMenu :items=\"items\" :ui=\"{ content: 'w-(--reka-dropdown-menu-trigger-width)' }\">\n    <UButton\n      label=\"Open\"\n      class=\"w-46\"\n      color=\"neutral\"\n      variant=\"outline\"\n      block\n      trailing-icon=\"i-lucide-chevron-down\"\n    />\n  </UDropdownMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "dropdown-menu-content-width-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dropdown-menu/content-width.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "55af2e9225b27298df3c211370c7dfeed70d15112e4e428cbd10780ed3316527",
+    "generated_sha256": "8d8cc3ce713668697aa09b76da23341ec72b6285107990b910ca18643d701088",
+    "sync_source": "github-archive"
+  }
+]

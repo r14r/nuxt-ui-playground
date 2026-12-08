@@ -1,45 +1,139 @@
-set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
-set dotenv-load := false
-
-host := "127.0.0.1"
-port := "4000"
-
 default:
     @just --list
 
-bootstrap:
-    @command -v ruby >/dev/null || { echo 'Ruby required' >&2; exit 1; }
-    @command -v bundle >/dev/null || { echo 'Bundler required: gem install bundler' >&2; exit 1; }
-    @cd docs && (bundle check >/dev/null 2>&1 || bundle install)
+# Project is installed at ROOT/current. Persistent config/data live one level above.
+prepare:
+    python3 scripts/sync_env.py
+    python3 scripts/data_manager.py check
 
-install: bootstrap
+data-check:
+    python3 scripts/data_manager.py check
 
-setup:
-    @test -f docs/_config.yml && test -f docs/Gemfile && test -f VERSION
+migration-check:
+    python3 scripts/sync_env.py
+    python3 scripts/data_manager.py migration-check
 
-fmt-check:
-    @ruby -e 'require "yaml"; %w[docs/_config.yml docs/_data/navigation.yml update-cli.yaml].each { |f| YAML.parse_file(f) }'
-    @ruby -e 'abort "Invalid SemVer" unless File.read("VERSION").strip.match?(/\A\d+\.\d+\.\d+\z/)'
+sync-demos:
+    python3 scripts/sync_nuxt_ui_demos.py --strict
 
-lint: bootstrap fmt-check
-    cd docs && bundle exec jekyll doctor
+sync-demos-offline:
+    python3 scripts/sync_nuxt_ui_demos.py --offline --strict
 
-test: lint
-    cd docs && bundle exec jekyll build --strict_front_matter --destination _site
+component-audit: sync-demos-offline
+    python3 scripts/component_audit.py
 
-build: test
-    @test -s docs/_site/index.html
-    @test -s docs/_site/assets/css/main.css
+console-log-audit:
+    python3 scripts/console_log_audit.py
 
-ci: build
-    @test -s docs/_site/index.html
+nvidia-config:
+    python3 scripts/export_nvidia_config.py
 
-precommit: test
+validate: migration-check nvidia-config component-audit console-log-audit
+    docker compose --env-file ../.env -f docker-compose.yaml config >/dev/null
 
-run: bootstrap
-    cd docs && bundle exec jekyll serve --host {{host}} --port {{port}} --livereload --destination _site
+build: validate
+    docker compose --env-file ../.env -f docker-compose.yaml build
 
-serve: run
+build-no-cache: validate
+    docker compose --env-file ../.env -f docker-compose.yaml build --no-cache
+
+install: build
+    docker compose --env-file ../.env -f docker-compose.yaml up -d
+
+setup: install
+    docker compose --env-file ../.env -f docker-compose.yaml ps
+
+up:
+    python3 scripts/sync_env.py
+    python3 scripts/data_manager.py migration-check
+    docker compose --env-file ../.env -f docker-compose.yaml up -d --build --renew-anon-volumes
+
+down:
+    docker compose --env-file ../.env -f docker-compose.yaml down
 
 clean:
-    cd docs && bundle exec jekyll clean
+    docker compose --env-file ../.env -f docker-compose.yaml down --remove-orphans
+
+rebuild:
+    just down
+    just clean
+    just build-no-cache
+    just up
+
+logs:
+    docker compose --env-file ../.env -f docker-compose.yaml logs -f
+
+ps:
+    docker compose --env-file ../.env -f docker-compose.yaml ps
+
+open:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    python3 scripts/sync_env.py >/dev/null
+    set -a; source ../.env; set +a
+    host="${PUBLIC_HOST:-localhost}"
+    case "$host" in 0.0.0.0|::|"[::]") host="localhost" ;; esac
+    url="http://${host}:${FRONTEND_PORT:-58000}"
+    if command -v open >/dev/null 2>&1; then
+        open "$url"
+    elif command -v xdg-open >/dev/null 2>&1; then
+        xdg-open "$url" >/dev/null 2>&1 &
+    elif command -v powershell.exe >/dev/null 2>&1; then
+        powershell.exe -NoProfile -Command "Start-Process '$url'" >/dev/null 2>&1
+    else
+        echo "Open dashboard: $url"
+        exit 1
+    fi
+
+ai-up:
+    python3 scripts/sync_env.py
+    python3 scripts/data_manager.py migration-check
+    docker compose --env-file ../.env -f docker-compose.yaml up -d ollama ollama-init openwebui librechat librechat-mongodb
+
+ai-logs:
+    docker compose --env-file ../.env -f docker-compose.yaml logs -f ollama ollama-init openwebui librechat librechat-mongodb
+
+ai-ps:
+    docker compose --env-file ../.env -f docker-compose.yaml ps ollama ollama-init openwebui librechat librechat-mongodb
+
+ollama-models:
+    #!/usr/bin/env bash
+    set -a; source ../.env; set +a
+    curl -fsS "http://localhost:${OLLAMA_PORT:-58434}/api/tags"
+
+backend-test:
+    #!/usr/bin/env bash
+    set -a; source ../.env; set +a
+    curl -fsS "http://localhost:${BACKEND_PORT:-58100}/api/health"
+
+ai-test:
+    #!/usr/bin/env bash
+    set -a; source ../.env; set +a
+    curl -fsS "http://localhost:${BACKEND_PORT:-58100}/api/ai/services"
+
+catalog:
+    #!/usr/bin/env bash
+    set -a; source ../.env; set +a
+    curl -fsS "http://localhost:${BACKEND_PORT:-58100}/api/components"
+
+frontend-install:
+    cd frontend && npm install
+
+frontend-check:
+    cd frontend && npm run typecheck
+
+frontend-build:
+    cd frontend && npm run build
+
+backend-pytest:
+    cd backend && python3 -m unittest discover -s tests -v
+
+# Existing GitHub Pages documentation workflow.
+docs-install:
+    cd docs && bundle install
+
+docs-build:
+    cd docs && bundle exec jekyll build --strict_front_matter --destination _site
+
+docs-serve:
+    cd docs && bundle exec jekyll serve --livereload

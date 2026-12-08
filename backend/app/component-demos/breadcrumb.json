@@ -1,0 +1,160 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - BreadcrumbItem[]\nprops:\n  items:\n    - label: 'Docs'\n      icon: 'i-lucide-book-open'\n      to: '/docs'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      to: '/docs/components'\n    - label: 'Breadcrumb'\n      icon: 'i-lucide-link'\n      to: '/docs/components/breadcrumb'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Docs",
+          "icon": "i-lucide-book-open",
+          "to": "/docs"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Breadcrumb",
+          "icon": "i-lucide-link",
+          "to": "/docs/components/breadcrumb"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "breadcrumb/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Docs\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Breadcrumb\",\"icon\":\"i-lucide-link\",\"to\":\"/docs/components/breadcrumb\"}]\n})\n</script>\n\n<template>\n  <UBreadcrumb v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7b86d8e662467cff1238a6dc22438fd79d0ec45c8f2cd4f28225ee4fa28367ac"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - BreadcrumbItem[]\nprops:\n  items:\n    - label: 'Docs'\n      icon: 'i-lucide-book-open'\n      to: '/docs'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      to: '/docs/components'\n    - label: 'Breadcrumb'\n      icon: 'i-lucide-link'\n      to: '/docs/components/breadcrumb'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Docs",
+          "icon": "i-lucide-book-open",
+          "to": "/docs"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Breadcrumb",
+          "icon": "i-lucide-link",
+          "to": "/docs/components/breadcrumb"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "breadcrumb/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Docs\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Breadcrumb\",\"icon\":\"i-lucide-link\",\"to\":\"/docs/components/breadcrumb\"}]\n})\n</script>\n\n<template>\n  <UBreadcrumb v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7b86d8e662467cff1238a6dc22438fd79d0ec45c8f2cd4f28225ee4fa28367ac"
+  },
+  {
+    "id": "separator-icon",
+    "title": "Separator Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Separator Icon.",
+    "docs_anchor": "#separator-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - BreadcrumbItem[]\nprops:\n  separatorIcon: 'i-lucide-arrow-right'\n  items:\n    - label: 'Docs'\n      icon: 'i-lucide-book-open'\n      to: '/docs'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      to: '/docs/components'\n    - label: 'Breadcrumb'\n      icon: 'i-lucide-link'\n      to: '/docs/components/breadcrumb'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "separatorIcon": "i-lucide-arrow-right",
+      "items": [
+        {
+          "label": "Docs",
+          "icon": "i-lucide-book-open",
+          "to": "/docs"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Breadcrumb",
+          "icon": "i-lucide-link",
+          "to": "/docs/components/breadcrumb"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "breadcrumb/separator-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"separatorIcon\": \"i-lucide-arrow-right\",\n  \"items\": [{\"label\":\"Docs\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Breadcrumb\",\"icon\":\"i-lucide-link\",\"to\":\"/docs/components/breadcrumb\"}]\n})\n</script>\n\n<template>\n  <UBreadcrumb v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0bd4af6101d6497bb56e881d287acd0d5fc39f517923e714f8e2da45a5029026"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - BreadcrumbItem[]\nprops:\n  color: 'secondary'\n  items:\n    - label: 'Docs'\n      icon: 'i-lucide-book-open'\n      to: '/docs'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      to: '/docs/components'\n    - label: 'Breadcrumb'\n      icon: 'i-lucide-link'\n      to: '/docs/components/breadcrumb'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "secondary",
+      "items": [
+        {
+          "label": "Docs",
+          "icon": "i-lucide-book-open",
+          "to": "/docs"
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components"
+        },
+        {
+          "label": "Breadcrumb",
+          "icon": "i-lucide-link",
+          "to": "/docs/components/breadcrumb"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "breadcrumb/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"secondary\",\n  \"items\": [{\"label\":\"Docs\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\"},{\"label\":\"Breadcrumb\",\"icon\":\"i-lucide-link\",\"to\":\"/docs/components/breadcrumb\"}]\n})\n</script>\n\n<template>\n  <UBreadcrumb v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4c92a0ab399c35402e0b108f741f66d5686fe06ab4111522aa54d53c41c87211"
+  }
+]

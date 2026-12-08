@@ -1,0 +1,48 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  name: 'i-lucide-lightbulb'\n  class: 'size-5'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "name": "i-lucide-lightbulb",
+      "class": "size-5"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "icon/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"name\": \"i-lucide-lightbulb\",\n  \"class\": \"size-5\"\n})\n</script>\n\n<template>\n  <UIcon v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e3748c9bb54ca43de9b23e38b46e8a8968b1b890833696a16724f922227db911"
+  },
+  {
+    "id": "svg",
+    "title": "SVG",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: SVG.",
+    "docs_anchor": "#svg",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/icon/IconSvgExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/icon/IconSvgExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { h } from 'vue'\n\nconst IconLightbulb = () => h(\n  'svg',\n  { xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24' },\n  [\n    h(\n      'path',\n      {\n        'fill': 'none',\n        'stroke': 'currentColor',\n        'stroke-linecap': 'round',\n        'stroke-linejoin': 'round',\n        'stroke-width': 2,\n        'd': 'M15 14c.2-1 .7-1.7 1.5-2.5c1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5c.7.7 1.3 1.5 1.5 2.5m0 4h6m-5 4h4'\n      }\n    )\n  ]\n)\n</script>\n\n<template>\n  <UIcon :name=\"IconLightbulb\" class=\"size-5\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "icon-svg-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "icon/svg.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a017622fad48f532c05a2377bd22242e7ad80ce7d793c687bb7a1d55df8c0071",
+    "generated_sha256": "8db9b7778557f8a66f106667905121d0b0020c351ce049713e80a31fca324b7e",
+    "sync_source": "github-archive"
+  }
+]

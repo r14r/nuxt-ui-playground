@@ -1,0 +1,1353 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n        - label: 'Colors'\n          icon: 'i-lucide-swatch-book'\n          description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n        - label: 'Theme'\n          icon: 'i-lucide-cog'\n          description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n        - label: Popover\n          icon: i-lucide-file-text\n          description: Display a non-modal dialog that floats around a trigger element.\n          to: /docs/components/popover\n        - label: Progress\n          icon: i-lucide-file-text\n          description: Show a horizontal bar to indicate task progression.\n          to: /docs/components/progress\n    - label: GitHub\n      icon: i-simple-icons-github\n      badge: 6k\n      to: https://github.com/nuxt/ui\n      target: _blank\n    - label: Help\n      icon: i-lucide-circle-help\n      disabled: true\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            },
+            {
+              "label": "Popover",
+              "icon": "i-lucide-file-text",
+              "description": "Display a non-modal dialog that floats around a trigger element.",
+              "to": "/docs/components/popover"
+            },
+            {
+              "label": "Progress",
+              "icon": "i-lucide-file-text",
+              "description": "Show a horizontal bar to indicate task progression.",
+              "to": "/docs/components/progress"
+            }
+          ]
+        },
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        },
+        {
+          "label": "Help",
+          "icon": "i-lucide-circle-help",
+          "disabled": true
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"},{\"label\":\"Popover\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a non-modal dialog that floats around a trigger element.\",\"to\":\"/docs/components/popover\"},{\"label\":\"Progress\",\"icon\":\"i-lucide-file-text\",\"description\":\"Show a horizontal bar to indicate task progression.\",\"to\":\"/docs/components/progress\"}]},{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"},{\"label\":\"Help\",\"icon\":\"i-lucide-circle-help\",\"disabled\":true}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "625b693e131786ea4484f31fa149fef33bd89e26e547db16ba48356c2e318a05"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n        - label: 'Colors'\n          icon: 'i-lucide-swatch-book'\n          description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n        - label: 'Theme'\n          icon: 'i-lucide-cog'\n          description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n        - label: Popover\n          icon: i-lucide-file-text\n          description: Display a non-modal dialog that floats around a trigger element.\n          to: /docs/components/popover\n        - label: Progress\n          icon: i-lucide-file-text\n          description: Show a horizontal bar to indicate task progression.\n          to: /docs/components/progress\n    - label: GitHub\n      icon: i-simple-icons-github\n      badge: 6k\n      to: https://github.com/nuxt/ui\n      target: _blank\n    - label: Help\n      icon: i-lucide-circle-help\n      disabled: true\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            },
+            {
+              "label": "Popover",
+              "icon": "i-lucide-file-text",
+              "description": "Display a non-modal dialog that floats around a trigger element.",
+              "to": "/docs/components/popover"
+            },
+            {
+              "label": "Progress",
+              "icon": "i-lucide-file-text",
+              "description": "Show a horizontal bar to indicate task progression.",
+              "to": "/docs/components/progress"
+            }
+          ]
+        },
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        },
+        {
+          "label": "Help",
+          "icon": "i-lucide-circle-help",
+          "disabled": true
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"},{\"label\":\"Popover\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a non-modal dialog that floats around a trigger element.\",\"to\":\"/docs/components/popover\"},{\"label\":\"Progress\",\"icon\":\"i-lucide-file-text\",\"description\":\"Show a horizontal bar to indicate task progression.\",\"to\":\"/docs/components/progress\"}]},{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"},{\"label\":\"Help\",\"icon\":\"i-lucide-circle-help\",\"disabled\":true}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "625b693e131786ea4484f31fa149fef33bd89e26e547db16ba48356c2e318a05"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nprops:\n  orientation: 'vertical'\n  items:\n    - - label: Links\n        type: 'label'\n      - label: Guide\n        icon: i-lucide-book-open\n        children:\n          - label: Introduction\n            description: Fully styled and customizable components for Nuxt.\n            icon: i-lucide-house\n          - label: Installation\n            description: Learn how to install and configure Nuxt UI in your application.\n            icon: i-lucide-cloud-download\n          - label: 'Icons'\n            icon: 'i-lucide-smile'\n            description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n          - label: 'Colors'\n            icon: 'i-lucide-swatch-book'\n            description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n          - label: 'Theme'\n            icon: 'i-lucide-cog'\n            description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      - label: Composables\n        icon: i-lucide-database\n        children:\n          - label: defineShortcuts\n            icon: i-lucide-file-text\n            description: Define shortcuts for your application.\n            to: /docs/composables/define-shortcuts\n          - label: useOverlay\n            icon: i-lucide-file-text\n            description: Display a modal/slideover within your application.\n            to: /docs/composables/use-overlay\n          - label: useToast\n            icon: i-lucide-file-text\n            description: Display a toast within your application.\n            to: /docs/composables/use-toast\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        type: 'trigger'\n        active: true\n        defaultOpen: true\n        children:\n          - label: Link\n            icon: i-lucide-file-text\n            description: Use NuxtLink with superpowers.\n            to: /docs/components/link\n          - label: Modal\n            icon: i-lucide-file-text\n            description: Display a modal within your application.\n            to: /docs/components/modal\n          - label: NavigationMenu\n            icon: i-lucide-file-text\n            description: Display a list of links.\n            to: /docs/components/navigation-menu\n          - label: Pagination\n            icon: i-lucide-file-text\n            description: Display a list of pages.\n            to: /docs/components/pagination\n          - label: Popover\n            icon: i-lucide-file-text\n            description: Display a non-modal dialog that floats around a trigger element.\n            to: /docs/components/popover\n          - label: Progress\n            icon: i-lucide-file-text\n            description: Show a horizontal bar to indicate task progression.\n            to: /docs/components/progress\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n  class: 'data-[orientation=vertical]:w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "items": [
+        {
+          "- label": "Links",
+          "type": "label"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ],
+      "class": "data-[orientation=vertical]:w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"items\": [{\"- label\":\"Links\",\"type\":\"label\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}],\n  \"class\": \"data-[orientation=vertical]:w-48\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7692709620d5d0910eb6147486fc9a63ff0312dca0e8025687b332189863d356"
+  },
+  {
+    "id": "collapsed",
+    "title": "Collapsed",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Collapsed.",
+    "docs_anchor": "#collapsed",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - orientation\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nitems:\n  tooltip:\n    - true\n    - false\n  popover:\n    - true\n    - false\nprops:\n  collapsed: true\n  tooltip: false\n  popover: false\n  orientation: 'vertical'\n  items:\n    - - label: Links\n        type: 'label'\n      - label: Guide\n        icon: i-lucide-book-open\n        children:\n          - label: Introduction\n            description: Fully styled and customizable components for Nuxt.\n            icon: i-lucide-house\n          - label: Installation\n            description: Learn how to install and configure Nuxt UI in your application.\n            icon: i-lucide-cloud-download\n          - label: 'Icons'\n            icon: 'i-lucide-smile'\n            description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n          - label: 'Colors'\n            icon: 'i-lucide-swatch-book'\n            description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n          - label: 'Theme'\n            icon: 'i-lucide-cog'\n            description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      - label: Composables\n        icon: i-lucide-database\n        children:\n          - label: defineShortcuts\n            icon: i-lucide-file-text\n            description: Define shortcuts for your application.\n            to: /docs/composables/define-shortcuts\n          - label: useOverlay\n            icon: i-lucide-file-text\n            description: Display a modal/slideover within your application.\n            to: /docs/composables/use-overlay\n          - label: useToast\n            icon: i-lucide-file-text\n            description: Display a toast within your application.\n            to: /docs/composables/use-toast\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n        children:\n          - label: Link\n            icon: i-lucide-file-text\n            description: Use NuxtLink with superpowers.\n            to: /docs/components/link\n          - label: Modal\n            icon: i-lucide-file-text\n            description: Display a modal within your application.\n            to: /docs/components/modal\n          - label: NavigationMenu\n            icon: i-lucide-file-text\n            description: Display a list of links.\n            to: /docs/components/navigation-menu\n          - label: Pagination\n            icon: i-lucide-file-text\n            description: Display a list of pages.\n            to: /docs/components/pagination\n          - label: Popover\n            icon: i-lucide-file-text\n            description: Display a non-modal dialog that floats around a trigger element.\n            to: /docs/components/popover\n          - label: Progress\n            icon: i-lucide-file-text\n            description: Show a horizontal bar to indicate task progression.\n            to: /docs/components/progress\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "collapsed": true,
+      "tooltip": false,
+      "popover": false,
+      "orientation": "vertical",
+      "items": [
+        {
+          "- label": "Links",
+          "type": "label"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/collapsed.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"collapsed\": true,\n  \"tooltip\": false,\n  \"popover\": false,\n  \"orientation\": \"vertical\",\n  \"items\": [{\"- label\":\"Links\",\"type\":\"label\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}]\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "83e77a142beadb9ca9ba8a541a1156621493bf33f68d0692616db38e8aac7cfb"
+  },
+  {
+    "id": "highlight",
+    "title": "Highlight",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight.",
+    "docs_anchor": "#highlight",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nprops:\n  highlight: true\n  highlightColor: 'primary'\n  orientation: 'horizontal'\n  items:\n    - - label: Guide\n        icon: i-lucide-book-open\n        children:\n          - label: Introduction\n            description: Fully styled and customizable components for Nuxt.\n            icon: i-lucide-house\n          - label: Installation\n            description: Learn how to install and configure Nuxt UI in your application.\n            icon: i-lucide-cloud-download\n          - label: 'Icons'\n            icon: 'i-lucide-smile'\n            description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n          - label: 'Colors'\n            icon: 'i-lucide-swatch-book'\n            description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n          - label: 'Theme'\n            icon: 'i-lucide-cog'\n            description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      - label: Composables\n        icon: i-lucide-database\n        children:\n          - label: defineShortcuts\n            icon: i-lucide-file-text\n            description: Define shortcuts for your application.\n            to: /docs/composables/define-shortcuts\n          - label: useOverlay\n            icon: i-lucide-file-text\n            description: Display a modal/slideover within your application.\n            to: /docs/composables/use-overlay\n          - label: useToast\n            icon: i-lucide-file-text\n            description: Display a toast within your application.\n            to: /docs/composables/use-toast\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n        defaultOpen: true\n        children:\n          - label: Link\n            icon: i-lucide-file-text\n            description: Use NuxtLink with superpowers.\n            to: /docs/components/link\n          - label: Modal\n            icon: i-lucide-file-text\n            description: Display a modal within your application.\n            to: /docs/components/modal\n          - label: NavigationMenu\n            icon: i-lucide-file-text\n            description: Display a list of links.\n            to: /docs/components/navigation-menu\n          - label: Pagination\n            icon: i-lucide-file-text\n            description: Display a list of pages.\n            to: /docs/components/pagination\n          - label: Popover\n            icon: i-lucide-file-text\n            description: Display a non-modal dialog that floats around a trigger element.\n            to: /docs/components/popover\n          - label: Progress\n            icon: i-lucide-file-text\n            description: Show a horizontal bar to indicate task progression.\n            to: /docs/components/progress\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n  class: 'data-[orientation=horizontal]:border-b border-default data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "highlight": true,
+      "highlightColor": "primary",
+      "orientation": "horizontal",
+      "items": [
+        {
+          "- label": "Guide",
+          "icon": "i-lucide-book-open",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ],
+      "class": "data-[orientation=horizontal]:border-b border-default data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/highlight.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"highlight\": true,\n  \"highlightColor\": \"primary\",\n  \"orientation\": \"horizontal\",\n  \"items\": [{\"- label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}],\n  \"class\": \"data-[orientation=horizontal]:border-b border-default data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-48\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "298366e4910d0cd32ca6f1f612db614e59a6d485cd87a55b0fa616100b17edbf"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nprops:\n  color: neutral\n  items:\n    - - label: Guide\n        icon: i-lucide-book-open\n        to: /docs/getting-started\n      - label: Composables\n        icon: i-lucide-database\n        to: /docs/composables\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "items": [
+        {
+          "- label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"items\": [{\"- label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f1644ec59e22c09c4b404d020cee95fa228cd1670fc359b91534af8105226acd"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nprops:\n  color: neutral\n  variant: link\n  highlight: false\n  items:\n    - - label: Guide\n        icon: i-lucide-book-open\n        to: /docs/getting-started\n      - label: Composables\n        icon: i-lucide-database\n        to: /docs/composables\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "variant": "link",
+      "highlight": false,
+      "items": [
+        {
+          "- label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"variant\": \"link\",\n  \"highlight\": false,\n  \"items\": [{\"- label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "21275ba4054f66787f4059ece6d0176296f2eecb176f9676e709e3b8eeb658c9"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  trailingIcon: 'i-lucide-arrow-down'\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n        - label: 'Colors'\n          icon: 'i-lucide-swatch-book'\n          description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n        - label: 'Theme'\n          icon: 'i-lucide-cog'\n          description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n        - label: Popover\n          icon: i-lucide-file-text\n          description: Display a non-modal dialog that floats around a trigger element.\n          to: /docs/components/popover\n        - label: Progress\n          icon: i-lucide-file-text\n          description: Show a horizontal bar to indicate task progression.\n          to: /docs/components/progress\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "trailingIcon": "i-lucide-arrow-down",
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            },
+            {
+              "label": "Popover",
+              "icon": "i-lucide-file-text",
+              "description": "Display a non-modal dialog that floats around a trigger element.",
+              "to": "/docs/components/popover"
+            },
+            {
+              "label": "Progress",
+              "icon": "i-lucide-file-text",
+              "description": "Show a horizontal bar to indicate task progression.",
+              "to": "/docs/components/progress"
+            }
+          ]
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"trailingIcon\": \"i-lucide-arrow-down\",\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"},{\"label\":\"Popover\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a non-modal dialog that floats around a trigger element.\",\"to\":\"/docs/components/popover\"},{\"label\":\"Progress\",\"icon\":\"i-lucide-file-text\",\"description\":\"Show a horizontal bar to indicate task progression.\",\"to\":\"/docs/components/progress\"}]}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "608fe8624efac5ca4a2b962a28e1353633cb430fe49273c2fe8406eb0a5725ba"
+  },
+  {
+    "id": "arrow",
+    "title": "Arrow",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Arrow.",
+    "docs_anchor": "#arrow",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - arrow\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  arrow: true\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n        - label: 'Colors'\n          icon: 'i-lucide-swatch-book'\n          description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n        - label: 'Theme'\n          icon: 'i-lucide-cog'\n          description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n        - label: Popover\n          icon: i-lucide-file-text\n          description: Display a non-modal dialog that floats around a trigger element.\n          to: /docs/components/popover\n        - label: Progress\n          icon: i-lucide-file-text\n          description: Show a horizontal bar to indicate task progression.\n          to: /docs/components/progress\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "arrow": true,
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            },
+            {
+              "label": "Popover",
+              "icon": "i-lucide-file-text",
+              "description": "Display a non-modal dialog that floats around a trigger element.",
+              "to": "/docs/components/popover"
+            },
+            {
+              "label": "Progress",
+              "icon": "i-lucide-file-text",
+              "description": "Show a horizontal bar to indicate task progression.",
+              "to": "/docs/components/progress"
+            }
+          ]
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/arrow.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"arrow\": true,\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"},{\"label\":\"Popover\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a non-modal dialog that floats around a trigger element.\",\"to\":\"/docs/components/popover\"},{\"label\":\"Progress\",\"icon\":\"i-lucide-file-text\",\"description\":\"Show a horizontal bar to indicate task progression.\",\"to\":\"/docs/components/progress\"}]}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e8045bc5d9e67756c69a4ba98b980e5a59c3022442ab90ddc4333f8ca500e42e"
+  },
+  {
+    "id": "content-orientation",
+    "title": "Content Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Content Orientation.",
+    "docs_anchor": "#content-orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - arrow\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  arrow: true\n  contentOrientation: 'vertical'\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "arrow": true,
+      "contentOrientation": "vertical",
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            }
+          ]
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/content-orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"arrow\": true,\n  \"contentOrientation\": \"vertical\",\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"}]}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7718c1482d3ece26ddf3bc6b6ae8a233bf2f603645a41553304406f46a31c51d"
+  },
+  {
+    "id": "viewport",
+    "title": "Viewport",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Viewport.",
+    "docs_anchor": "#viewport",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nprettier: true\nignore:\n  - items\n  - arrow\n  - contentOrientation\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nitems:\n  viewport.align:\n    - start\n    - center\n    - end\nprops:\n  viewport:\n    align: start\n  arrow: true\n  contentOrientation: 'vertical'\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "viewport": {
+        "align": "start"
+      },
+      "arrow": true,
+      "contentOrientation": "vertical",
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            }
+          ]
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/viewport.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"viewport\": {\"align\":\"start\"},\n  \"arrow\": true,\n  \"contentOrientation\": \"vertical\",\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"}]}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "52249817cee156a3734aabe00689f26f71ca234854d9f440d4b3c7f7e636030a"
+  },
+  {
+    "id": "unmount",
+    "title": "Unmount",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Unmount.",
+    "docs_anchor": "#unmount",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - arrow\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[]\nprops:\n  unmountOnHide: false\n  items:\n    - label: Guide\n      icon: i-lucide-book-open\n      to: /docs/getting-started\n      children:\n        - label: Introduction\n          description: Fully styled and customizable components for Nuxt.\n          icon: i-lucide-house\n        - label: Installation\n          description: Learn how to install and configure Nuxt UI in your application.\n          icon: i-lucide-cloud-download\n        - label: 'Icons'\n          icon: 'i-lucide-smile'\n          description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n        - label: 'Colors'\n          icon: 'i-lucide-swatch-book'\n          description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n        - label: 'Theme'\n          icon: 'i-lucide-cog'\n          description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n    - label: Composables\n      icon: i-lucide-database\n      to: /docs/composables\n      children:\n        - label: defineShortcuts\n          icon: i-lucide-file-text\n          description: Define shortcuts for your application.\n          to: /docs/composables/define-shortcuts\n        - label: useOverlay\n          icon: i-lucide-file-text\n          description: Display a modal/slideover within your application.\n          to: /docs/composables/use-overlay\n        - label: useToast\n          icon: i-lucide-file-text\n          description: Display a toast within your application.\n          to: /docs/composables/use-toast\n    - label: Components\n      icon: i-lucide-box\n      to: /docs/components\n      active: true\n      children:\n        - label: Link\n          icon: i-lucide-file-text\n          description: Use NuxtLink with superpowers.\n          to: /docs/components/link\n        - label: Modal\n          icon: i-lucide-file-text\n          description: Display a modal within your application.\n          to: /docs/components/modal\n        - label: NavigationMenu\n          icon: i-lucide-file-text\n          description: Display a list of links.\n          to: /docs/components/navigation-menu\n        - label: Pagination\n          icon: i-lucide-file-text\n          description: Display a list of pages.\n          to: /docs/components/pagination\n        - label: Popover\n          icon: i-lucide-file-text\n          description: Display a non-modal dialog that floats around a trigger element.\n          to: /docs/components/popover\n        - label: Progress\n          icon: i-lucide-file-text\n          description: Show a horizontal bar to indicate task progression.\n          to: /docs/components/progress\n  class: 'w-full justify-center'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "unmountOnHide": false,
+      "items": [
+        {
+          "label": "Guide",
+          "icon": "i-lucide-book-open",
+          "to": "/docs/getting-started",
+          "children": [
+            {
+              "label": "Introduction",
+              "description": "Fully styled and customizable components for Nuxt.",
+              "icon": "i-lucide-house"
+            },
+            {
+              "label": "Installation",
+              "description": "Learn how to install and configure Nuxt UI in your application.",
+              "icon": "i-lucide-cloud-download"
+            },
+            {
+              "label": "Icons",
+              "icon": "i-lucide-smile",
+              "description": "You have nothing to do, @nuxt/icon will handle it automatically."
+            },
+            {
+              "label": "Colors",
+              "icon": "i-lucide-swatch-book",
+              "description": "Choose a primary and a neutral color from your Tailwind CSS theme."
+            },
+            {
+              "label": "Theme",
+              "icon": "i-lucide-cog",
+              "description": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+            }
+          ]
+        },
+        {
+          "label": "Composables",
+          "icon": "i-lucide-database",
+          "to": "/docs/composables",
+          "children": [
+            {
+              "label": "defineShortcuts",
+              "icon": "i-lucide-file-text",
+              "description": "Define shortcuts for your application.",
+              "to": "/docs/composables/define-shortcuts"
+            },
+            {
+              "label": "useOverlay",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal/slideover within your application.",
+              "to": "/docs/composables/use-overlay"
+            },
+            {
+              "label": "useToast",
+              "icon": "i-lucide-file-text",
+              "description": "Display a toast within your application.",
+              "to": "/docs/composables/use-toast"
+            }
+          ]
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "to": "/docs/components",
+          "active": true,
+          "children": [
+            {
+              "label": "Link",
+              "icon": "i-lucide-file-text",
+              "description": "Use NuxtLink with superpowers.",
+              "to": "/docs/components/link"
+            },
+            {
+              "label": "Modal",
+              "icon": "i-lucide-file-text",
+              "description": "Display a modal within your application.",
+              "to": "/docs/components/modal"
+            },
+            {
+              "label": "NavigationMenu",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of links.",
+              "to": "/docs/components/navigation-menu"
+            },
+            {
+              "label": "Pagination",
+              "icon": "i-lucide-file-text",
+              "description": "Display a list of pages.",
+              "to": "/docs/components/pagination"
+            },
+            {
+              "label": "Popover",
+              "icon": "i-lucide-file-text",
+              "description": "Display a non-modal dialog that floats around a trigger element.",
+              "to": "/docs/components/popover"
+            },
+            {
+              "label": "Progress",
+              "icon": "i-lucide-file-text",
+              "description": "Show a horizontal bar to indicate task progression.",
+              "to": "/docs/components/progress"
+            }
+          ]
+        }
+      ],
+      "class": "w-full justify-center"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/unmount.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"unmountOnHide\": false,\n  \"items\": [{\"label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"to\":\"/docs/getting-started\",\"children\":[{\"label\":\"Introduction\",\"description\":\"Fully styled and customizable components for Nuxt.\",\"icon\":\"i-lucide-house\"},{\"label\":\"Installation\",\"description\":\"Learn how to install and configure Nuxt UI in your application.\",\"icon\":\"i-lucide-cloud-download\"},{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"description\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"description\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Theme\",\"icon\":\"i-lucide-cog\",\"description\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]},{\"label\":\"Composables\",\"icon\":\"i-lucide-database\",\"to\":\"/docs/composables\",\"children\":[{\"label\":\"defineShortcuts\",\"icon\":\"i-lucide-file-text\",\"description\":\"Define shortcuts for your application.\",\"to\":\"/docs/composables/define-shortcuts\"},{\"label\":\"useOverlay\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal/slideover within your application.\",\"to\":\"/docs/composables/use-overlay\"},{\"label\":\"useToast\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a toast within your application.\",\"to\":\"/docs/composables/use-toast\"}]},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"to\":\"/docs/components\",\"active\":true,\"children\":[{\"label\":\"Link\",\"icon\":\"i-lucide-file-text\",\"description\":\"Use NuxtLink with superpowers.\",\"to\":\"/docs/components/link\"},{\"label\":\"Modal\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a modal within your application.\",\"to\":\"/docs/components/modal\"},{\"label\":\"NavigationMenu\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of links.\",\"to\":\"/docs/components/navigation-menu\"},{\"label\":\"Pagination\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a list of pages.\",\"to\":\"/docs/components/pagination\"},{\"label\":\"Popover\",\"icon\":\"i-lucide-file-text\",\"description\":\"Display a non-modal dialog that floats around a trigger element.\",\"to\":\"/docs/components/popover\"},{\"label\":\"Progress\",\"icon\":\"i-lucide-file-text\",\"description\":\"Show a horizontal bar to indicate task progression.\",\"to\":\"/docs/components/progress\"}]}],\n  \"class\": \"w-full justify-center\"\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "23ff08c75b90950e3eb7a5cf512b5b59e9bb1cd7d297f64c5e930e2b9e1d7355"
+  },
+  {
+    "id": "model-value",
+    "title": "Control active item",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control active item.",
+    "docs_anchor": "#control-active-item",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuModelValueExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuModelValueExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[] = [\n  {\n    label: 'Guide',\n    icon: 'i-lucide-book-open',\n    children: [\n      {\n        label: 'Introduction',\n        description: 'Fully styled and customizable components for Nuxt.',\n        icon: 'i-lucide-house'\n      },\n      {\n        label: 'Installation',\n        description: 'Learn how to install and configure Nuxt UI in your application.',\n        icon: 'i-lucide-cloud-download'\n      },\n      {\n        label: 'Icons',\n        icon: 'i-lucide-smile',\n        description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n      },\n      {\n        label: 'Colors',\n        icon: 'i-lucide-swatch-book',\n        description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n      },\n      {\n        label: 'Theme',\n        icon: 'i-lucide-cog',\n        description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      }\n    ]\n  },\n  {\n    label: 'Composables',\n    icon: 'i-lucide-database',\n    children: [\n      {\n        label: 'defineShortcuts',\n        icon: 'i-lucide-file-text',\n        description: 'Define shortcuts for your application.'\n      },\n      {\n        label: 'useOverlay',\n        icon: 'i-lucide-file-text',\n        description: 'Display a modal/slideover within your application.'\n      },\n      {\n        label: 'useToast',\n        icon: 'i-lucide-file-text',\n        description: 'Display a toast within your application.'\n      }\n    ]\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    children: [\n      {\n        label: 'Link',\n        icon: 'i-lucide-file-text',\n        description: 'Use NuxtLink with superpowers.'\n      },\n      {\n        label: 'Modal',\n        icon: 'i-lucide-file-text',\n        description: 'Display a modal within your application.'\n      },\n      {\n        label: 'NavigationMenu',\n        icon: 'i-lucide-file-text',\n        description: 'Display a list of links.'\n      },\n      {\n        label: 'Pagination',\n        icon: 'i-lucide-file-text',\n        description: 'Display a list of pages.'\n      },\n      {\n        label: 'Popover',\n        icon: 'i-lucide-file-text',\n        description: 'Display a non-modal dialog that floats around a trigger element.'\n      },\n      {\n        label: 'Progress',\n        icon: 'i-lucide-file-text',\n        description: 'Show a horizontal bar to indicate task progression.'\n      }\n    ]\n  }\n]\n\nconst active = ref()\n\ndefineShortcuts({\n  1: () => {\n    active.value = 'item-0'\n  },\n  2: () => {\n    active.value = 'item-1'\n  },\n  3: () => {\n    active.value = 'item-2'\n  }\n})\n</script>\n\n<template>\n  <UNavigationMenu v-model=\"active\" :items=\"items\" class=\"w-full justify-center\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-model-value-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/model-value.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "5dd3c6f9714cdaf8ae13e97ce1ef9123a405539f5e10c79d968c1f08ec55cc16",
+    "generated_sha256": "cd59207c891f2ab67104f8e586148494f2923120a0663c70dd40e42822b595c8",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "with-tooltip-in-items",
+    "title": "With tooltip in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With tooltip in items.",
+    "docs_anchor": "#with-tooltip-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nitems:\n  tooltip:\n    - true\n    - false\nprops:\n  tooltip: true\n  collapsed: true\n  orientation: 'vertical'\n  items:\n    - - label: Links\n        type: 'label'\n      - label: Guide\n        icon: i-lucide-book-open\n        children:\n          - label: Introduction\n            description: Fully styled and customizable components for Nuxt.\n            icon: i-lucide-house\n          - label: Installation\n            description: Learn how to install and configure Nuxt UI in your application.\n            icon: i-lucide-cloud-download\n          - label: 'Icons'\n            icon: 'i-lucide-smile'\n            description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n          - label: 'Colors'\n            icon: 'i-lucide-swatch-book'\n            description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n          - label: 'Theme'\n            icon: 'i-lucide-cog'\n            description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      - label: Composables\n        icon: i-lucide-database\n        children:\n          - label: defineShortcuts\n            icon: i-lucide-file-text\n            description: Define shortcuts for your application.\n            to: /docs/composables/define-shortcuts\n          - label: useOverlay\n            icon: i-lucide-file-text\n            description: Display a modal/slideover within your application.\n            to: /docs/composables/use-overlay\n          - label: useToast\n            icon: i-lucide-file-text\n            description: Display a toast within your application.\n            to: /docs/composables/use-toast\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n        children:\n          - label: Link\n            icon: i-lucide-file-text\n            description: Use NuxtLink with superpowers.\n            to: /docs/components/link\n          - label: Modal\n            icon: i-lucide-file-text\n            description: Display a modal within your application.\n            to: /docs/components/modal\n          - label: NavigationMenu\n            icon: i-lucide-file-text\n            description: Display a list of links.\n            to: /docs/components/navigation-menu\n          - label: Pagination\n            icon: i-lucide-file-text\n            description: Display a list of pages.\n            to: /docs/components/pagination\n          - label: Popover\n            icon: i-lucide-file-text\n            description: Display a non-modal dialog that floats around a trigger element.\n            to: /docs/components/popover\n          - label: Progress\n            icon: i-lucide-file-text\n            description: Show a horizontal bar to indicate task progression.\n            to: /docs/components/progress\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n        tooltip:\n          text: 'Open on GitHub'\n          kbds:\n            - 6k\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "tooltip": true,
+      "collapsed": true,
+      "orientation": "vertical",
+      "items": [
+        {
+          "- label": "Links",
+          "type": "label"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank",
+          "tooltip": {
+            "text": "Open on GitHub",
+            "kbds": [
+              "6k"
+            ]
+          }
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/with-tooltip-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"tooltip\": true,\n  \"collapsed\": true,\n  \"orientation\": \"vertical\",\n  \"items\": [{\"- label\":\"Links\",\"type\":\"label\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\",\"tooltip\":{\"text\":\"Open on GitHub\",\"kbds\":[\"6k\"]}}]\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "414ac66309ad9d29ad82daab0dd3f2218a9e8275cb4c71adc66b752ba30a843b"
+  },
+  {
+    "id": "with-popover-in-items",
+    "title": "With popover in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With popover in items.",
+    "docs_anchor": "#with-popover-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - orientation\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nitems:\n  popover:\n    - true\n    - false\nprops:\n  popover: true\n  collapsed: true\n  orientation: 'vertical'\n  items:\n    - - label: Links\n        type: 'label'\n      - label: Guide\n        icon: i-lucide-book-open\n        children:\n          - label: Introduction\n            description: Fully styled and customizable components for Nuxt.\n            icon: i-lucide-house\n          - label: Installation\n            description: Learn how to install and configure Nuxt UI in your application.\n            icon: i-lucide-cloud-download\n          - label: 'Icons'\n            icon: 'i-lucide-smile'\n            description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n          - label: 'Colors'\n            icon: 'i-lucide-swatch-book'\n            description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n          - label: 'Theme'\n            icon: 'i-lucide-cog'\n            description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      - label: Composables\n        icon: i-lucide-database\n        popover:\n          mode: 'click'\n        children:\n          - label: defineShortcuts\n            icon: i-lucide-file-text\n            description: Define shortcuts for your application.\n            to: /docs/composables/define-shortcuts\n          - label: useOverlay\n            icon: i-lucide-file-text\n            description: Display a modal/slideover within your application.\n            to: /docs/composables/use-overlay\n          - label: useToast\n            icon: i-lucide-file-text\n            description: Display a toast within your application.\n            to: /docs/composables/use-toast\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n        children:\n          - label: Link\n            icon: i-lucide-file-text\n            description: Use NuxtLink with superpowers.\n            to: /docs/components/link\n          - label: Modal\n            icon: i-lucide-file-text\n            description: Display a modal within your application.\n            to: /docs/components/modal\n          - label: NavigationMenu\n            icon: i-lucide-file-text\n            description: Display a list of links.\n            to: /docs/components/navigation-menu\n          - label: Pagination\n            icon: i-lucide-file-text\n            description: Display a list of pages.\n            to: /docs/components/pagination\n          - label: Popover\n            icon: i-lucide-file-text\n            description: Display a non-modal dialog that floats around a trigger element.\n            to: /docs/components/popover\n          - label: Progress\n            icon: i-lucide-file-text\n            description: Show a horizontal bar to indicate task progression.\n            to: /docs/components/progress\n    - - label: GitHub\n        icon: i-simple-icons-github\n        badge: 6k\n        to: https://github.com/nuxt/ui\n        target: _blank\n        tooltip:\n          text: 'Open on GitHub'\n          kbds:\n            - 6k\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "popover": true,
+      "collapsed": true,
+      "orientation": "vertical",
+      "items": [
+        {
+          "- label": "Links",
+          "type": "label"
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "badge": "6k",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank",
+          "tooltip": {
+            "text": "Open on GitHub",
+            "kbds": [
+              "6k"
+            ]
+          }
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/with-popover-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"popover\": true,\n  \"collapsed\": true,\n  \"orientation\": \"vertical\",\n  \"items\": [{\"- label\":\"Links\",\"type\":\"label\"},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"badge\":\"6k\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\",\"tooltip\":{\"text\":\"Open on GitHub\",\"kbds\":[\"6k\"]}}]\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c65db8ae6caf95cd9a39bb829a69c9c8e2e035e2e1f4a439b7c73366bac62201"
+  },
+  {
+    "id": "with-chip-in-items",
+    "title": "With chip in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With chip in items.",
+    "docs_anchor": "#with-chip-in-items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - NavigationMenuItem[][]\nprops:\n  collapsed: true\n  orientation: 'vertical'\n  items:\n    - - label: Guide\n        icon: i-lucide-book-open\n        chip:\n          color: error\n      - label: Composables\n        icon: i-lucide-database\n        chip:\n          color: info\n          text: 3\n      - label: Components\n        icon: i-lucide-box\n        to: /docs/components\n        active: true\n        chip: true\n    - - label: GitHub\n        icon: i-simple-icons-github\n        to: https://github.com/nuxt/ui\n        target: _blank\n      - label: Help\n        icon: i-lucide-circle-help\n        disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "collapsed": true,
+      "orientation": "vertical",
+      "items": [
+        {
+          "- label": "Guide",
+          "icon": "i-lucide-book-open",
+          "chip": {
+            "color": "error"
+          }
+        },
+        {
+          "- label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui",
+          "target": "_blank"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "navigation-menu/with-chip-in-items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"collapsed\": true,\n  \"orientation\": \"vertical\",\n  \"items\": [{\"- label\":\"Guide\",\"icon\":\"i-lucide-book-open\",\"chip\":{\"color\":\"error\"}},{\"- label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui\",\"target\":\"_blank\"}]\n})\n</script>\n\n<template>\n  <UNavigationMenu v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "89340a54ba693f3bf70a402c427c4bf7762b9555a53316e802f3920f3b67caaf"
+  },
+  {
+    "id": "bottom-tab-bar",
+    "title": "With bottom tab bar",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With bottom tab bar.",
+    "docs_anchor": "#with-bottom-tab-bar",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuBottomTabBarExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuBottomTabBarExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[] = [\n  {\n    label: 'Home',\n    icon: 'i-lucide-house',\n    active: true\n  },\n  {\n    label: 'Samples',\n    icon: 'i-lucide-circle-play'\n  },\n  {\n    label: 'Explore',\n    icon: 'i-lucide-compass'\n  },\n  {\n    label: 'Library',\n    icon: 'i-lucide-bookmark'\n  }\n]\n</script>\n\n<template>\n  <UNavigationMenu\n    :items=\"items\"\n    :ui=\"{\n      root: 'justify-around border-t border-default py-2',\n      item: 'py-0',\n      link: 'flex-col gap-1 px-3',\n      linkLeadingIcon: 'size-5',\n      linkLabel: 'text-[10px]/3 font-normal'\n    }\"\n    class=\"w-full\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-bottom-tab-bar-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/bottom-tab-bar.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "1576add3f023107d18061825a67015d3e7386ab96cc6532536d2bb4003d2be56",
+    "generated_sha256": "e6739f000836fa0e83da51a3cd01112dcf6bb624d69e4c5865cf3889efd15f68",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "collapsed-label",
+    "title": "With collapsed labels",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With collapsed labels.",
+    "docs_anchor": "#with-collapsed-labels",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuCollapsedLabelExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuCollapsedLabelExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[] = [\n  {\n    label: 'Home',\n    icon: 'i-lucide-house'\n  },\n  {\n    label: 'Search',\n    icon: 'i-lucide-search'\n  },\n  {\n    label: 'Users',\n    icon: 'i-lucide-users',\n    active: true\n  },\n  {\n    label: 'Settings',\n    icon: 'i-lucide-cog'\n  }\n]\n</script>\n\n<template>\n  <UNavigationMenu\n    collapsed\n    orientation=\"vertical\"\n    :items=\"items\"\n    :ui=\"{\n      link: 'flex-col gap-1',\n      linkLabel: 'block text-[10px]/3 text-center'\n    }\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-collapsed-label-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/collapsed-label.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "afab64dadde0605da8f837d5e7e5c8938b7bd39c55e0c8d414fc8d887afb437a",
+    "generated_sha256": "c156e248bc1dd813002ef96f882fadc8d5e771a7a3104b24be1847151e80dc99",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem, DropdownMenuItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'Guide',\n    icon: 'i-lucide-book-open',\n    to: '/docs/getting-started'\n  },\n  {\n    label: 'Composables',\n    icon: 'i-lucide-database',\n    to: '/docs/composables',\n    class: 'hidden'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    to: '/docs/components',\n    class: 'hidden'\n  },\n  {\n    slot: 'more' as const,\n    as: 'span',\n    class: 'p-0',\n    content: {\n      align: 'start' as const\n    },\n    items: [\n      {\n        label: 'Composables',\n        icon: 'i-lucide-database',\n        to: '/docs/composables'\n      },\n      {\n        label: 'Components',\n        icon: 'i-lucide-box',\n        to: '/docs/components'\n      }\n    ] satisfies DropdownMenuItem[]\n  },\n  {\n    label: 'GitHub',\n    icon: 'i-simple-icons-github',\n    to: 'https://github.com/nuxt/ui',\n    target: '_blank',\n    slot: 'github' as const\n  }\n] satisfies NavigationMenuItem[]\n</script>\n\n<template>\n  <UNavigationMenu :items=\"items\" class=\"w-full justify-center\">\n    <template #more=\"{ item }\">\n      <UDropdownMenu :content=\"item.content\" :items=\"item.items\">\n        <UButton icon=\"i-lucide-ellipsis\" color=\"neutral\" variant=\"link\" />\n      </UDropdownMenu>\n    </template>\n\n    <template #github-trailing>\n      <UBadge label=\"6k+\" color=\"neutral\" variant=\"subtle\" size=\"sm\" />\n    </template>\n  </UNavigationMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-custom-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "d6f42d66f6b131a355fe128b72663d1984b95f865ed5072b9d52f3d0ece02439",
+    "generated_sha256": "9b4aa54de63716c99242702d0dea8e651f28cd1cc596b6f4624b3e4c28c0aae7",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "trailing-slot",
+    "title": "With trailing slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With trailing slot.",
+    "docs_anchor": "#with-trailing-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuTrailingSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuTrailingSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem, DropdownMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[][] = [\n  [\n    {\n      label: 'Personal',\n      type: 'label',\n      slot: 'personal-label' as const\n    },\n    {\n      label: 'Design System',\n      icon: 'i-lucide-folder',\n      active: true\n    },\n    {\n      label: 'Travel',\n      icon: 'i-lucide-folder'\n    }\n  ],\n  [\n    {\n      label: 'Teams',\n      type: 'label',\n      slot: 'teams-label' as const\n    },\n    {\n      label: 'Engineering',\n      icon: 'i-lucide-folder'\n    },\n    {\n      label: 'Marketing',\n      icon: 'i-lucide-folder'\n    }\n  ]\n]\n\nconst dropdownItems: DropdownMenuItem[][] = [\n  [\n    { label: 'View Project', icon: 'i-lucide-folder-open' },\n    { label: 'Share Project', icon: 'i-lucide-share' }\n  ],\n  [\n    { label: 'Delete Project', icon: 'i-lucide-trash', color: 'error' }\n  ]\n]\n</script>\n\n<template>\n  <UNavigationMenu\n    orientation=\"vertical\"\n    :items=\"items\"\n    :ui=\"{ link: 'overflow-hidden has-data-[state=open]:before:bg-elevated/50' }\"\n    class=\"w-48\"\n  >\n    <template #personal-label-trailing>\n      <UButton icon=\"i-lucide-plus\" color=\"neutral\" variant=\"ghost\" size=\"xs\" />\n    </template>\n\n    <template #teams-label-trailing>\n      <UButton icon=\"i-lucide-plus\" color=\"neutral\" variant=\"ghost\" size=\"xs\" />\n    </template>\n\n    <template #item-trailing>\n      <div class=\"flex -mr-1.5 -my-0.5 translate-x-full group-hover:translate-x-0 has-data-[state=open]:translate-x-0 transition-transform\">\n        <UDropdownMenu\n          :items=\"dropdownItems\"\n          :content=\"{ align: 'start' }\"\n          :modal=\"false\"\n          size=\"xs\"\n        >\n          <UButton\n            as=\"div\"\n            icon=\"i-lucide-ellipsis\"\n            color=\"neutral\"\n            variant=\"ghost\"\n            size=\"xs\"\n            class=\"text-muted hover:text-highlighted hover:bg-accented/50 data-[state=open]:bg-accented/50 mr-1.5\"\n          />\n        </UDropdownMenu>\n      </div>\n    </template>\n  </UNavigationMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-trailing-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/trailing-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "b291ff171a9ff2fb1115f69ea64b28a9ab485b4e76a58d58b5d746a76f2c0999",
+    "generated_sha256": "9408df18e607f8add0d7baa51e713fdf9a819a44cac7156244b5bbe9deb1c573",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "content-slot",
+    "title": "With content slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With content slot.",
+    "docs_anchor": "#with-content-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuContentSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/navigation-menu/NavigationMenuContentSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'Docs',\n    icon: 'i-lucide-book-open',\n    slot: 'docs' as const,\n    children: [\n      {\n        label: 'Icons',\n        description: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n      },\n      {\n        label: 'Colors',\n        description: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n      },\n      {\n        label: 'Theme',\n        description: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n      }\n    ]\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    slot: 'components' as const,\n    children: [\n      {\n        label: 'Link',\n        description: 'Use NuxtLink with superpowers.'\n      },\n      {\n        label: 'Modal',\n        description: 'Display a modal within your application.'\n      },\n      {\n        label: 'NavigationMenu',\n        description: 'Display a list of links.'\n      },\n      {\n        label: 'Pagination',\n        description: 'Display a list of pages.'\n      },\n      {\n        label: 'Popover',\n        description: 'Display a non-modal dialog that floats around a trigger element.'\n      },\n      {\n        label: 'Progress',\n        description: 'Show a horizontal bar to indicate task progression.'\n      }\n    ]\n  },\n  {\n    label: 'GitHub',\n    icon: 'i-simple-icons-github'\n  }\n] satisfies NavigationMenuItem[]\n</script>\n\n<template>\n  <UNavigationMenu\n    :items=\"items\"\n    :ui=\"{\n      viewport: 'sm:w-(--reka-navigation-menu-viewport-width)',\n      content: 'sm:w-auto',\n      childList: 'sm:w-96',\n      childLinkDescription: 'text-balance line-clamp-2'\n    }\"\n    class=\"w-full justify-center\"\n  >\n    <template #docs-content=\"{ item }\">\n      <ul class=\"grid gap-2 p-4 lg:w-[500px] lg:grid-cols-[minmax(0,.75fr)_minmax(0,1fr)]\">\n        <li class=\"row-span-3\">\n          <Placeholder class=\"size-full min-h-48\" />\n        </li>\n\n        <li v-for=\"child in item.children\" :key=\"child.label\">\n          <ULink class=\"text-sm text-left rounded-md p-3 transition-colors hover:bg-elevated/50\">\n            <p class=\"font-medium text-highlighted\">\n              {{ child.label }}\n            </p>\n            <p class=\"text-muted line-clamp-2\">\n              {{ child.description }}\n            </p>\n          </ULink>\n        </li>\n      </ul>\n    </template>\n  </UNavigationMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "navigation-menu-content-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "navigation-menu/content-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "80d9847737b731c2fd519391d84a02db564d2f813167a128e9f3b81a4a5215c0",
+    "generated_sha256": "3f81d25225d70fc91d64405e8736d9f5b11e343740b868a65d1482b6c56d9136",
+    "sync_source": "github-archive"
+  }
+]

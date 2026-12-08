@@ -1,0 +1,193 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  title: 'Ultimate Vue UI library'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\"\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "34a474311d8afb08691c9b83ac16ef2d5aadf1491fff30eea6f4d2e36451fa62"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\nprops:\n  title: 'Ultimate Vue UI library'\n  description: 'A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library",
+      "description": "A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\",\n  \"description\": \"A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.\"\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a8d0a87a8be9c422618a5712cfd9b70a724a104ec89334ce3e85c030ef225da8"
+  },
+  {
+    "id": "headline",
+    "title": "Headline",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Headline.",
+    "docs_anchor": "#headline",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - description\nprops:\n  title: 'Ultimate Vue UI library'\n  description: 'A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.'\n  headline: 'New release'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library",
+      "description": "A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.",
+      "headline": "New release"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/headline.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\",\n  \"description\": \"A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.\",\n  \"headline\": \"New release\"\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9d7a51171c83881b71a5a4ea8a042d04420eec8a06350f185d30756b533414cf"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Ultimate Vue UI library'\n  description: 'A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.'\n  links:\n    - label: 'Get started'\n      to: '/docs/getting-started'\n      icon: 'i-lucide-square-play'\n    - label: 'Learn more'\n      to: '/docs/getting-started/theme/design-system'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library",
+      "description": "A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.",
+      "links": [
+        {
+          "label": "Get started",
+          "to": "/docs/getting-started",
+          "icon": "i-lucide-square-play"
+        },
+        {
+          "label": "Learn more",
+          "to": "/docs/getting-started/theme/design-system",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\",\n  \"description\": \"A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.\",\n  \"links\": [{\"label\":\"Get started\",\"to\":\"/docs/getting-started\",\"icon\":\"i-lucide-square-play\"},{\"label\":\"Learn more\",\"to\":\"/docs/getting-started/theme/design-system\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "74010420afb4665a221738d91a875e13733f0a85b23d22c55e94a83cbd612774"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - headline\n  - links\nprops:\n  title: 'Ultimate Vue UI library'\n  description: 'A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.'\n  headline: 'New release'\n  orientation: horizontal\n  links:\n    - label: 'Get started'\n      to: '/docs/getting-started'\n      icon: 'i-lucide-square-play'\n    - label: 'Learn more'\n      to: '/docs/getting-started/theme/design-system'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"/blocks/image4.png\" alt=\"App screenshot\" class=\"rounded-lg shadow-2xl ring ring-default\" />\n---\n\n![App screenshot](/blocks/image4.png){class=\"rounded-lg shadow-2xl ring ring-default\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library",
+      "description": "A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.",
+      "headline": "New release",
+      "orientation": "horizontal",
+      "links": [
+        {
+          "label": "Get started",
+          "to": "/docs/getting-started",
+          "icon": "i-lucide-square-play"
+        },
+        {
+          "label": "Learn more",
+          "to": "/docs/getting-started/theme/design-system",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\",\n  \"description\": \"A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.\",\n  \"headline\": \"New release\",\n  \"orientation\": \"horizontal\",\n  \"links\": [{\"label\":\"Get started\",\"to\":\"/docs/getting-started\",\"icon\":\"i-lucide-square-play\"},{\"label\":\"Learn more\",\"to\":\"/docs/getting-started/theme/design-system\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\">\n    <img src=\"/blocks/image4.png\" alt=\"App screenshot\" class=\"rounded-lg shadow-2xl ring ring-default\" />\n  </UPageHero>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "320b8f826ccf0b25a9afbf9d24a5d98e481e8abd415a83a2bf0ade20d9a79008"
+  },
+  {
+    "id": "reverse",
+    "title": "Reverse",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Reverse.",
+    "docs_anchor": "#reverse",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - headline\n  - links\nprops:\n  title: 'Ultimate Vue UI library'\n  description: 'A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.'\n  headline: 'New release'\n  orientation: horizontal\n  reverse: true\n  links:\n    - label: 'Get started'\n      to: '/docs/getting-started'\n      icon: 'i-lucide-square-play'\n    - label: 'Learn more'\n      to: '/docs/getting-started/theme/design-system'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"/blocks/image4.png\" alt=\"App screenshot\" class=\"rounded-lg shadow-2xl ring ring-default\" />\n---\n\n![App screenshot](/blocks/image4.png){class=\"rounded-lg shadow-2xl ring ring-default\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Ultimate Vue UI library",
+      "description": "A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.",
+      "headline": "New release",
+      "orientation": "horizontal",
+      "reverse": true,
+      "links": [
+        {
+          "label": "Get started",
+          "to": "/docs/getting-started",
+          "icon": "i-lucide-square-play"
+        },
+        {
+          "label": "Learn more",
+          "to": "/docs/getting-started/theme/design-system",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-hero/reverse.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Ultimate Vue UI library\",\n  \"description\": \"A Nuxt/Vue-integrated UI library providing a rich set of fully-styled, accessible and highly customizable components for building modern web applications.\",\n  \"headline\": \"New release\",\n  \"orientation\": \"horizontal\",\n  \"reverse\": true,\n  \"links\": [{\"label\":\"Get started\",\"to\":\"/docs/getting-started\",\"icon\":\"i-lucide-square-play\"},{\"label\":\"Learn more\",\"to\":\"/docs/getting-started/theme/design-system\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageHero v-bind=\"demoProps\">\n    <img src=\"/blocks/image4.png\" alt=\"App screenshot\" class=\"rounded-lg shadow-2xl ring ring-default\" />\n  </UPageHero>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ed50fd92aa05fbc9f960ab2d570848d30d13f3a69253a7cf27bd7abc062d64fd"
+  }
+]

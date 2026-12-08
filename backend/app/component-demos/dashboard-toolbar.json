@@ -1,0 +1,26 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/dashboard/DashboardToolbarExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/dashboard/DashboardToolbarExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[][] = [[{\n  label: 'General',\n  icon: 'i-lucide-user',\n  active: true\n}, {\n  label: 'Members',\n  icon: 'i-lucide-users'\n}, {\n  label: 'Notifications',\n  icon: 'i-lucide-bell'\n}], [{\n  label: 'Documentation',\n  icon: 'i-lucide-book-open',\n  to: 'https://ui.nuxt.com/docs',\n  target: '_blank'\n}, {\n  label: 'Help & Feedback',\n  icon: 'i-lucide-help-circle',\n  to: 'https://github.com/nuxt/ui/issues',\n  target: '_blank'\n}]]\n</script>\n\n<template>\n  <UDashboardToolbar>\n    <UNavigationMenu :items=\"items\" highlight class=\"flex-1\" />\n  </UDashboardToolbar>\n</template>",
+    "directive": "component-example",
+    "official_example": "dashboard-toolbar-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "dashboard-toolbar/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2cced584b7ce563a4252424fc2a3c7558de7668820abb28801bd647b129a64e3",
+    "generated_sha256": "efb246cdf5c9ea59de219b89c1ec016c9eb52ca3d0e413b818492d9a69f25ca3",
+    "sync_source": "github-archive"
+  }
+]

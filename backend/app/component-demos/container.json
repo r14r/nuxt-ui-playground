@@ -1,0 +1,26 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/container/ContainerExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/container/ContainerExample.vue",
+    "source_code": "<template>\n  <UContainer>\n    <Placeholder class=\"h-32\" />\n  </UContainer>\n</template>",
+    "directive": "component-example",
+    "official_example": "container-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "container/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a2b129472369840a5becf69b016a75ca5d27e08286492912d38908aaf07e77e5",
+    "generated_sha256": "db655a887e926677eeddd96af8547afb7aba253e07e00ffaddcd42edb8671e9d",
+    "sync_source": "github-archive"
+  }
+]
