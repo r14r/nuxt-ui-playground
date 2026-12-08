@@ -1,0 +1,53 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/content/ContentSurroundExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/content/ContentSurroundExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst route = useRoute()\n\nconst { data: surround } = await useAsyncData(`${route.path}-surround`, () => {\n  return queryCollectionItemSurroundings('docs', route.path, {\n    fields: ['description']\n  })\n})\n</script>\n\n<template>\n  <UContentSurround :surround=\"(surround as any)\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "content-surround-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "catalog-renderer",
+    "generated_component": null,
+    "source_kind": "official-vue-example-needs-adapter",
+    "runtime_status": "ADAPTER REQUIRED",
+    "adapter_reasons": [
+      "Nuxt Content query API"
+    ],
+    "source_sha256": "6980dbd65af285d613572ab71ffe34110b5c85f59e1eee10322ec2b659312f63",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "prev-next",
+    "title": "Prev / Next",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Prev / Next.",
+    "docs_anchor": "#prev-next",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nignore:\n  - surround\nexternal:\n  - surround\nexternalTypes:\n  - ContentSurroundLink[]\nprops:\n  prevIcon: 'i-lucide-chevron-left'\n  nextIcon: 'i-lucide-chevron-right'\n  surround:\n  - title: ContentSearchButton\n    path: /docs/components/content-search-button\n    stem: docs/2.components/content-search-button\n    description: A pre-styled Button to open the ContentSearch modal.\n  - title: ContentToc\n    path: /docs/components/content-toc\n    stem: docs/2.components/content-toc\n    description: A sticky Table of Contents with customizable slots.\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "prevIcon": "i-lucide-chevron-left",
+      "nextIcon": "i-lucide-chevron-right",
+      "surround": null
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-surround/prev-next.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"prevIcon\": \"i-lucide-chevron-left\",\n  \"nextIcon\": \"i-lucide-chevron-right\",\n  \"surround\": null\n})\n</script>\n\n<template>\n  <UContentSurround v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f6c56ca4868b01b1b672f8ef725617d3a55089b8761c9a2ee2ec2c14d7e6d815"
+  }
+]

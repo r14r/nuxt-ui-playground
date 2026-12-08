@@ -1,0 +1,49 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprops:\n  class: 'lg:flex'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "lg:flex"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-sidebar-toggle/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"lg:flex\"\n})\n</script>\n\n<template>\n  <UDashboardSidebarToggle v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7ee46080502bc679c6f9a9ff9b87f7855112582ee452f3ece87b51ca750165e3"
+  },
+  {
+    "id": "usage-2",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nignore:\n  - variant\nprops:\n  variant: 'subtle'\n  class: 'lg:flex'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "subtle",
+      "class": "lg:flex"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-sidebar-toggle/usage-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"subtle\",\n  \"class\": \"lg:flex\"\n})\n</script>\n\n<template>\n  <UDashboardSidebarToggle v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6c2db0126d5cbfe77567cffd8f0ac6c69647f76e34604c9b9fec793c17f7e834"
+  }
+]

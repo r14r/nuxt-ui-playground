@@ -1,0 +1,197 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprops:\n  title: 'Trusted and supported by our amazing community'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\"\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "01f8bcf01d76d0502dcd7c1d094a94c5cc1573020470a63164f6168065953e6e"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprettier: true\nignore:\n  - title\nprops:\n  title: 'Trusted and supported by our amazing community'\n  description: \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community",
+      "description": "We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\",\n  \"description\": \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2dea529f0a51a1e45a13aa2f22e0ae320bcb6807a7025bfb084ff9ba479c0e70"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Trusted and supported by our amazing community'\n  description: \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n  links:\n    - label: 'Get started'\n      color: 'neutral'\n    - label: 'Learn more'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community",
+      "description": "We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.",
+      "links": [
+        {
+          "label": "Get started",
+          "color": "neutral"
+        },
+        {
+          "label": "Learn more",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\",\n  \"description\": \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\",\n  \"links\": [{\"label\":\"Get started\",\"color\":\"neutral\"},{\"label\":\"Learn more\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "89e77f140b0cf56461e2d71f5ada7171b2d4ffb87aaafd146a2705bdd3040730"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Trusted and supported by our amazing community'\n  description: \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n  variant: soft\n  links:\n    - label: 'Get started'\n      color: 'neutral'\n    - label: 'Learn more'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community",
+      "description": "We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.",
+      "variant": "soft",
+      "links": [
+        {
+          "label": "Get started",
+          "color": "neutral"
+        },
+        {
+          "label": "Learn more",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\",\n  \"description\": \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\",\n  \"variant\": \"soft\",\n  \"links\": [{\"label\":\"Get started\",\"color\":\"neutral\"},{\"label\":\"Learn more\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "127118ff45f5a147b2e7dc07ed001460e36ac81f67e170dca0f259e04a23007e"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Trusted and supported by our amazing community'\n  description: \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n  orientation: horizontal\n  links:\n    - label: 'Get started'\n      color: 'neutral'\n    - label: 'Learn more'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n---\n\n:img{src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community",
+      "description": "We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.",
+      "orientation": "horizontal",
+      "links": [
+        {
+          "label": "Get started",
+          "color": "neutral"
+        },
+        {
+          "label": "Learn more",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\",\n  \"description\": \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\",\n  \"orientation\": \"horizontal\",\n  \"links\": [{\"label\":\"Get started\",\"color\":\"neutral\"},{\"label\":\"Learn more\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\">\n    <img src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n  </UPageCTA>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f5b01caf51c507178fa4f0c40722dea567631ac6fd2bf9d1649e67d754febd66"
+  },
+  {
+    "id": "reverse",
+    "title": "Reverse",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Reverse.",
+    "docs_anchor": "#reverse",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{slug=\"page-CTA\"}\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Trusted and supported by our amazing community'\n  description: \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\"\n  orientation: horizontal\n  reverse: true\n  links:\n    - label: 'Get started'\n      color: 'neutral'\n    - label: 'Learn more'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n---\n\n:img{src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Trusted and supported by our amazing community",
+      "description": "We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.",
+      "orientation": "horizontal",
+      "reverse": true,
+      "links": [
+        {
+          "label": "Get started",
+          "color": "neutral"
+        },
+        {
+          "label": "Learn more",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-cta/reverse.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Trusted and supported by our amazing community\",\n  \"description\": \"We've built a strong, lasting partnership. Their trust is our driving force, propelling us towards shared success.\",\n  \"orientation\": \"horizontal\",\n  \"reverse\": true,\n  \"links\": [{\"label\":\"Get started\",\"color\":\"neutral\"},{\"label\":\"Learn more\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageCTA v-bind=\"demoProps\">\n    <img src=\"https://picsum.photos/640/728\" width=\"320\" height=\"364\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n  </UPageCTA>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "38b9d413e4a0600a807626f9bdd55c76474c5935923ff4f853e39823e981e5c1"
+  }
+]

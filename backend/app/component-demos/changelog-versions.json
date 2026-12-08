@@ -1,0 +1,184 @@
+[
+  {
+    "id": "versions",
+    "title": "Versions",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Versions.",
+    "docs_anchor": "#versions",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - versions\nexternal:\n  - versions\nexternalTypes:\n  - ChangelogVersionProps[]\nhide:\n  - class\nprops:\n  versions:\n    - title: Nuxt 3.17\n      description: 'Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.17.png\n      date: 2025-04-27\n      to: 'https://nuxt.com/blog/v3-17'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.16\n      description: 'Nuxt 3.16 is out - packed with features and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.16.png\n      date: 2025-03-07\n      to: 'https://nuxt.com/blog/v3-16'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.15\n      description: 'Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!'\n      image: https://nuxt.com/assets/blog/v3.15.png\n      date: 2024-12-24\n      to: 'https://nuxt.com/blog/v3-15'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "versions": [
+        {
+          "title": "Nuxt 3.17",
+          "description": "Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.17.png",
+          "date": "2025-04-27",
+          "to": "https://nuxt.com/blog/v3-17",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.16",
+          "description": "Nuxt 3.16 is out - packed with features and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.16.png",
+          "date": "2025-03-07",
+          "to": "https://nuxt.com/blog/v3-16",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.15",
+          "description": "Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!",
+          "image": "https://nuxt.com/assets/blog/v3.15.png",
+          "date": "2024-12-24",
+          "to": "https://nuxt.com/blog/v3-15",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "changelog-versions/versions.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"versions\": [{\"title\":\"Nuxt 3.17\",\"description\":\"Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.17.png\",\"date\":\"2025-04-27\",\"to\":\"https://nuxt.com/blog/v3-17\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.16\",\"description\":\"Nuxt 3.16 is out - packed with features and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.16.png\",\"date\":\"2025-03-07\",\"to\":\"https://nuxt.com/blog/v3-16\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.15\",\"description\":\"Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!\",\"image\":\"https://nuxt.com/assets/blog/v3.15.png\",\"date\":\"2024-12-24\",\"to\":\"https://nuxt.com/blog/v3-15\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UChangelogVersions v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6510dfad4bcdd07dc93935347c9929f4e5917a2e4d3f87378a42bc0fe1e095f0"
+  },
+  {
+    "id": "indicator",
+    "title": "Indicator",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Indicator.",
+    "docs_anchor": "#indicator",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - versions\nexternal:\n  - versions\nexternalTypes:\n  - ChangelogVersionProps[]\nhide:\n  - class\nprops:\n  indicator: false\n  versions:\n    - title: Nuxt 3.17\n      description: 'Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.17.png\n      date: 2025-04-27\n      to: 'https://nuxt.com/blog/v3-17'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.16\n      description: 'Nuxt 3.16 is out - packed with features and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.16.png\n      date: 2025-03-07\n      to: 'https://nuxt.com/blog/v3-16'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.15\n      description: 'Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!'\n      image: https://nuxt.com/assets/blog/v3.15.png\n      date: 2024-12-24\n      to: 'https://nuxt.com/blog/v3-15'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "indicator": false,
+      "versions": [
+        {
+          "title": "Nuxt 3.17",
+          "description": "Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.17.png",
+          "date": "2025-04-27",
+          "to": "https://nuxt.com/blog/v3-17",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.16",
+          "description": "Nuxt 3.16 is out - packed with features and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.16.png",
+          "date": "2025-03-07",
+          "to": "https://nuxt.com/blog/v3-16",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.15",
+          "description": "Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!",
+          "image": "https://nuxt.com/assets/blog/v3.15.png",
+          "date": "2024-12-24",
+          "to": "https://nuxt.com/blog/v3-15",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "changelog-versions/indicator.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"indicator\": false,\n  \"versions\": [{\"title\":\"Nuxt 3.17\",\"description\":\"Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.17.png\",\"date\":\"2025-04-27\",\"to\":\"https://nuxt.com/blog/v3-17\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.16\",\"description\":\"Nuxt 3.16 is out - packed with features and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.16.png\",\"date\":\"2025-03-07\",\"to\":\"https://nuxt.com/blog/v3-16\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.15\",\"description\":\"Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!\",\"image\":\"https://nuxt.com/assets/blog/v3.15.png\",\"date\":\"2024-12-24\",\"to\":\"https://nuxt.com/blog/v3-15\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UChangelogVersions v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "757de23319fa1d04d909c425aca0eadfb412748bddfc63e34184e581eed2a995"
+  },
+  {
+    "id": "indicator-motion",
+    "title": "Indicator Motion",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Indicator Motion.",
+    "docs_anchor": "#indicator-motion",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - versions\nexternal:\n  - versions\nexternalTypes:\n  - ChangelogVersionProps[]\nhide:\n  - class\nitems:\n  indicatorMotion:\n    - true\n    - false\nprops:\n  indicatorMotion: true\n  versions:\n    - title: Nuxt 3.17\n      description: 'Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.17.png\n      date: 2025-04-27\n      to: 'https://nuxt.com/blog/v3-17'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.16\n      description: 'Nuxt 3.16 is out - packed with features and performance improvements!'\n      image: https://nuxt.com/assets/blog/v3.16.png\n      date: 2025-03-07\n      to: 'https://nuxt.com/blog/v3-16'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n    - title: Nuxt 3.15\n      description: 'Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!'\n      image: https://nuxt.com/assets/blog/v3.15.png\n      date: 2024-12-24\n      to: 'https://nuxt.com/blog/v3-15'\n      target: '_blank'\n      ui.container: 'max-w-lg'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "indicatorMotion": true,
+      "versions": [
+        {
+          "title": "Nuxt 3.17",
+          "description": "Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.17.png",
+          "date": "2025-04-27",
+          "to": "https://nuxt.com/blog/v3-17",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.16",
+          "description": "Nuxt 3.16 is out - packed with features and performance improvements!",
+          "image": "https://nuxt.com/assets/blog/v3.16.png",
+          "date": "2025-03-07",
+          "to": "https://nuxt.com/blog/v3-16",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        },
+        {
+          "title": "Nuxt 3.15",
+          "description": "Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!",
+          "image": "https://nuxt.com/assets/blog/v3.15.png",
+          "date": "2024-12-24",
+          "to": "https://nuxt.com/blog/v3-15",
+          "target": "_blank",
+          "ui.container": "max-w-lg"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "changelog-versions/indicator-motion.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"indicatorMotion\": true,\n  \"versions\": [{\"title\":\"Nuxt 3.17\",\"description\":\"Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.17.png\",\"date\":\"2025-04-27\",\"to\":\"https://nuxt.com/blog/v3-17\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.16\",\"description\":\"Nuxt 3.16 is out - packed with features and performance improvements!\",\"image\":\"https://nuxt.com/assets/blog/v3.16.png\",\"date\":\"2025-03-07\",\"to\":\"https://nuxt.com/blog/v3-16\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"},{\"title\":\"Nuxt 3.15\",\"description\":\"Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!\",\"image\":\"https://nuxt.com/assets/blog/v3.15.png\",\"date\":\"2024-12-24\",\"to\":\"https://nuxt.com/blog/v3-15\",\"target\":\"_blank\",\"ui.container\":\"max-w-lg\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UChangelogVersions v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2466cdb4ed321f7daf0e00b84637a7b9d64845a9a32cc290ef0b4189ec957006"
+  },
+  {
+    "id": "sticky",
+    "title": "With sticky indicator",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With sticky indicator.",
+    "docs_anchor": "#with-sticky-indicator",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/changelog/ChangelogVersionsStickyExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/changelog/ChangelogVersionsStickyExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst versions = [{\n  title: 'Nuxt 3.17',\n  description: 'Nuxt 3.17 is out - bringing a major reworking of the async data layer, a new built-in component, better warnings, and performance improvements!',\n  date: '2025-04-27T00:00:00.000Z',\n  image: 'https://nuxt.com/assets/blog/v3.17.png',\n  badge: 'v3.17.0',\n  to: 'https://nuxt.com/blog/nuxt-3-17',\n  target: '_blank',\n  authors: [{\n    name: 'Daniel Roe',\n    avatar: {\n      src: 'https://github.com/danielroe.png',\n      alt: 'Daniel Roe',\n      loading: 'lazy' as const\n    },\n    to: 'https://github.com/danielroe',\n    target: '_blank'\n  }]\n}, {\n  title: 'Nuxt 3.16',\n  description: 'Nuxt 3.16 is out - packed with features and performance improvements!',\n  date: '2024-03-07T00:00:00.000Z',\n  image: 'https://nuxt.com/assets/blog/v3.16.png',\n  badge: 'v3.16.0',\n  to: 'https://nuxt.com/blog/v3-16',\n  target: '_blank',\n  authors: [{\n    name: 'Daniel Roe',\n    avatar: {\n      src: 'https://github.com/danielroe.png',\n      alt: 'Daniel Roe',\n      loading: 'lazy' as const\n    },\n    to: 'https://github.com/danielroe',\n    target: '_blank'\n  }]\n}, {\n  title: 'Nuxt 3.15',\n  description: 'Nuxt 3.15 is out - with Vite 6, better HMR and faster performance!',\n  date: '2024-12-24T00:00:00.000Z',\n  image: 'https://nuxt.com/assets/blog/v3.15.png',\n  badge: 'v3.15.0',\n  to: 'https://nuxt.com/blog/v3-15',\n  target: '_blank',\n  authors: [{\n    name: 'Daniel Roe',\n    avatar: {\n      src: 'https://github.com/danielroe.png',\n      alt: 'Daniel Roe',\n      loading: 'lazy' as const\n    },\n    to: 'https://github.com/danielroe',\n    target: '_blank'\n  }]\n}]\n</script>\n\n<template>\n  <UChangelogVersions :indicator=\"false\">\n    <UChangelogVersion\n      v-for=\"version in versions\"\n      :key=\"version.title\"\n      v-bind=\"version\"\n      :badge=\"undefined\"\n      class=\"flex items-start\"\n      :ui=\"{\n        container: 'max-w-lg me-0',\n        indicator: 'sticky top-(--ui-header-height) pt-4 -mt-4 flex flex-col items-end'\n      }\"\n    >\n      <template #indicator>\n        <UBadge :label=\"version.badge\" variant=\"soft\" />\n\n        <span class=\"text-sm text-muted\">{{ new Date(version.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) }}</span>\n      </template>\n    </UChangelogVersion>\n  </UChangelogVersions>\n</template>",
+    "directive": "component-example",
+    "official_example": "changelog-versions-sticky-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "changelog-versions/sticky.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "5c1723981c8f7c41992b4495f3368f746447d1e4dc22dcb06cfc4d60820b8209",
+    "generated_sha256": "7c6ba05684525400830343d9e29ac059e8dbe6d1b5d23d5628d6fcc3b6fb4e5c",
+    "sync_source": "github-archive"
+  }
+]

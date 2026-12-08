@@ -1,0 +1,473 @@
+[
+  {
+    "id": "messages",
+    "title": "Messages",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Messages.",
+    "docs_anchor": "#messages",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - messages\nignore:\n  - messages\nhide:\n  - shouldScrollToBottom\ncollapse: true\nclass: 'overflow-y-auto'\nprops:\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n    - id: '7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'I am doing well, thank you for asking! How can I assist you today?'\n    - id: '9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'What is the current weather in Tokyo?'\n    - id: 'b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: \"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"\n  shouldScrollToBottom: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "id": "7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "I am doing well, thank you for asking! How can I assist you today?"
+            }
+          ]
+        },
+        {
+          "id": "9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "What is the current weather in Tokyo?"
+            }
+          ]
+        },
+        {
+          "id": "b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies."
+            }
+          ]
+        }
+      ],
+      "shouldScrollToBottom": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/messages.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]},{\"id\":\"7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"I am doing well, thank you for asking! How can I assist you today?\"}]},{\"id\":\"9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"What is the current weather in Tokyo?\"}]},{\"id\":\"b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"}]}],\n  \"shouldScrollToBottom\": false\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d6e8a4c27755e2e9dc19e1b70c9e2a5e4a321122764acdfd76d5c1f7f9de1216"
+  },
+  {
+    "id": "status",
+    "title": "Status",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Status.",
+    "docs_anchor": "#status",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - messages\nignore:\n  - messages\n  - status\nhide:\n  - shouldScrollToBottom\nclass: 'overflow-y-auto'\nprops:\n  status: 'submitted'\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n  shouldScrollToBottom: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "status": "submitted",
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        }
+      ],
+      "shouldScrollToBottom": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/status.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"status\": \"submitted\",\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]}],\n  \"shouldScrollToBottom\": false\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4ea2e763dc283c706d093df7ba1acce79cb38ce57c0655159cbd853cfeb3ac05"
+  },
+  {
+    "id": "user",
+    "title": "User",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: User.",
+    "docs_anchor": "#user",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - messages\nignore:\n  - messages\n  - avatar.src\n  - avatar.loading\nhide:\n  - shouldScrollToBottom\ncollapse: true\nitems:\n  user.variant:\n    - solid\n    - outline\n    - subtle\n    - soft\n    - naked\n  user.side:\n    - left\n    - right\nclass: 'overflow-y-auto'\nprops:\n  user:\n    side: left\n    variant: solid\n    avatar:\n      src: https://github.com/benjamincanac.png\n      loading: lazy\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n    - id: '7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'I am doing well, thank you for asking! How can I assist you today?'\n    - id: '9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'What is the current weather in Tokyo?'\n    - id: 'b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: \"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"\n  shouldScrollToBottom: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "user": {
+        "side": "left",
+        "variant": "solid",
+        "avatar": {
+          "src": "https://github.com/benjamincanac.png",
+          "loading": "lazy"
+        }
+      },
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "id": "7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "I am doing well, thank you for asking! How can I assist you today?"
+            }
+          ]
+        },
+        {
+          "id": "9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "What is the current weather in Tokyo?"
+            }
+          ]
+        },
+        {
+          "id": "b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies."
+            }
+          ]
+        }
+      ],
+      "shouldScrollToBottom": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/user.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"user\": {\"side\":\"left\",\"variant\":\"solid\",\"avatar\":{\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"}},\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]},{\"id\":\"7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"I am doing well, thank you for asking! How can I assist you today?\"}]},{\"id\":\"9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"What is the current weather in Tokyo?\"}]},{\"id\":\"b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"}]}],\n  \"shouldScrollToBottom\": false\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "fa2c7c10c0dad515f238ea1835009fa770f954d4f77042aace7e2f090ea23a65"
+  },
+  {
+    "id": "assistant",
+    "title": "Assistant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Assistant.",
+    "docs_anchor": "#assistant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - messages\nignore:\n  - messages\n  - avatar.icon\n  - assistant.actions\nhide:\n  - shouldScrollToBottom\ncollapse: true\nitems:\n  assistant.variant:\n    - solid\n    - outline\n    - subtle\n    - soft\n    - naked\n  assistant.side:\n    - left\n    - right\nclass: 'overflow-y-auto'\nprops:\n  assistant:\n    side: left\n    variant: outline\n    avatar:\n      icon: i-lucide-bot\n    actions:\n      - label: 'Copy to clipboard'\n        icon: i-lucide-copy\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n    - id: '7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'I am doing well, thank you for asking! How can I assist you today?'\n    - id: '9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'What is the current weather in Tokyo?'\n    - id: 'b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: \"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"\n  shouldScrollToBottom: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "assistant": {
+        "side": "left",
+        "variant": "outline",
+        "avatar": {
+          "icon": "i-lucide-bot"
+        },
+        "actions": [
+          {
+            "label": "Copy to clipboard",
+            "icon": "i-lucide-copy"
+          }
+        ]
+      },
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "id": "7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "I am doing well, thank you for asking! How can I assist you today?"
+            }
+          ]
+        },
+        {
+          "id": "9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "What is the current weather in Tokyo?"
+            }
+          ]
+        },
+        {
+          "id": "b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies."
+            }
+          ]
+        }
+      ],
+      "shouldScrollToBottom": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/assistant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"assistant\": {\"side\":\"left\",\"variant\":\"outline\",\"avatar\":{\"icon\":\"i-lucide-bot\"},\"actions\":[{\"label\":\"Copy to clipboard\",\"icon\":\"i-lucide-copy\"}]},\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]},{\"id\":\"7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"I am doing well, thank you for asking! How can I assist you today?\"}]},{\"id\":\"9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"What is the current weather in Tokyo?\"}]},{\"id\":\"b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies.\"}]}],\n  \"shouldScrollToBottom\": false\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9581f868a09ca122940736adb125d0bb51ccbf5a751a59d38d8d128deebefed2"
+  },
+  {
+    "id": "auto-scroll",
+    "title": "Auto Scroll",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Auto Scroll.",
+    "docs_anchor": "#auto-scroll",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nexternal:\n  - messages\nignore:\n  - messages\n  - autoScroll.color\n  - autoScroll.variant\n  - shouldScrollToBottom\nclass: 'overflow-y-auto max-h-[341px] static'\nprops:\n  autoScroll:\n    color: neutral\n    variant: outline\n  shouldScrollToBottom: false\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n    - id: '7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'I am doing well, thank you for asking! How can I assist you today?'\n    - id: '9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'What is the current weather in Tokyo?'\n    - id: 'b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: \"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase.\"\n    - id: 'c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Can you recommend some popular tourist attractions in Kyoto?'\n    - id: 'd4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autoScroll": {
+        "color": "neutral",
+        "variant": "outline"
+      },
+      "shouldScrollToBottom": false,
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "id": "7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "I am doing well, thank you for asking! How can I assist you today?"
+            }
+          ]
+        },
+        {
+          "id": "9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "What is the current weather in Tokyo?"
+            }
+          ]
+        },
+        {
+          "id": "b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase."
+            }
+          ]
+        },
+        {
+          "id": "c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Can you recommend some popular tourist attractions in Kyoto?"
+            }
+          ]
+        },
+        {
+          "id": "d4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses."
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/auto-scroll.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autoScroll\": {\"color\":\"neutral\",\"variant\":\"outline\"},\n  \"shouldScrollToBottom\": false,\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]},{\"id\":\"7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"I am doing well, thank you for asking! How can I assist you today?\"}]},{\"id\":\"9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"What is the current weather in Tokyo?\"}]},{\"id\":\"b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase.\"}]},{\"id\":\"c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Can you recommend some popular tourist attractions in Kyoto?\"}]},{\"id\":\"d4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses.\"}]}]\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b66489f2263e7b7049a70c8ecd0655f337ecf2600c83786b234c24bdc2720ae7"
+  },
+  {
+    "id": "auto-scroll-icon",
+    "title": "Auto Scroll Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Auto Scroll Icon.",
+    "docs_anchor": "#auto-scroll-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nexternal:\n  - messages\nignore:\n  - messages\n  - autoScroll.color\n  - autoScroll.variant\n  - shouldScrollToBottom\nclass: 'overflow-y-auto max-h-[341px] static'\nprops:\n  autoScrollIcon: 'i-lucide-chevron-down'\n  shouldScrollToBottom: false\n  messages:\n    - id: '6045235a-a435-46b8-989d-2df38ca2eb47'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Hello, how are you?'\n    - id: '7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'I am doing well, thank you for asking! How can I assist you today?'\n    - id: '9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'What is the current weather in Tokyo?'\n    - id: 'b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: \"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase.\"\n    - id: 'c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: user\n      parts:\n        - type: 'text'\n          text: 'Can you recommend some popular tourist attractions in Kyoto?'\n    - id: 'd4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4'\n      role: assistant\n      parts:\n        - type: 'text'\n          text: 'Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "autoScrollIcon": "i-lucide-chevron-down",
+      "shouldScrollToBottom": false,
+      "messages": [
+        {
+          "id": "6045235a-a435-46b8-989d-2df38ca2eb47",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "id": "7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "I am doing well, thank you for asking! How can I assist you today?"
+            }
+          ]
+        },
+        {
+          "id": "9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "What is the current weather in Tokyo?"
+            }
+          ]
+        },
+        {
+          "id": "b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase."
+            }
+          ]
+        },
+        {
+          "id": "c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "user",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Can you recommend some popular tourist attractions in Kyoto?"
+            }
+          ]
+        },
+        {
+          "id": "d4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4",
+          "role": "assistant",
+          "parts": [
+            {
+              "type": "text",
+              "text": "Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses."
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-messages/auto-scroll-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"autoScrollIcon\": \"i-lucide-chevron-down\",\n  \"shouldScrollToBottom\": false,\n  \"messages\": [{\"id\":\"6045235a-a435-46b8-989d-2df38ca2eb47\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Hello, how are you?\"}]},{\"id\":\"7a92b3c1-d5f8-4e76-b8a9-3c1e5fb2e0d8\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"I am doing well, thank you for asking! How can I assist you today?\"}]},{\"id\":\"9c84d6a7-8b23-4f12-a1d5-e7f3b9c05e2a\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"What is the current weather in Tokyo?\"}]},{\"id\":\"b2e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Based on the latest data, Tokyo is currently experiencing sunny weather with temperatures around 24\u00b0C (75\u00b0F). It's a beautiful day with clear skies. The forecast for the rest of the week shows a slight chance of rain on Thursday, with temperatures gradually rising to 28\u00b0C by the weekend. Humidity levels are moderate at around 65%, and wind speeds are light at 8 km/h from the southeast. Air quality is good with an index of 42. The UV index is high at 7, so it's recommended to wear sunscreen if you're planning to spend time outdoors. Sunrise was at 5:24 AM and sunset will be at 6:48 PM, giving Tokyo approximately 13 hours and 24 minutes of daylight today. The moon is currently in its waxing gibbous phase.\"}]},{\"id\":\"c3e5f8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"text\":\"Can you recommend some popular tourist attractions in Kyoto?\"}]},{\"id\":\"d4f5g8c3-a1d9-4e67-b3f2-c9d8e7a6b5f4\",\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"text\":\"Kyoto is known for its beautiful temples, traditional tea houses, and gardens. Some popular attractions include Kinkaku-ji (Golden Pavilion) with its stunning gold leaf exterior reflecting in the mirror pond, Fushimi Inari Shrine with its thousands of vermilion torii gates winding up the mountainside, Arashiyama Bamboo Grove where towering stalks create an otherworldly atmosphere, Kiyomizu-dera Temple perched on a hillside offering panoramic views of the city, and the historic Gion district where you might spot geisha hurrying to evening appointments through narrow stone-paved streets lined with traditional wooden machiya houses.\"}]}]\n})\n</script>\n\n<template>\n  <UChatMessages v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c7fb002adfe5ffa2a6f1ed3a9009bac9092de1947619b03c8a4705430c6beb67"
+  },
+  {
+    "id": "indicator-slot",
+    "title": "With indicator slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With indicator slot.",
+    "docs_anchor": "#with-indicator-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chat/ChatMessagesIndicatorSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chat/ChatMessagesIndicatorSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { UIMessage } from 'ai'\nimport { useChat } from '@ai-sdk/vue'\n\nconst initialMessages: UIMessage[] = [{\n  id: '1',\n  role: 'user',\n  parts: [{ type: 'text', text: 'Hello! Can you help me with something?' }]\n}]\n\nconst { messages } = useChat({\n  messages: initialMessages\n})\n\nconst size = 4\nconst gap = 2\nconst totalDots = size * size\n\nconst patterns = [\n  [[0], [1], [2], [3], [7], [11], [15], [14], [13], [12], [8], [4], [5], [6], [10], [9]],\n  [[0, 4, 8, 12], [1, 5, 9, 13], [2, 6, 10, 14], [3, 7, 11, 15]],\n  [[5, 6, 9, 10], [1, 4, 7, 8, 11, 14], [0, 3, 12, 15], [1, 4, 7, 8, 11, 14], [5, 6, 9, 10]],\n  [[0], [1, 4], [2, 5, 8], [3, 6, 9, 12], [7, 10, 13], [11, 14], [15]]\n]\n\nconst activeDots = ref<Set<number>>(new Set())\nlet patternIndex = 0\nlet stepIndex = 0\n\nfunction nextStep() {\n  const pattern = patterns[patternIndex]\n  if (!pattern) return\n\n  activeDots.value = new Set(pattern[stepIndex])\n  stepIndex++\n\n  if (stepIndex >= pattern.length) {\n    stepIndex = 0\n    patternIndex = (patternIndex + 1) % patterns.length\n  }\n}\n\nconst statusMessages = ['Searching...', 'Reading...', 'Analyzing...', 'Thinking...']\nconst currentIndex = ref(0)\nconst displayedText = ref(statusMessages[0]!)\nconst chars = 'abcdefghijklmnopqrstuvwxyz'\n\nfunction scramble(from: string, to: string) {\n  const maxLength = Math.max(from.length, to.length)\n  let frame = 0\n  const totalFrames = 15\n\n  const step = () => {\n    frame++\n    let result = ''\n    const progress = (frame / totalFrames) * maxLength\n\n    for (let i = 0; i < maxLength; i++) {\n      if (i < progress - 2) {\n        result += to[i] || ''\n      } else if (i < progress) {\n        result += chars[Math.floor(Math.random() * chars.length)]\n      } else {\n        result += from[i] || ''\n      }\n    }\n\n    displayedText.value = result\n\n    if (frame < totalFrames) {\n      requestAnimationFrame(step)\n    } else {\n      displayedText.value = to\n    }\n  }\n\n  requestAnimationFrame(step)\n}\n\nlet matrixInterval: ReturnType<typeof setInterval> | undefined\nlet textInterval: ReturnType<typeof setInterval> | undefined\n\nonMounted(() => {\n  nextStep()\n  matrixInterval = setInterval(nextStep, 120)\n  textInterval = setInterval(() => {\n    const prev = displayedText.value\n    currentIndex.value = (currentIndex.value + 1) % statusMessages.length\n    scramble(prev, statusMessages[currentIndex.value]!)\n  }, 3000)\n})\n\nonUnmounted(() => {\n  clearInterval(matrixInterval)\n  clearInterval(textInterval)\n})\n</script>\n\n<template>\n  <UChatMessages\n    :messages=\"messages\"\n    status=\"submitted\"\n    :should-scroll-to-bottom=\"false\"\n  >\n    <template #indicator>\n      <div class=\"flex items-center gap-2 text-muted overflow-hidden\">\n        <div\n          class=\"shrink-0 grid size-4\"\n          :style=\"{\n            gridTemplateColumns: `repeat(${size}, 1fr)`,\n            gap: `${gap}px`\n          }\"\n        >\n          <span\n            v-for=\"i in totalDots\"\n            :key=\"i\"\n            class=\"rounded-sm bg-current transition-opacity duration-100\"\n            :class=\"activeDots.has(i - 1) ? 'opacity-100' : 'opacity-20'\"\n          />\n        </div>\n\n        <UChatShimmer :text=\"displayedText\" class=\"text-sm font-mono\" />\n      </div>\n    </template>\n  </UChatMessages>\n</template>",
+    "directive": "component-example",
+    "official_example": "chat-messages-indicator-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chat-messages/indicator-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "eb1c3e4a6f0b8887f2550b92ffb3ce3da2c48026e370ecbb59244e5dd49e8e9c",
+    "generated_sha256": "a60193895c91a534c05d00f63b8c014069c04b335fd8c522a93dbce5d713303a",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "agent-steps",
+    "title": "With agent steps",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With agent steps.",
+    "docs_anchor": "#with-agent-steps",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/chat/ChatMessagesAgentStepsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/chat/ChatMessagesAgentStepsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { UIDataTypes, UIMessage } from 'ai'\nimport { isReasoningUIPart, isTextUIPart } from 'ai'\nimport { Markdown } from '@comark/vue'\n\ntype ChatMessage = UIMessage<unknown, UIDataTypes, {\n  runCommand: {\n    input: { command: string }\n    output: { stdout: string }\n  }\n}>\n\nconst messages: ChatMessage[] = [{\n  id: '1',\n  role: 'user',\n  parts: [{ type: 'text', text: 'Why does pnpm install fail in CI?' }]\n}, {\n  id: '2',\n  role: 'assistant',\n  parts: [{\n    type: 'reasoning',\n    text: 'The error mentions the lockfile, so I should compare package.json with pnpm-lock.yaml in the last commit.',\n    state: 'done'\n  }, {\n    type: 'tool-runCommand',\n    toolCallId: 'call-1',\n    state: 'output-available',\n    input: { command: 'pnpm --version' },\n    output: { stdout: '10.18.0' }\n  }, {\n    type: 'tool-runCommand',\n    toolCallId: 'call-2',\n    state: 'output-available',\n    input: { command: 'git diff --stat HEAD~1 -- package.json pnpm-lock.yaml' },\n    output: { stdout: 'package.json | 2 +-\\n1 file changed, 1 insertion(+), 1 deletion(-)' }\n  }, {\n    type: 'tool-runCommand',\n    toolCallId: 'call-3',\n    state: 'output-error',\n    input: { command: 'pnpm install --frozen-lockfile' },\n    errorText: 'ERR_PNPM_OUTDATED_LOCKFILE  Cannot install with \"frozen-lockfile\" because pnpm-lock.yaml is not up to date with package.json'\n  }, {\n    type: 'source-url',\n    sourceId: 'source-1',\n    url: 'https://pnpm.io/cli/install#--frozen-lockfile',\n    title: 'pnpm install'\n  }, {\n    type: 'source-url',\n    sourceId: 'source-2',\n    url: 'https://pnpm.io/git#lockfiles',\n    title: 'Working with Git'\n  }, {\n    type: 'text',\n    text: 'The last commit bumped a version in `package.json` without updating `pnpm-lock.yaml`, so the frozen install fails. Run `pnpm install` locally and commit the lockfile.',\n    state: 'done'\n  }]\n}]\n\nfunction getSources(message: ChatMessage) {\n  return message.parts.filter(part => part.type === 'source-url')\n}\n</script>\n\n<template>\n  <UChatMessages :messages=\"messages\" :should-scroll-to-bottom=\"false\" :auto-scroll=\"false\">\n    <template #part=\"{ part, message }\">\n      <UChatReasoning\n        v-if=\"isReasoningUIPart(part)\"\n        :text=\"part.text\"\n        :duration=\"5\"\n        icon=\"i-lucide-circle-check\"\n      />\n\n      <UChatTool\n        v-else-if=\"part.type === 'tool-runCommand'\"\n        :text=\"`${part.state === 'output-error' ? 'Failed to run' : 'Ran'} ${part.input?.command}`\"\n        :error=\"part.state === 'output-error'\"\n        icon=\"i-lucide-circle-check\"\n      >\n        <ProsePre\n          :copy=\"false\"\n          :ui=\"{ root: 'my-0', base: 'text-xs/5 text-default' }\"\n        >\n          {{ part.state === 'output-error' ? part.errorText : part.output?.stdout }}\n        </ProsePre>\n      </UChatTool>\n\n      <UChatTool\n        v-else-if=\"part.type === 'source-url' && getSources(message)[0] === part\"\n        :text=\"`Used ${getSources(message).length} sources`\"\n        icon=\"i-lucide-globe\"\n      >\n        <ul class=\"flex flex-col gap-1\">\n          <li v-for=\"source in getSources(message)\" :key=\"source.sourceId\">\n            <ULink :to=\"source.url\" target=\"_blank\" class=\"text-sm\">\n              {{ source.title }}\n            </ULink>\n          </li>\n        </ul>\n      </UChatTool>\n\n      <Markdown\n        v-else-if=\"isTextUIPart(part) && message.role === 'assistant'\"\n        :value=\"part.text\"\n        class=\"*:first:mt-0 *:last:mb-0\"\n      />\n    </template>\n  </UChatMessages>\n</template>",
+    "directive": "component-example",
+    "official_example": "chat-messages-agent-steps-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "chat-messages/agent-steps.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a1bd5bb20c5dabc6ea87e4db6f9a56455406571191b5e482c76c58f9606c48e1",
+    "generated_sha256": "77d8bfdcbe871472af3ab6146e6013492085b87a4ccbe097728f7070de69e5bb",
+    "sync_source": "github-archive"
+  }
+]

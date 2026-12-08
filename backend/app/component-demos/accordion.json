@@ -1,0 +1,430 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\n  - ui\n  - defaultValue\nprops:\n  defaultValue: '0'\n  class: 'px-4 max-w-lg'\n  ui:\n    content: 'text-muted'\n  items:\n    - label: 'Is Nuxt UI free to use?'\n      content: 'Yes! Nuxt UI is completely free and open source under the MIT license. All 125+ components are available to everyone.'\n    - label: 'Can I use Nuxt UI with Vue without Nuxt?'\n      content: 'Yes! While optimized for Nuxt, Nuxt UI works perfectly with standalone Vue projects via our Vite plugin. You can follow the [installation guide](/docs/getting-started/installation/vue) to get started.'\n    - label: 'Is Nuxt UI production-ready?'\n      content: 'Yes! Nuxt UI is used in production by thousands of applications with extensive tests, regular updates, and active maintenance.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": "0",
+      "class": "px-4 max-w-lg",
+      "ui": {
+        "content": "text-muted"
+      },
+      "items": [
+        {
+          "label": "Is Nuxt UI free to use?",
+          "content": "Yes! Nuxt UI is completely free and open source under the MIT license. All 125+ components are available to everyone."
+        },
+        {
+          "label": "Can I use Nuxt UI with Vue without Nuxt?",
+          "content": "Yes! While optimized for Nuxt, Nuxt UI works perfectly with standalone Vue projects via our Vite plugin. You can follow the [installation guide](/docs/getting-started/installation/vue) to get started."
+        },
+        {
+          "label": "Is Nuxt UI production-ready?",
+          "content": "Yes! Nuxt UI is used in production by thousands of applications with extensive tests, regular updates, and active maintenance."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": \"0\",\n  \"class\": \"px-4 max-w-lg\",\n  \"ui\": {\"content\":\"text-muted\"},\n  \"items\": [{\"label\":\"Is Nuxt UI free to use?\",\"content\":\"Yes! Nuxt UI is completely free and open source under the MIT license. All 125+ components are available to everyone.\"},{\"label\":\"Can I use Nuxt UI with Vue without Nuxt?\",\"content\":\"Yes! While optimized for Nuxt, Nuxt UI works perfectly with standalone Vue projects via our Vite plugin. You can follow the [installation guide](/docs/getting-started/installation/vue) to get started.\"},{\"label\":\"Is Nuxt UI production-ready?\",\"content\":\"Yes! Nuxt UI is used in production by thousands of applications with extensive tests, regular updates, and active maintenance.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8aa3b05d4eeb14d5f9919116e1d575c4e99ad44cbc8d82136fec6fbe92e98e06"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically."
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme."
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "5388c698700f08d0d53e329a9b3381f5d7bc81cdeda73ecc183fe2b1d5b06b90"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - type\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  type: 'multiple'\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "type": "multiple",
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically."
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme."
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"type\": \"multiple\",\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a5b76b5754d430170789e84cb5048587ce23a7a17627086865cc1eae2764457b"
+  },
+  {
+    "id": "collapsible",
+    "title": "Collapsible",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Collapsible.",
+    "docs_anchor": "#collapsible",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - collapsible\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  collapsible: false\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "collapsible": false,
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically."
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme."
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/collapsible.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"collapsible\": false,\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "96f1d28e5e91d9834dea16545d4487935c2683f099fb70177cc8200b654113e8"
+  },
+  {
+    "id": "unmount",
+    "title": "Unmount",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Unmount.",
+    "docs_anchor": "#unmount",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  unmountOnHide: false\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "unmountOnHide": false,
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically."
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme."
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/unmount.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"unmountOnHide\": false,\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b7ac4a56e6996b3a576fb7abedab9e5b74b9f620dae4654f57758b65ee90e742"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  disabled: true\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n      disabled: true\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "disabled": true,
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically."
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme.",
+          "disabled": true
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"disabled\": true,\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\",\"disabled\":true},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "42075801380e929d2e99d33e663b988cff4c1c1a01499b8f025620b6177d0ec0"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - AccordionItem[]\nhide:\n  - class\nprops:\n  class: 'px-4'\n  trailingIcon: 'i-lucide-arrow-down'\n  items:\n    - label: 'Icons'\n      icon: 'i-lucide-smile'\n      content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n      trailingIcon: 'i-lucide-plus'\n    - label: 'Colors'\n      icon: 'i-lucide-swatch-book'\n      content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n    - label: 'Components'\n      icon: 'i-lucide-box'\n      content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "px-4",
+      "trailingIcon": "i-lucide-arrow-down",
+      "items": [
+        {
+          "label": "Icons",
+          "icon": "i-lucide-smile",
+          "content": "You have nothing to do, @nuxt/icon will handle it automatically.",
+          "trailingIcon": "i-lucide-plus"
+        },
+        {
+          "label": "Colors",
+          "icon": "i-lucide-swatch-book",
+          "content": "Choose a primary and a neutral color from your Tailwind CSS theme."
+        },
+        {
+          "label": "Components",
+          "icon": "i-lucide-box",
+          "content": "You can customize components by using the `class` / `ui` props or in your app.config.ts."
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "accordion/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"px-4\",\n  \"trailingIcon\": \"i-lucide-arrow-down\",\n  \"items\": [{\"label\":\"Icons\",\"icon\":\"i-lucide-smile\",\"content\":\"You have nothing to do, @nuxt/icon will handle it automatically.\",\"trailingIcon\":\"i-lucide-plus\"},{\"label\":\"Colors\",\"icon\":\"i-lucide-swatch-book\",\"content\":\"Choose a primary and a neutral color from your Tailwind CSS theme.\"},{\"label\":\"Components\",\"icon\":\"i-lucide-box\",\"content\":\"You can customize components by using the `class` / `ui` props or in your app.config.ts.\"}]\n})\n</script>\n\n<template>\n  <UAccordion v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "565f93c6a8fee6dd3d0835b211bdf0bb5c857c33b9635f7536715f20596ddaa4"
+  },
+  {
+    "id": "model-value",
+    "title": "Control active item(s)",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control active item(s).",
+    "docs_anchor": "#control-active-item-s",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionModelValueExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionModelValueExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AccordionItem } from '@nuxt/ui'\n\nconst items: AccordionItem[] = [\n  {\n    label: 'Icons',\n    icon: 'i-lucide-smile',\n    content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n  },\n  {\n    label: 'Colors',\n    icon: 'i-lucide-swatch-book',\n    content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n  }\n]\n\nconst active = ref('0')\n\n// Note: This is for demonstration purposes only. Don't do this at home.\nonMounted(() => {\n  setInterval(() => {\n    active.value = String((Number(active.value) + 1) % items.length)\n  }, 2000)\n})\n</script>\n\n<template>\n  <UAccordion v-model=\"active\" :items=\"items\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-model-value-example",
+    "preview": true,
+    "example_props": {
+      "class": "px-4"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/model-value.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "4c94ff1f7d9571be56eaadd84d28226fe7af65b49285f6690061c3e9cb6f7273",
+    "generated_sha256": "e11312d37f1784165e738b3bc4b3484df5e4c3bb5239f6f03ee8b3c7519a5dc0",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "drag-and-drop",
+    "title": "With drag and drop",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With drag and drop.",
+    "docs_anchor": "#with-drag-and-drop",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionDragAndDropExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionDragAndDropExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AccordionItem } from '@nuxt/ui'\nimport { useSortable } from '@vueuse/integrations/useSortable'\n\nconst items = shallowRef<AccordionItem[]>([\n  {\n    label: 'Icons',\n    icon: 'i-lucide-smile',\n    content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n  },\n  {\n    label: 'Colors',\n    icon: 'i-lucide-swatch-book',\n    content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n  }\n])\n\nconst accordion = useTemplateRef<HTMLElement>('accordion')\n\nuseSortable(accordion, items, {\n  animation: 150\n})\n</script>\n\n<template>\n  <UAccordion ref=\"accordion\" :items=\"items\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-drag-and-drop-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/drag-and-drop.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2e21e8b628e4a653212474a3eabb0450f76ed04e6d425bfd7fda2a429514ab7d",
+    "generated_sha256": "18711bd85f57c873ba45d72716a428d1bda09a638a85f5d3aeed25c7af9c66c1",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "body-slot",
+    "title": "With body slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With body slot.",
+    "docs_anchor": "#with-body-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionBodySlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionBodySlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AccordionItem } from '@nuxt/ui'\n\nconst items: AccordionItem[] = [\n  {\n    label: 'Icons',\n    icon: 'i-lucide-smile'\n  },\n  {\n    label: 'Colors',\n    icon: 'i-lucide-swatch-book'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box'\n  }\n]\n</script>\n\n<template>\n  <UAccordion :items=\"items\">\n    <template #body=\"{ item }\">\n      This is the {{ item.label }} panel.\n    </template>\n  </UAccordion>\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-body-slot-example",
+    "preview": true,
+    "example_props": {
+      "class": "px-4"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/body-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f23af643eb1221a8ba90e2a0cd9042ca8036a19758c9da767c5fbe6b59f899dc",
+    "generated_sha256": "f6f1757b28ca3abcccf38aadb6df1d85d34542fae833a1900fcc36eef0291f94",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "content-slot",
+    "title": "With content slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With content slot.",
+    "docs_anchor": "#with-content-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionContentSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionContentSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AccordionItem } from '@nuxt/ui'\n\nconst items: AccordionItem[] = [\n  {\n    label: 'Icons',\n    icon: 'i-lucide-smile'\n  },\n  {\n    label: 'Colors',\n    icon: 'i-lucide-swatch-book'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box'\n  }\n]\n</script>\n\n<template>\n  <UAccordion :items=\"items\">\n    <template #content=\"{ item }\">\n      <p class=\"pb-3.5 text-sm text-muted\">\n        This is the {{ item.label }} panel.\n      </p>\n    </template>\n  </UAccordion>\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-content-slot-example",
+    "preview": true,
+    "example_props": {
+      "class": "px-4"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/content-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "ddd9759d7036b3554759c1719ff234afd406052946776e6a8ca43c5a8aebb630",
+    "generated_sha256": "bbe7ae489e60ffb07e99493ca03ce410597b6aae3f0836c491b81ba90be47e55",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { AccordionItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'Icons',\n    icon: 'i-lucide-smile',\n    content: 'You have nothing to do, @nuxt/icon will handle it automatically.'\n  },\n  {\n    label: 'Colors',\n    icon: 'i-lucide-swatch-book',\n    slot: 'colors' as const,\n    content: 'Choose a primary and a neutral color from your Tailwind CSS theme.'\n  },\n  {\n    label: 'Components',\n    icon: 'i-lucide-box',\n    content: 'You can customize components by using the `class` / `ui` props or in your app.config.ts.'\n  }\n] satisfies AccordionItem[]\n</script>\n\n<template>\n  <UAccordion :items=\"items\">\n    <template #colors=\"{ item }\">\n      <p class=\"text-sm pb-3.5 text-primary\">\n        {{ item.content }}\n      </p>\n    </template>\n  </UAccordion>\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-custom-slot-example",
+    "preview": true,
+    "example_props": {
+      "class": "px-4"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "44ed2e0144c758e8e2767b1d5ef8a9683369f62687d96ab884ee8e9cedf45798",
+    "generated_sha256": "9ba4fa5ad0b1618fff248916a3e0c845b140f11b6ef97e5cb90d8a2beaf0c27e",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "markdown",
+    "title": "With markdown content",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With markdown content.",
+    "docs_anchor": "#with-markdown-content",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/accordion/AccordionMarkdownExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/accordion/AccordionMarkdownExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { Markdown } from '@comark/vue'\n\nconst items = [\n  {\n    label: 'Is Nuxt UI free to use?',\n    icon: 'i-lucide-circle-help',\n    content: 'Yes! Nuxt UI is completely free and open source under the MIT license. All 125+ components are available to everyone.'\n  },\n  {\n    label: 'Can I use Nuxt UI with Vue without Nuxt?',\n    icon: 'i-lucide-circle-help',\n    content: 'Yes! While optimized for Nuxt, Nuxt UI works perfectly with standalone Vue projects via our Vite plugin. You can follow the [installation guide](/docs/getting-started/installation/vue) to get started.'\n  },\n  {\n    label: 'Will Nuxt UI work with other CSS frameworks like UnoCSS?',\n    icon: 'i-lucide-circle-help',\n    content: 'No. Nuxt UI is designed exclusively for Tailwind CSS. UnoCSS support would require significant architecture changes due to different class naming conventions.'\n  },\n  {\n    label: 'How does Nuxt UI handle accessibility?',\n    icon: 'i-lucide-circle-help',\n    content: 'Through [Reka UI](https://reka-ui.com/docs/overview/accessibility) integration, Nuxt UI provides **automatic ARIA attributes**, **keyboard navigation**, **focus management**, and **screen reader support**. While offering a strong foundation, testing in your specific use case remains important.'\n  },\n  {\n    label: 'How is Nuxt UI tested?',\n    icon: 'i-lucide-circle-help',\n    content: 'Nuxt UI ensures reliability with 1000+ Vitest tests covering core functionality and accessibility.'\n  },\n  {\n    label: 'Is Nuxt UI production-ready?',\n    icon: 'i-lucide-circle-help',\n    content: 'Yes! Nuxt UI is used in production by thousands of applications with extensive tests, regular updates, and active maintenance.'\n  }\n]\n</script>\n\n<template>\n  <UAccordion\n    type=\"multiple\"\n    :items=\"items\"\n    :unmount-on-hide=\"false\"\n    :default-value=\"['3']\"\n    :ui=\"{\n      trigger: 'text-base',\n      body: 'text-base text-muted'\n    }\"\n  >\n    <template #body=\"{ item }\">\n      <Markdown :value=\"item.content\" unwrap=\"p\" />\n    </template>\n  </UAccordion>\n</template>",
+    "directive": "component-example",
+    "official_example": "accordion-markdown-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "accordion/markdown.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "4fa49d6efd28ff3ab01a2a7c321110380cac12349a1b22887eb03943c8a1cc63",
+    "generated_sha256": "145813c65d7c7c8daf3dc7c5f70aa4be1d7e8be8dab6397f4bbbe784b9536c15",
+    "sync_source": "github-archive"
+  }
+]

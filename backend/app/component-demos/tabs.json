@@ -1,0 +1,312 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tabs/TabsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tabs/TabsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst items = [\n  {\n    label: 'Account',\n    icon: 'i-lucide-user',\n    slot: 'account'\n  },\n  {\n    label: 'Password',\n    icon: 'i-lucide-lock',\n    slot: 'password'\n  }\n]\n\nconst state = reactive({\n  name: 'Benjamin Canac',\n  username: 'benjamincanac',\n  currentPassword: '',\n  newPassword: '',\n  confirmPassword: ''\n})\n</script>\n\n<template>\n  <UTabs :items=\"items\">\n    <template #account>\n      <UForm :state=\"state\" class=\"flex flex-col gap-4\">\n        <UFormField label=\"Name\" name=\"name\">\n          <UInput v-model=\"state.name\" class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"Username\" name=\"username\">\n          <UInput v-model=\"state.username\" class=\"w-full\" />\n        </UFormField>\n      </UForm>\n    </template>\n\n    <template #password>\n      <UForm :state=\"state\" class=\"flex flex-col gap-4\">\n        <UFormField label=\"Current Password\" name=\"current\" required>\n          <UInput v-model=\"state.currentPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"New Password\" name=\"new\" required>\n          <UInput v-model=\"state.newPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"Confirm Password\" name=\"confirm\" required>\n          <UInput v-model=\"state.confirmPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n      </UForm>\n    </template>\n  </UTabs>\n</template>",
+    "directive": "component-example",
+    "official_example": "tabs-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tabs/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "dd6dacac732fe003e5bc4ce9bc194215e3794d9b49c015f5c89802a81635a202",
+    "generated_sha256": "a676fdc26c02f80e03487e680a82dc4a532c53ad4f006baf74082874ff6e5334",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  items:\n    - label: Account\n      icon: 'i-lucide-user'\n      content: 'This is the account content.'\n    - label: Password\n      icon: 'i-lucide-lock'\n      content: 'This is the password content.'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Account",
+          "icon": "i-lucide-user",
+          "content": "This is the account content."
+        },
+        {
+          "label": "Password",
+          "icon": "i-lucide-lock",
+          "content": "This is the password content."
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Account\",\"icon\":\"i-lucide-user\",\"content\":\"This is the account content.\"},{\"label\":\"Password\",\"icon\":\"i-lucide-lock\",\"content\":\"This is the password content.\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7444a17890ce9daa18b12054120228149319087c33cbda2539f44ae655ccd519"
+  },
+  {
+    "id": "content",
+    "title": "Content",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Content.",
+    "docs_anchor": "#content",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  content: false\n  items:\n    - label: Account\n      icon: 'i-lucide-user'\n      content: 'This is the account content.'\n    - label: Password\n      icon: 'i-lucide-lock'\n      content: 'This is the password content.'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "content": false,
+      "items": [
+        {
+          "label": "Account",
+          "icon": "i-lucide-user",
+          "content": "This is the account content."
+        },
+        {
+          "label": "Password",
+          "icon": "i-lucide-lock",
+          "content": "This is the password content."
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/content.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"content\": false,\n  \"items\": [{\"label\":\"Account\",\"icon\":\"i-lucide-user\",\"content\":\"This is the account content.\"},{\"label\":\"Password\",\"icon\":\"i-lucide-lock\",\"content\":\"This is the password content.\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "91b7b2abf614d213194267f2501c108dc8e3d5c5d99f0bdf3ded4c23f669497c"
+  },
+  {
+    "id": "unmount",
+    "title": "Unmount",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Unmount.",
+    "docs_anchor": "#unmount",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  unmountOnHide: false\n  items:\n    - label: Account\n      icon: 'i-lucide-user'\n      content: 'This is the account content.'\n    - label: Password\n      icon: 'i-lucide-lock'\n      content: 'This is the password content.'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "unmountOnHide": false,
+      "items": [
+        {
+          "label": "Account",
+          "icon": "i-lucide-user",
+          "content": "This is the account content."
+        },
+        {
+          "label": "Password",
+          "icon": "i-lucide-lock",
+          "content": "This is the password content."
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/unmount.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"unmountOnHide\": false,\n  \"items\": [{\"label\":\"Account\",\"icon\":\"i-lucide-user\",\"content\":\"This is the account content.\"},{\"label\":\"Password\",\"icon\":\"i-lucide-lock\",\"content\":\"This is the password content.\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a746a4aae98f44032c7e7e40ccd672705d213f8e52dd80fc65a8e3f3e99b1de2"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  color: neutral\n  content: false\n  items:\n    - label: Account\n    - label: Password\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "content": false,
+      "items": [
+        {
+          "label": "Account"
+        },
+        {
+          "label": "Password"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"content\": false,\n  \"items\": [{\"label\":\"Account\"},{\"label\":\"Password\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "cc3526052f6b1a5175ed1b3b512e37b439ad1211b666172ba5347fa4fca489f6"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  color: neutral\n  variant: link\n  content: false\n  items:\n    - label: Account\n    - label: Password\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "variant": "link",
+      "content": false,
+      "items": [
+        {
+          "label": "Account"
+        },
+        {
+          "label": "Password"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"variant\": \"link\",\n  \"content\": false,\n  \"items\": [{\"label\":\"Account\"},{\"label\":\"Password\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "37f17aeec2387bc42c182cc5c53daa09668d67cf6708c118fe3d4ad08526ee74"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  size: xl\n  variant: pill\n  content: false\n  items:\n    - label: Account\n    - label: Password\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "variant": "pill",
+      "content": false,
+      "items": [
+        {
+          "label": "Account"
+        },
+        {
+          "label": "Password"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"variant\": \"pill\",\n  \"content\": false,\n  \"items\": [{\"label\":\"Account\"},{\"label\":\"Password\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9a61aa6e85a5c77150d6643ab3b86064291c9174d5dff47cee84fbdc0060b1aa"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - content\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - TabsItem[]\nprops:\n  orientation: vertical\n  variant: pill\n  content: false\n  items:\n    - label: Account\n    - label: Password\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "variant": "pill",
+      "content": false,
+      "items": [
+        {
+          "label": "Account"
+        },
+        {
+          "label": "Password"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tabs/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"variant\": \"pill\",\n  \"content\": false,\n  \"items\": [{\"label\":\"Account\"},{\"label\":\"Password\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UTabs v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9aab734402f214a18a1017f21fb2fc4641f65f4ef481a8bb8ccf968d99b110f2"
+  },
+  {
+    "id": "bottom-tab-bar",
+    "title": "With bottom tab bar",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With bottom tab bar.",
+    "docs_anchor": "#with-bottom-tab-bar",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tabs/TabsBottomTabBarExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tabs/TabsBottomTabBarExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TabsItem } from '@nuxt/ui'\n\nconst items: TabsItem[] = [\n  {\n    label: 'Home',\n    icon: 'i-lucide-house'\n  },\n  {\n    label: 'Activity',\n    icon: 'i-lucide-activity'\n  },\n  {\n    label: 'Settings',\n    icon: 'i-lucide-settings'\n  },\n  {\n    label: 'Profile',\n    icon: 'i-lucide-user'\n  }\n]\n</script>\n\n<template>\n  <UTabs\n    :items=\"items\"\n    :content=\"false\"\n    :ui=\"{\n      list: 'justify-around w-full',\n      trigger: 'grow flex-col gap-1 py-1',\n      label: 'text-[10px]/3'\n    }\"\n    class=\"w-full\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "tabs-bottom-tab-bar-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tabs/bottom-tab-bar.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "8326df3bdf182eee9134491dcfbddad82f0728fca5eb9261f7b04fdea2b846f4",
+    "generated_sha256": "af80cb238ad8eebfa631b1b95081155138e7c2a75419d32c6103bf72e0177cc6",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tabs/TabsCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tabs/TabsCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TabsItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'Account',\n    description: 'Make changes to your account here. Click save when you\\'re done.',\n    icon: 'i-lucide-user',\n    slot: 'account' as const\n  },\n  {\n    label: 'Password',\n    description: 'Change your password here. After saving, you\\'ll be logged out.',\n    icon: 'i-lucide-lock',\n    slot: 'password' as const\n  }\n] satisfies TabsItem[]\n\nconst state = reactive({\n  name: 'Benjamin Canac',\n  username: 'benjamincanac',\n  currentPassword: '',\n  newPassword: '',\n  confirmPassword: ''\n})\n</script>\n\n<template>\n  <UTabs :items=\"items\" variant=\"link\" :ui=\"{ trigger: 'grow' }\" class=\"gap-4 w-full\">\n    <template #account=\"{ item }\">\n      <p class=\"text-muted mb-4\">\n        {{ item.description }}\n      </p>\n\n      <UForm :state=\"state\" class=\"flex flex-col gap-4\">\n        <UFormField label=\"Name\" name=\"name\">\n          <UInput v-model=\"state.name\" class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"Username\" name=\"username\">\n          <UInput v-model=\"state.username\" class=\"w-full\" />\n        </UFormField>\n\n        <UButton label=\"Save changes\" type=\"submit\" variant=\"soft\" class=\"self-end\" />\n      </UForm>\n    </template>\n\n    <template #password=\"{ item }\">\n      <p class=\"text-muted mb-4\">\n        {{ item.description }}\n      </p>\n\n      <UForm :state=\"state\" class=\"flex flex-col gap-4\">\n        <UFormField label=\"Current Password\" name=\"current\" required>\n          <UInput v-model=\"state.currentPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"New Password\" name=\"new\" required>\n          <UInput v-model=\"state.newPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n        <UFormField label=\"Confirm Password\" name=\"confirm\" required>\n          <UInput v-model=\"state.confirmPassword\" type=\"password\" required class=\"w-full\" />\n        </UFormField>\n\n        <UButton label=\"Change password\" type=\"submit\" variant=\"soft\" class=\"self-end\" />\n      </UForm>\n    </template>\n  </UTabs>\n</template>",
+    "directive": "component-example",
+    "official_example": "tabs-custom-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tabs/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f1b37ef495b712e5fb14da54c2acfc7808fc1766c27263846ded07bab8025e63",
+    "generated_sha256": "db5b5477587cc905aeac9351d74ec01b8e89e8153377db6dcbeb0f5e626241c8",
+    "sync_source": "github-archive"
+  }
+]

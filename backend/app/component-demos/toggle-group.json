@@ -1,0 +1,395 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - modelValue\n  - items\nexternal:\n  - items\n  - modelValue\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  modelValue: 'left'\n  items:\n    - value: 'left'\n      icon: 'i-lucide-align-left'\n      aria-label: 'Align left'\n    - value: 'center'\n      icon: 'i-lucide-align-center'\n      aria-label: 'Align center'\n    - value: 'right'\n      icon: 'i-lucide-align-right'\n      aria-label: 'Align right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": "left",
+      "items": [
+        {
+          "value": "left",
+          "icon": "i-lucide-align-left",
+          "aria-label": "Align left"
+        },
+        {
+          "value": "center",
+          "icon": "i-lucide-align-center",
+          "aria-label": "Align center"
+        },
+        {
+          "value": "right",
+          "icon": "i-lucide-align-right",
+          "aria-label": "Align right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": \"left\",\n  \"items\": [{\"value\":\"left\",\"icon\":\"i-lucide-align-left\",\"aria-label\":\"Align left\"},{\"value\":\"center\",\"icon\":\"i-lucide-align-center\",\"aria-label\":\"Align center\"},{\"value\":\"right\",\"icon\":\"i-lucide-align-right\",\"aria-label\":\"Align right\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4f63b565cfa68ee0e6a8e387ddf85fbf959fdcb0d0e197f4928b4e6653f04263"
+  },
+  {
+    "id": "usage-2",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - defaultValue\n  - items\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  defaultValue: 'left'\n  items:\n    - value: 'left'\n      icon: 'i-lucide-align-left'\n      aria-label: 'Align left'\n    - value: 'center'\n      icon: 'i-lucide-align-center'\n      aria-label: 'Align center'\n    - value: 'right'\n      icon: 'i-lucide-align-right'\n      aria-label: 'Align right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": "left",
+      "items": [
+        {
+          "value": "left",
+          "icon": "i-lucide-align-left",
+          "aria-label": "Align left"
+        },
+        {
+          "value": "center",
+          "icon": "i-lucide-align-center",
+          "aria-label": "Align center"
+        },
+        {
+          "value": "right",
+          "icon": "i-lucide-align-right",
+          "aria-label": "Align right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/usage-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": \"left\",\n  \"items\": [{\"value\":\"left\",\"icon\":\"i-lucide-align-left\",\"aria-label\":\"Align left\"},{\"value\":\"center\",\"icon\":\"i-lucide-align-center\",\"aria-label\":\"Align center\"},{\"value\":\"right\",\"icon\":\"i-lucide-align-right\",\"aria-label\":\"Align right\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "eeaf1d3db6a597469ede89af40cfa89fd6fc0d35119f70e5a6f5c5ec6a200b6a"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c7b0e4261fba8645774979ff24d2ae906d1d28c8de31229f1636c7c4005e72f9"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nitems:\n  type:\n    - single\n    - multiple\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  type: 'multiple'\n  defaultValue:\n    - 'bold'\n    - 'italic'\n  items:\n    - value: 'bold'\n      icon: 'i-lucide-bold'\n      aria-label: 'Toggle bold'\n    - value: 'italic'\n      icon: 'i-lucide-italic'\n      aria-label: 'Toggle italic'\n    - value: 'underline'\n      icon: 'i-lucide-underline'\n      aria-label: 'Toggle underline'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "type": "multiple",
+      "defaultValue": [
+        "bold",
+        "italic"
+      ],
+      "items": [
+        {
+          "value": "bold",
+          "icon": "i-lucide-bold",
+          "aria-label": "Toggle bold"
+        },
+        {
+          "value": "italic",
+          "icon": "i-lucide-italic",
+          "aria-label": "Toggle italic"
+        },
+        {
+          "value": "underline",
+          "icon": "i-lucide-underline",
+          "aria-label": "Toggle underline"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"type\": \"multiple\",\n  \"defaultValue\": [\"bold\",\"italic\"],\n  \"items\": [{\"value\":\"bold\",\"icon\":\"i-lucide-bold\",\"aria-label\":\"Toggle bold\"},{\"value\":\"italic\",\"icon\":\"i-lucide-italic\",\"aria-label\":\"Toggle italic\"},{\"value\":\"underline\",\"icon\":\"i-lucide-underline\",\"aria-label\":\"Toggle underline\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "628ba8db65e02158621df0da76a87d5e85098e12999455c8dd3d30045bcf11a4"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nitems:\n  orientation:\n    - horizontal\n    - vertical\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  orientation: 'vertical'\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b45a91faeb878d06e027cb1162043efad8a9cf3371b4ea66566406e0f373a0d6"
+  },
+  {
+    "id": "attached",
+    "title": "Attached",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Attached.",
+    "docs_anchor": "#attached",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nitems:\n  variant:\n    - solid\n    - outline\n    - soft\n    - subtle\n    - ghost\n    - link\n  activeVariant:\n    - solid\n    - outline\n    - soft\n    - subtle\n    - ghost\n    - link\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  attached: true\n  variant: outline\n  activeVariant: subtle\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "attached": true,
+      "variant": "outline",
+      "activeVariant": "subtle",
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/attached.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"attached\": true,\n  \"variant\": \"outline\",\n  \"activeVariant\": \"subtle\",\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4821cb65b968793b0d4f798abf59a49877a3d8443d63fac85d4ea4747ac287e9"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nitems:\n  color:\n    - primary\n    - secondary\n    - success\n    - info\n    - warning\n    - error\n    - neutral\n  activeColor:\n    - primary\n    - secondary\n    - success\n    - info\n    - warning\n    - error\n    - neutral\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  color: neutral\n  activeColor: neutral\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "activeColor": "neutral",
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"activeColor\": \"neutral\",\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4b90f3b048bad26407f7cf384e87d40707de36ea3cf7b0c4a5f573f43fa51820"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nitems:\n  variant:\n    - solid\n    - outline\n    - soft\n    - subtle\n    - ghost\n    - link\n  activeVariant:\n    - solid\n    - outline\n    - soft\n    - subtle\n    - ghost\n    - link\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  variant: outline\n  activeVariant: subtle\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "outline",
+      "activeVariant": "subtle",
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"outline\",\n  \"activeVariant\": \"subtle\",\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "333e9575f529c72b4f24e70fb549ba58a8b9c7264658672ba623fdad7522fdce"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nitems:\n  size:\n    - xs\n    - sm\n    - md\n    - lg\n    - xl\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  size: xl\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "988f344130ed13c9cb60b246d79e2dc44647c6309846d9d21f2f0c0143000a25"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - items\n  - defaultValue\nexternal:\n  - items\nexternalTypes:\n  - ToggleGroupItem[]\nprops:\n  disabled: true\n  defaultValue: 'week'\n  items:\n    - label: 'Day'\n      value: 'day'\n    - label: 'Week'\n      value: 'week'\n    - label: 'Month'\n      value: 'month'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "defaultValue": "week",
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "toggle-group/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"defaultValue\": \"week\",\n  \"items\": [{\"label\":\"Day\",\"value\":\"day\"},{\"label\":\"Week\",\"value\":\"week\"},{\"label\":\"Month\",\"value\":\"month\"}]\n})\n</script>\n\n<template>\n  <UToggleGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "af93c50ed04d6170b2ce802bc0cfc19e673bda356a590d818637bff2cc8d0621"
+  }
+]

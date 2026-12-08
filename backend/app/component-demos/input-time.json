@@ -1,0 +1,309 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncast:\n  modelValue: TimeValue\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: [12, 30, 0]\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        12,
+        30,
+        0
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nimport { Time } from '@internationalized/date'\nconst demoProps = reactive({\n  \"modelValue\": new Time(12, 30, 0)\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7b9032492a10c5055a2d6ff6dcbd86c4de5119baad45e7ed3c1492b6e9a23cf6"
+  },
+  {
+    "id": "usage-2",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncast:\n  defaultValue: TimeValue\nignore:\n  - defaultValue\nexternal:\n  - defaultValue\nprops:\n  defaultValue: [9, 45, 0]\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": [
+        9,
+        45,
+        0
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/usage-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nimport { Time } from '@internationalized/date'\nconst demoProps = reactive({\n  \"defaultValue\": new Time(9, 45, 0)\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a2a30b207844da9e20c63f6ad5aa7ef5c0da7fa8d118e9e9578519ffeb8a2a8b"
+  },
+  {
+    "id": "range",
+    "title": "Range",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Range.",
+    "docs_anchor": "#range",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncast:\n  modelValue: TimeRangeValue\nignore:\n  - range\n  - modelValue.start\n  - modelValue.end\nexternal:\n  - modelValue\nprops:\n  range: true\n  modelValue:\n    start: [9, 0, 0]\n    end: [17, 30, 0]\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "range": true,
+      "modelValue": {
+        "start": [
+          9,
+          0,
+          0
+        ],
+        "end": [
+          17,
+          30,
+          0
+        ]
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/range.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nimport { Time } from '@internationalized/date'\nconst demoProps = reactive({\n  \"range\": true,\n  \"modelValue\": { start: new Time(9, 0, 0), end: new Time(17, 30, 0) }\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "04df775d9dd831442e5ccfa1542d96b33ca0c2900356fa55560d1b3b1e9eced8"
+  },
+  {
+    "id": "hour-cycle",
+    "title": "Hour Cycle",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Hour Cycle.",
+    "docs_anchor": "#hour-cycle",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncast:\n  defaultValue: TimeValue\nignore:\n  - hourCycle\n  - defaultValue\nexternal:\n  - defaultValue\nprops:\n  hourCycle: 24\n  defaultValue: [16, 30, 0]\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "hourCycle": 24,
+      "defaultValue": [
+        16,
+        30,
+        0
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/hour-cycle.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nimport { Time } from '@internationalized/date'\nconst demoProps = reactive({\n  \"hourCycle\": 24,\n  \"defaultValue\": new Time(16, 30, 0)\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "70f9fe0490a9c650e66d6b3dab1be7c0c9b76f3deb1fc7d7480ef26fb2de6d45"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  color: neutral\n  highlight: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "highlight": true
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"highlight\": true\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "11019c1568f7309baa34963ebdc67204d3ae1dd6df2526a0ea3022b8de1387e8"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  variant: subtle\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "subtle"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"subtle\"\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9f6fb07eb076e6f276d5fccf90629f4984de21853973a3d953caa2a57a2bf627"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  size: xl\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\"\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f1aff7d66a9e62ed1d38f39a7663031cbca8db5306097576c3cd455121b00232"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  icon: 'i-lucide-clock'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-clock"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-clock\"\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7c3bb0c653c46b21581aa649c35afe9ba69dce3c1431c015a049677ebca6b51c"
+  },
+  {
+    "id": "separator-icon",
+    "title": "Separator Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Separator Icon.",
+    "docs_anchor": "#separator-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - range\nprops:\n  range: true\n  separatorIcon: 'i-lucide-arrow-right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "range": true,
+      "separatorIcon": "i-lucide-arrow-right"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/separator-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"range\": true,\n  \"separatorIcon\": \"i-lucide-arrow-right\"\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "cbd7c106e282cb71c1f5494fd24b459bf152890928fede9eb060b36b8ca3e65b"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - avatar.loading\nprops:\n  avatar:\n    src: 'https://github.com/vuejs.png'\n    loading: lazy\n  size: md\n  variant: outline\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "avatar": {
+        "src": "https://github.com/vuejs.png",
+        "loading": "lazy"
+      },
+      "size": "md",
+      "variant": "outline"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/avatar.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"avatar\": {\"src\":\"https://github.com/vuejs.png\",\"loading\":\"lazy\"},\n  \"size\": \"md\",\n  \"variant\": \"outline\"\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3d2013f8e2094ef7b3aad90ece8ba51697382d0ba0fe5fdb94fd68a0d91df1f2"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-time/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true\n})\n</script>\n\n<template>\n  <UInputTime v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a85fe9f071395f4cab1812524e74ede90bd1f0acd50ac4f65ed5b7198d5e24b4"
+  },
+  {
+    "id": "form-field",
+    "title": "Within a FormField",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a FormField.",
+    "docs_anchor": "#within-a-formfield",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/input-time/InputTimeFormFieldExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/input-time/InputTimeFormFieldExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport { Time } from '@internationalized/date'\n\nconst time = shallowRef(new Time(12, 30, 0))\n</script>\n\n<template>\n  <UFormField label=\"Time\" help=\"Specify the time\" required>\n    <UInputTime v-model=\"time\" />\n  </UFormField>\n</template>",
+    "directive": "component-example",
+    "official_example": "input-time-form-field-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "input-time/form-field.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "c26a8d16deab6640a00de4cc1def28e02becd9c0ff47e3b34a4d7f8fcd1cf604",
+    "generated_sha256": "17a96d5e983cf27609cb5498c0499eaad47e54034cd6ca5ec5aa3c8537139ab0",
+    "sync_source": "github-archive"
+  }
+]

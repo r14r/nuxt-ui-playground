@@ -10,3 +10,17 @@ docs/.bundle/
 vendor/
 docs/vendor/
 .release-*
+
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+frontend/node_modules/
+frontend/dist/
+backend/.pytest_cache/
+
+frontend/.nuxt-ui/
+frontend/src/auto-imports.d.ts
+frontend/src/components.d.ts

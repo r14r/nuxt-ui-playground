@@ -1,0 +1,26 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/footer/FooterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/footer/FooterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { NavigationMenuItem } from '@nuxt/ui'\n\nconst items: NavigationMenuItem[] = [{\n  label: 'Figma Kit',\n  to: 'https://go.nuxt.com/figma-ui',\n  target: '_blank'\n}, {\n  label: 'Playground',\n  to: 'https://stackblitz.com/edit/nuxt-ui',\n  target: '_blank'\n}, {\n  label: 'Releases',\n  to: 'https://github.com/nuxt/ui/releases',\n  target: '_blank'\n}]\n</script>\n\n<template>\n  <UFooter>\n    <template #left>\n      <p class=\"text-muted text-sm\">\n        Copyright \u00a9 {{ new Date().getFullYear() }}\n      </p>\n    </template>\n\n    <UNavigationMenu :items=\"items\" variant=\"link\" />\n\n    <template #right>\n      <UButton\n        icon=\"i-simple-icons-discord\"\n        color=\"neutral\"\n        variant=\"ghost\"\n        to=\"https://go.nuxt.com/discord\"\n        target=\"_blank\"\n        aria-label=\"Discord\"\n      />\n      <UButton\n        icon=\"i-simple-icons-x\"\n        color=\"neutral\"\n        variant=\"ghost\"\n        to=\"https://go.nuxt.com/x\"\n        target=\"_blank\"\n        aria-label=\"X\"\n      />\n      <UButton\n        icon=\"i-simple-icons-github\"\n        color=\"neutral\"\n        variant=\"ghost\"\n        to=\"https://github.com/nuxt/nuxt\"\n        target=\"_blank\"\n        aria-label=\"GitHub\"\n      />\n    </template>\n  </UFooter>\n</template>",
+    "directive": "component-example",
+    "official_example": "footer-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "footer/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "00aa477793a818d08f6133eabb8790d983b4e9f409888c17870fdb66d622db7f",
+    "generated_sha256": "af5ce091252368816bbe3dbea87a889c52ac98cb0bb29f2ce0cffd446b2b176b",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"]\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "446e03f5b5e13cc9d64edc371befef39a2129ca26953f88bdd69091f0dd16445"
+  },
+  {
+    "id": "usage-2",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - defaultValue\nprops:\n  defaultValue: ['Vue']\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "defaultValue": [
+        "Vue"
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/usage-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"defaultValue\": [\"Vue\"]\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "49e7fa8177aead56c14130c7d62c1255e94d90d981b98f23690e932d12a839b8"
+  },
+  {
+    "id": "placeholder",
+    "title": "Placeholder",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Placeholder.",
+    "docs_anchor": "#placeholder",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  placeholder: 'Enter tags...'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "placeholder": "Enter tags..."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/placeholder.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"placeholder\": \"Enter tags...\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "14ac00b6279135b826b0bb7357524dd100bccdce7401b027908cb4673a7806f2"
+  },
+  {
+    "id": "max-length",
+    "title": "Max Length",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Max Length.",
+    "docs_anchor": "#max-length",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  maxLength: 4\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "maxLength": 4
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/max-length.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"maxLength\": 4\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7e1475d350a4b5178fe2017d07dacab9c9c8b59dadd9cbb5d0f37e6a5cb05d7b"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  color: neutral\n  highlight: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "color": "neutral",
+      "highlight": true
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"color\": \"neutral\",\n  \"highlight\": true\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "98148d51283c5b0fc15edeb002f601ba97115b78be8c59655e2833ce73d5fd96"
+  },
+  {
+    "id": "variants",
+    "title": "Variants",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variants.",
+    "docs_anchor": "#variants",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  variant: subtle\n  color: neutral\n  highlight: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "variant": "subtle",
+      "color": "neutral",
+      "highlight": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/variants.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"variant\": \"subtle\",\n  \"color\": \"neutral\",\n  \"highlight\": false\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "472345f34092f405bd5c2339022aae947902265143e9adbe10858cb9bc36f1f8"
+  },
+  {
+    "id": "sizes",
+    "title": "Sizes",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Sizes.",
+    "docs_anchor": "#sizes",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  size: xl\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "size": "xl"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/sizes.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"size\": \"xl\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0571250cfad43bd1b963e9fd3174a5d0f1b66c635018a5ff02a0e85967e0e290"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  icon: 'i-lucide-search'\n  size: md\n  variant: outline\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "icon": "i-lucide-search",
+      "size": "md",
+      "variant": "outline"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"icon\": \"i-lucide-search\",\n  \"size\": \"md\",\n  \"variant\": \"outline\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "57a6364b9808620c3f86c460e376f84da226d191d5a5d06bd03bec8eeda2ac7c"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\n  - avatar.loading\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  avatar:\n    src: 'https://github.com/vuejs.png'\n    loading: lazy\n  size: md\n  variant: outline\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "avatar": {
+        "src": "https://github.com/vuejs.png",
+        "loading": "lazy"
+      },
+      "size": "md",
+      "variant": "outline"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/avatar.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"avatar\": {\"src\":\"https://github.com/vuejs.png\",\"loading\":\"lazy\"},\n  \"size\": \"md\",\n  \"variant\": \"outline\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4db1da2444d009ed1fe30c58444ea734d4b5a88466188a2df352636fdf4ba578"
+  },
+  {
+    "id": "delete-icon",
+    "title": "Delete Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Delete Icon.",
+    "docs_anchor": "#delete-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  deleteIcon: 'i-lucide-trash'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "deleteIcon": "i-lucide-trash"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/delete-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"deleteIcon\": \"i-lucide-trash\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ccd47a8cee4f6430e272b73b3b5442cecd8d8736fda5b85bd9cad1798140c3e8"
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading.",
+    "docs_anchor": "#loading",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  loading: true\n  trailing: false\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "loading": true,
+      "trailing": false
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/loading.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"loading\": true,\n  \"trailing\": false\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "537b17e41de1dbb7e8a0f252c128450212f2ce3af2e14e7bfc9390fb87b70012"
+  },
+  {
+    "id": "loading-icon",
+    "title": "Loading Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Loading Icon.",
+    "docs_anchor": "#loading-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  loading: true\n  loadingIcon: 'i-lucide-loader'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "loading": true,
+      "loadingIcon": "i-lucide-loader"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/loading-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"loading\": true,\n  \"loadingIcon\": \"i-lucide-loader\"\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e80164f171112869d54ba5b691dbea24fe8b9070e23ad3269b1cbca61d04a168"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - modelValue\nexternal:\n  - modelValue\nprops:\n  modelValue: ['Vue']\n  disabled: true\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modelValue": [
+        "Vue"
+      ],
+      "disabled": true
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "input-tags/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modelValue\": [\"Vue\"],\n  \"disabled\": true\n})\n</script>\n\n<template>\n  <UInputTags v-bind=\"demoProps\" @update:model-value=\"demoProps.modelValue = $event\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "be84edf7a23ec5610386177a5a6cfc9bc5db96010af21098349331125e267e7e"
+  },
+  {
+    "id": "form-field",
+    "title": "Within a FormField",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a FormField.",
+    "docs_anchor": "#within-a-formfield",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/input-tags/InputTagsFormFieldExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/input-tags/InputTagsFormFieldExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst tags = ref(['Vue'])\n</script>\n\n<template>\n  <UFormField label=\"Tags\" required>\n    <UInputTags v-model=\"tags\" placeholder=\"Enter tags...\" />\n  </UFormField>\n</template>",
+    "directive": "component-example",
+    "official_example": "input-tags-form-field-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "input-tags/form-field.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a813c7d58264ee4845baa3b841f9018a93c1579e3bb8d406b692872e86c465d8",
+    "generated_sha256": "b489bff33da2e7ede4739101e6f9fdfaf119809b8c44a62ad416640b641dac8a",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nprops:\n  class: 'w-full'\nslots:\n  header: |\n\n    <Placeholder class=\"h-8\" />\n\n  default: |\n\n    <Placeholder class=\"h-32\" />\n\n  footer: |\n\n    <Placeholder class=\"h-8\" />\n---\n\n#header\n:placeholder{class=\"h-8\"}\n\n#default\n:placeholder{class=\"h-32\"}\n\n#footer\n:placeholder{class=\"h-8\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "card/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UCard v-bind=\"demoProps\">\n    <template #header>\n      <Placeholder class=\"h-8\" />\n    </template>\n    <Placeholder class=\"h-32\" />\n    <template #footer>\n      <Placeholder class=\"h-8\" />\n    </template>\n  </UCard>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e45ff0e9ef56d566118cfa20586419ce6cb40a88f3d76cb6cadf57478cd09ef3"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - class\nprops:\n  title: 'Card with title'\n  class: 'w-full'\nslots:\n  default: |\n\n    <Placeholder class=\"h-32\" />\n---\n\n#default\n:placeholder{class=\"h-32\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Card with title",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "card/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Card with title\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UCard v-bind=\"demoProps\">\n    <Placeholder class=\"h-32\" />\n  </UCard>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "533ea046080b45a9c938e7d0ec5bd3af9945e79166118b6d5d80fd978b83f0ad"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - class\nprops:\n  title: 'Card with description'\n  description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'\n  class: 'w-full'\nslots:\n  default: |\n\n    <Placeholder class=\"h-32\" />\n---\n\n#default\n:placeholder{class=\"h-32\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Card with description",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "card/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Card with description\",\n  \"description\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit.\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UCard v-bind=\"demoProps\">\n    <Placeholder class=\"h-32\" />\n  </UCard>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a3a2c2f8afee119fc0e7805c62167468c9abc16e58ee1375efe7ee16d357aa60"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nprops:\n  variant: subtle\n  class: 'w-full'\nslots:\n  header: |\n\n    <Placeholder class=\"h-8\" />\n\n  default: |\n\n    <Placeholder class=\"h-32\" />\n\n  footer: |\n\n    <Placeholder class=\"h-8\" />\n---\n\n#header\n:placeholder{class=\"h-8\"}\n\n#default\n:placeholder{class=\"h-32\"}\n\n#footer\n:placeholder{class=\"h-8\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "subtle",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "card/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"subtle\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UCard v-bind=\"demoProps\">\n    <template #header>\n      <Placeholder class=\"h-8\" />\n    </template>\n    <Placeholder class=\"h-32\" />\n    <template #footer>\n      <Placeholder class=\"h-8\" />\n    </template>\n  </UCard>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b9d82794295adc826cfdd374fc7b2a3ccb2c80cce4567e81293c41bbc61ef463"
+  }
+]

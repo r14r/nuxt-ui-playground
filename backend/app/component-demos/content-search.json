@@ -1,0 +1,28 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/content/ContentSearchExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/content/ContentSearchExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContentNavigationItem } from '@nuxt/content'\n\nconst { data: files } = useLazyAsyncData('content-search-example', () => queryCollectionSearchSections('docs', {\n  ignoredTags: ['style']\n}), {\n  server: false\n})\n\nconst navigation = inject<Ref<ContentNavigationItem[]>>('navigation')\n\nconst searchTerm = ref('')\n</script>\n\n<template>\n  <ClientOnly>\n    <LazyUContentSearch\n      v-model:search-term=\"searchTerm\"\n      open\n      :autofocus=\"false\"\n      :files=\"files\"\n      :navigation=\"navigation\"\n      :fuse=\"{ resultLimit: 42 }\"\n    />\n  </ClientOnly>\n</template>",
+    "directive": "component-example",
+    "official_example": "content-search-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "catalog-renderer",
+    "generated_component": null,
+    "source_kind": "official-vue-example-needs-adapter",
+    "runtime_status": "ADAPTER REQUIRED",
+    "adapter_reasons": [
+      "Nuxt Content dependency",
+      "Nuxt-only useLazyAsyncData",
+      "Nuxt Content query API"
+    ],
+    "source_sha256": "0cd3b8f64e6b91ac2762095e2a0dd1ca2a4caf79df11280be9ba96177867afb2",
+    "sync_source": "github-archive"
+  }
+]

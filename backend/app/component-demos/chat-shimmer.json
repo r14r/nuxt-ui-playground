@@ -1,0 +1,73 @@
+[
+  {
+    "id": "text",
+    "title": "Text",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Text.",
+    "docs_anchor": "#text",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  text: 'Thinking...'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "text": "Thinking..."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-shimmer/text.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"text\": \"Thinking...\"\n})\n</script>\n\n<template>\n  <UChatShimmer v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "48292619a8b5bf159e7feac1f587c5950be36a4f484d95954b61aad80eb8a8aa"
+  },
+  {
+    "id": "duration",
+    "title": "Duration",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Duration.",
+    "docs_anchor": "#duration",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  text: 'Thinking...'\n  duration: 4\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "text": "Thinking...",
+      "duration": 4
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-shimmer/duration.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"text\": \"Thinking...\",\n  \"duration\": 4\n})\n</script>\n\n<template>\n  <UChatShimmer v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4a1eb4c45471ccd23978432099948c4fc3a6ac9406ff59c25bb88fe5a1ac6fbb"
+  },
+  {
+    "id": "spread",
+    "title": "Spread",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Spread.",
+    "docs_anchor": "#spread",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  text: 'Thinking...'\n  spread: 5\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "text": "Thinking...",
+      "spread": 5
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-shimmer/spread.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"text\": \"Thinking...\",\n  \"spread\": 5\n})\n</script>\n\n<template>\n  <UChatShimmer v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e8dbaefb70039902b09fd4e5e41273e0e23ef64f99504478e935daebe42207f8"
+  }
+]

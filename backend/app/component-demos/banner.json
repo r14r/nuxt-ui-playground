@@ -1,0 +1,180 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nclass: '!p-0'\nprops:\n  title: 'This is a banner with an important message.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "This is a banner with an important message."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "banner/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"This is a banner with an important message.\"\n})\n</script>\n\n<template>\n  <UBanner v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ee6a006a7ef9b7eae4e6366921289546ff441342f009dbb4b24e92b75783a77a"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nclass: '!p-0'\nignore:\n  - title\nprops:\n  icon: i-lucide-info\n  title: 'This is a banner with an icon.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-info",
+      "title": "This is a banner with an icon."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "banner/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-info\",\n  \"title\": \"This is a banner with an icon.\"\n})\n</script>\n\n<template>\n  <UBanner v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6e49a204b96c889b8c91fe1e809bb377b1a32f70f34fbccfb35a03e43fdb392f"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nclass: '!p-0'\nignore:\n  - icon\n  - title\nprops:\n  color: 'neutral'\n  icon: i-lucide-info\n  title: 'This is a banner with an icon.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "icon": "i-lucide-info",
+      "title": "This is a banner with an icon."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "banner/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"icon\": \"i-lucide-info\",\n  \"title\": \"This is a banner with an icon.\"\n})\n</script>\n\n<template>\n  <UBanner v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9c0f8d93c0b8b0b8f2b16c259f3361c976d9e9766f5014811605ef346a931a3f"
+  },
+  {
+    "id": "example",
+    "title": "Close",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Close.",
+    "docs_anchor": "#close",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/banner/BannerExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/banner/BannerExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { BannerProps } from '@nuxt/ui'\n\nconst { id = 'example' } = defineProps<{\n  id?: string\n  title?: string\n  color?: BannerProps['color']\n  closeIcon?: string\n}>()\n\nfunction onClose() {\n  localStorage.removeItem(`banner-${id}`)\n\n  setTimeout(() => {\n    document.querySelector('html')?.classList.remove('hide-banner')\n  }, 1000)\n}\n\nonBeforeMount(() => {\n  localStorage.removeItem(`banner-${id}`)\n})\n</script>\n\n<template>\n  <UBanner\n    :id=\"id\"\n    :title=\"title || 'This is a closable banner'\"\n    :color=\"color\"\n    :close-icon=\"closeIcon\"\n    close\n    @close=\"onClose\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "banner-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "banner/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "6707e916237a957de9bbeb39ca225e7cbc5e1eaa4aaa7e1ccf82308fa38f4623",
+    "generated_sha256": "412ec11fec5baae5096fa2ad873bd61203b4a75a9e450d8f5e1cccabed00c7c5",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "example-2",
+    "title": "Close Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Close Icon.",
+    "docs_anchor": "#close-icon",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/banner/BannerExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/banner/BannerExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { BannerProps } from '@nuxt/ui'\n\nconst { id = 'example' } = defineProps<{\n  id?: string\n  title?: string\n  color?: BannerProps['color']\n  closeIcon?: string\n}>()\n\nfunction onClose() {\n  localStorage.removeItem(`banner-${id}`)\n\n  setTimeout(() => {\n    document.querySelector('html')?.classList.remove('hide-banner')\n  }, 1000)\n}\n\nonBeforeMount(() => {\n  localStorage.removeItem(`banner-${id}`)\n})\n</script>\n\n<template>\n  <UBanner\n    :id=\"id\"\n    :title=\"title || 'This is a closable banner'\"\n    :color=\"color\"\n    :close-icon=\"closeIcon\"\n    close\n    @close=\"onClose\"\n  />\n</template>",
+    "directive": "component-example",
+    "official_example": "banner-example",
+    "preview": true,
+    "example_props": {
+      "title": "This is a closable banner with a custom close icon.",
+      "closeIcon": "i-lucide-x-circle"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "banner/example-2.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "6707e916237a957de9bbeb39ca225e7cbc5e1eaa4aaa7e1ccf82308fa38f4623",
+    "generated_sha256": "412ec11fec5baae5096fa2ad873bd61203b4a75a9e450d8f5e1cccabed00c7c5",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "actions",
+    "title": "Actions",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Actions.",
+    "docs_anchor": "#actions",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nclass: '!p-0'\nignore:\n  - title\n  - actions\n  - variant\nexternal:\n  - actions\nexternalTypes:\n  - ButtonProps[]\nprops:\n  title: 'This is a banner with actions.'\n  actions:\n    - label: Action 1\n      variant: outline\n    - label: Action 2\n      trailingIcon: i-lucide-arrow-right\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "This is a banner with actions.",
+      "actions": [
+        {
+          "label": "Action 1",
+          "variant": "outline"
+        },
+        {
+          "label": "Action 2",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "banner/actions.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"This is a banner with actions.\",\n  \"actions\": [{\"label\":\"Action 1\",\"variant\":\"outline\"},{\"label\":\"Action 2\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UBanner v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7ab768acc2ce6428a93330532d9ac7892cc123fc85579ef595cf74a1d090dc42"
+  },
+  {
+    "id": "link",
+    "title": "Link",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Link.",
+    "docs_anchor": "#link",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nclass: '!p-0'\noverflowHidden: true\nignore:\n  - title\n  - target\nprops:\n  to: 'https://nuxtlabs.com/'\n  target: '_blank'\n  title: 'NuxtLabs is joining Vercel!'\n  color: 'primary'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "to": "https://nuxtlabs.com/",
+      "target": "_blank",
+      "title": "NuxtLabs is joining Vercel!",
+      "color": "primary"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "banner/link.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"to\": \"https://nuxtlabs.com/\",\n  \"target\": \"_blank\",\n  \"title\": \"NuxtLabs is joining Vercel!\",\n  \"color\": \"primary\"\n})\n</script>\n\n<template>\n  <UBanner v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "74c039914fb392cc5facc9a4bf30fe3be5981910a19425da6e63cc3771b2e666"
+  }
+]

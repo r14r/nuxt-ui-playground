@@ -1,0 +1,14 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 component usage demo.",
+    "docs_anchor": "#usage",
+    "source_code": "<UApp />",
+    "directive": "fallback",
+    "official_example": null,
+    "runtime_mode": "catalog-renderer",
+    "generated_component": null
+  }
+]

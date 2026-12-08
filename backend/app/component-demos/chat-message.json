@@ -1,0 +1,272 @@
+[
+  {
+    "id": "parts",
+    "title": "Parts",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Parts.",
+    "docs_anchor": "#parts",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - role\n  - id\nprops:\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/parts.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "69ffe5ec120031cd8d5522cba2606997ac79782471d1d87cfd74b893b7c40a5a"
+  },
+  {
+    "id": "side",
+    "title": "Side",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Side.",
+    "docs_anchor": "#side",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - role\n  - id\nprops:\n  side: 'right'\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "side": "right",
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/side.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"side\": \"right\",\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6ea9f479ee6bfc2e4425e80e21b5a974e8459b817fd136e04fccf0b2331debbe"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - role\n  - id\nprops:\n  variant: 'soft'\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "soft",
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"soft\",\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bdf513e0acc2671560991749069d43143a58590bb56fc53b5772b8ddd01eb7ac"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - role\n  - id\nprops:\n  variant: 'soft'\n  color: 'primary'\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "soft",
+      "color": "primary",
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"soft\",\n  \"color\": \"primary\",\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2deca953ef92dca56d18b0bda1c25552964ff5285e20b412bae992f0a051db83"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - side\n  - variant\n  - role\n  - id\nprops:\n  icon: i-lucide-user\n  variant: 'soft'\n  side: 'right'\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-user",
+      "variant": "soft",
+      "side": "right",
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-user\",\n  \"variant\": \"soft\",\n  \"side\": \"right\",\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1d4921b14769cf6ffef471df315dd397f5dff58f0c6784f8ae1d3af64e1003b5"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - side\n  - variant\n  - role\n  - id\n  - avatar.loading\nprops:\n  avatar:\n    src: 'https://github.com/benjamincanac.png'\n    loading: lazy\n  variant: 'soft'\n  side: 'right'\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Hello! Tell me more about building AI chatbots with Nuxt UI.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "avatar": {
+        "src": "https://github.com/benjamincanac.png",
+        "loading": "lazy"
+      },
+      "variant": "soft",
+      "side": "right",
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Hello! Tell me more about building AI chatbots with Nuxt UI."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/avatar.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"avatar\": {\"src\":\"https://github.com/benjamincanac.png\",\"loading\":\"lazy\"},\n  \"variant\": \"soft\",\n  \"side\": \"right\",\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Hello! Tell me more about building AI chatbots with Nuxt UI.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "17c6b96c6a25fa91065b07b72d98209b4d5474b31e74cb958f6dcd82d881fa38"
+  },
+  {
+    "id": "avatar-2",
+    "title": "Avatar",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Avatar.",
+    "docs_anchor": "#avatar",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - parts\n  - role\n  - id\nprops:\n  avatar:\n    icon: i-lucide-bot\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design.'\n  role: 'assistant'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "avatar": {
+        "icon": "i-lucide-bot"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design."
+        }
+      ],
+      "role": "assistant",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/avatar-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"avatar\": {\"icon\":\"i-lucide-bot\"},\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design.\"}],\n  \"role\": \"assistant\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "adbbdfbcf2bfd5ad14cd55eb2fe8dd2d2dc2b55c26e8f533b166ac6231525932"
+  },
+  {
+    "id": "actions",
+    "title": "Actions",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Actions.",
+    "docs_anchor": "#actions",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - actions\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - parts\n  - actions\n  - role\n  - id\nprops:\n  actions:\n    - label: 'Copy to clipboard'\n      icon: i-lucide-copy\n  parts:\n    - type: 'text'\n      id: '1'\n      text: 'Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design.'\n  role: 'user'\n  id: '1'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "actions": [
+        {
+          "label": "Copy to clipboard",
+          "icon": "i-lucide-copy"
+        }
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "id": "1",
+          "text": "Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design."
+        }
+      ],
+      "role": "user",
+      "id": "1"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "chat-message/actions.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"actions\": [{\"label\":\"Copy to clipboard\",\"icon\":\"i-lucide-copy\"}],\n  \"parts\": [{\"type\":\"text\",\"id\":\"1\",\"text\":\"Nuxt UI offers several features for building AI chatbots including the ChatMessage, ChatMessages, and ChatPrompt components. Best practices include using the Chat class from AI SDK, implementing proper message styling with variants, and utilizing the built-in actions for message interactions. The components are fully customizable with theming support and responsive design.\"}],\n  \"role\": \"user\",\n  \"id\": \"1\"\n})\n</script>\n\n<template>\n  <UChatMessage v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "fecdbc52c355698f6e8dbfd03ee92e98081f59b9cb688a955fe5af50bfa5a289"
+  }
+]

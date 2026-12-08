@@ -1,0 +1,92 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nslots:\n  default: |\n\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" />\n    <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" />\n    <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" />\n---\n:u-avatar{src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\"}\n:u-avatar{src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\"}\n:u-avatar{src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "avatar-group/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n\n})\n</script>\n\n<template>\n  <UAvatarGroup v-bind=\"demoProps\">\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" />\n  <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" />\n  <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" />\n  </UAvatarGroup>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a16c6bc1d4032961b467f79a59133f4622f6cd7ede40c2a16d4fa2ba01860d3f"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nprops:\n  size: xl\nslots:\n  default: |\n\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\" />\n    <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\" />\n    <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\" />\n---\n:u-avatar{src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\"}\n:u-avatar{src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\"}\n:u-avatar{src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "avatar-group/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\"\n})\n</script>\n\n<template>\n  <UAvatarGroup v-bind=\"demoProps\">\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\" />\n  <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\" />\n  <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\" />\n  </UAvatarGroup>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2aa659081ec1af9a0426740af402216337187706e1af0ccec360661ad4ea608c"
+  },
+  {
+    "id": "max",
+    "title": "Max",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Max.",
+    "docs_anchor": "#max",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nprops:\n  max: 2\nslots:\n  default: |\n\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\" />\n    <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\" />\n    <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\" />\n---\n:u-avatar{src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\"}\n:u-avatar{src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\"}\n:u-avatar{src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "max": 2
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "avatar-group/max.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"max\": 2\n})\n</script>\n\n<template>\n  <UAvatarGroup v-bind=\"demoProps\">\n    <UAvatar src=\"https://github.com/benjamincanac.png\" alt=\"Benjamin Canac\" loading=\"lazy\" />\n  <UAvatar src=\"https://github.com/HugoRCD.png\" alt=\"Hugo Richard\" loading=\"lazy\" />\n  <UAvatar src=\"https://github.com/atinux.png\" alt=\"S\u00e9bastien Chopin\" loading=\"lazy\" />\n  </UAvatarGroup>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "998288a47116c9b3a5e7e817843fa040830fc949dca89fe7bc57ac8b559277ac"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nprops:\n  color: primary\nslots:\n  default: |\n\n    <UAvatar alt=\"Benjamin Canac\" />\n    <UAvatar alt=\"Hugo Richard\" />\n    <UAvatar alt=\"S\u00e9bastien Chopin\" />\n---\n:u-avatar{alt=\"Benjamin Canac\"}\n:u-avatar{alt=\"Hugo Richard\"}\n:u-avatar{alt=\"S\u00e9bastien Chopin\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "primary"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "avatar-group/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"primary\"\n})\n</script>\n\n<template>\n  <UAvatarGroup v-bind=\"demoProps\">\n    <UAvatar alt=\"Benjamin Canac\" />\n  <UAvatar alt=\"Hugo Richard\" />\n  <UAvatar alt=\"S\u00e9bastien Chopin\" />\n  </UAvatarGroup>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "cf7ee24a76643317fe1ee11fe409cc7cbb4560c215d790e85ce5902f3dd66716"
+  }
+]

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/content/ContentTocExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/content/ContentTocExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nconst route = useRoute()\n\nconst { data: page } = await useAsyncData(route.path, () => queryCollection('docs').path(route.path).first())\nif (!page.value) {\n  throw createError({ status: 404, statusText: 'Page not found', fatal: true })\n}\n</script>\n\n<template>\n  <UContentToc :links=\"page?.body?.toc?.links\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "content-toc-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "catalog-renderer",
+    "generated_component": null,
+    "source_kind": "official-vue-example-needs-adapter",
+    "runtime_status": "ADAPTER REQUIRED",
+    "adapter_reasons": [
+      "Nuxt Content query API",
+      "Nuxt-only createError"
+    ],
+    "source_sha256": "bbe11647ade54bbb4de47dbeb27606682cc237cdf28282ecd275f17a6a0cda87",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nhide:\n  - class\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - ContentTocLink[]\nprops:\n  title: 'On this page'\n  class: 'w-full'\n  links:\n  - id: usage\n    depth: 2\n    text: Usage\n    children:\n    - id: title\n      depth: 3\n      text: Title\n    - id: color\n      depth: 3\n      text: Color\n    - id: highlight\n      depth: 3\n      text: Highlight\n    - id: 'highlight-color'\n      depth: 3\n      text: Highlight Color\n    - id: 'highlight-variant'\n      depth: 3\n      text: Highlight Variant\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "On this page",
+      "class": "w-full",
+      "links": null
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-toc/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"On this page\",\n  \"class\": \"w-full\",\n  \"links\": null\n})\n</script>\n\n<template>\n  <UContentToc v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a755d92b6d7eec6349806fdceec6a064bef92b9ce4de23128901781d48677da2"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nhide:\n  - class\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - ContentTocLink[]\nprops:\n  color: 'neutral'\n  class: 'w-full'\n  links:\n    - id: usage\n      depth: 2\n      text: Usage\n      children:\n        - id: title\n          depth: 3\n          text: Title\n        - id: color\n          depth: 3\n          text: Color\n        - id: highlight\n          depth: 3\n          text: Highlight\n        - id: 'highlight-color'\n          depth: 3\n          text: Highlight Color\n        - id: 'highlight-variant'\n          depth: 3\n          text: Highlight Variant\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "class": "w-full",
+      "links": [
+        {
+          "id": "usage",
+          "depth": 2,
+          "text": "Usage",
+          "children": [
+            {
+              "id": "title",
+              "depth": 3,
+              "text": "Title"
+            },
+            {
+              "id": "color",
+              "depth": 3,
+              "text": "Color"
+            },
+            {
+              "id": "highlight",
+              "depth": 3,
+              "text": "Highlight"
+            },
+            {
+              "id": "highlight-color",
+              "depth": 3,
+              "text": "Highlight Color"
+            },
+            {
+              "id": "highlight-variant",
+              "depth": 3,
+              "text": "Highlight Variant"
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-toc/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"class\": \"w-full\",\n  \"links\": [{\"id\":\"usage\",\"depth\":2,\"text\":\"Usage\",\"children\":[{\"id\":\"title\",\"depth\":3,\"text\":\"Title\"},{\"id\":\"color\",\"depth\":3,\"text\":\"Color\"},{\"id\":\"highlight\",\"depth\":3,\"text\":\"Highlight\"},{\"id\":\"highlight-color\",\"depth\":3,\"text\":\"Highlight Color\"},{\"id\":\"highlight-variant\",\"depth\":3,\"text\":\"Highlight Variant\"}]}]\n})\n</script>\n\n<template>\n  <UContentToc v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7a7ede516323f548bf23e4681ad75fae92dfcfdb9e922dd8f4f5ffdb26c71b3a"
+  },
+  {
+    "id": "highlight",
+    "title": "Highlight",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight.",
+    "docs_anchor": "#highlight",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nhide:\n  - class\nignore:\n  - links\nexternal:\n  - links\nexternalTypes:\n  - ContentTocLink[]\nprops:\n  highlight: true\n  class: 'w-full'\n  links:\n    - id: usage\n      depth: 2\n      text: Usage\n      children:\n        - id: title\n          depth: 3\n          text: Title\n        - id: color\n          depth: 3\n          text: Color\n        - id: highlight\n          depth: 3\n          text: Highlight\n        - id: 'highlight-color'\n          depth: 3\n          text: Highlight Color\n        - id: 'highlight-variant'\n          depth: 3\n          text: Highlight Variant\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "highlight": true,
+      "class": "w-full",
+      "links": [
+        {
+          "id": "usage",
+          "depth": 2,
+          "text": "Usage",
+          "children": [
+            {
+              "id": "title",
+              "depth": 3,
+              "text": "Title"
+            },
+            {
+              "id": "color",
+              "depth": 3,
+              "text": "Color"
+            },
+            {
+              "id": "highlight",
+              "depth": 3,
+              "text": "Highlight"
+            },
+            {
+              "id": "highlight-color",
+              "depth": 3,
+              "text": "Highlight Color"
+            },
+            {
+              "id": "highlight-variant",
+              "depth": 3,
+              "text": "Highlight Variant"
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-toc/highlight.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"highlight\": true,\n  \"class\": \"w-full\",\n  \"links\": [{\"id\":\"usage\",\"depth\":2,\"text\":\"Usage\",\"children\":[{\"id\":\"title\",\"depth\":3,\"text\":\"Title\"},{\"id\":\"color\",\"depth\":3,\"text\":\"Color\"},{\"id\":\"highlight\",\"depth\":3,\"text\":\"Highlight\"},{\"id\":\"highlight-color\",\"depth\":3,\"text\":\"Highlight Color\"},{\"id\":\"highlight-variant\",\"depth\":3,\"text\":\"Highlight Variant\"}]}]\n})\n</script>\n\n<template>\n  <UContentToc v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "46a2877eb07f975d21805ad18a934d3fa82479f2f4e104e9c4c142a82fe0efe8"
+  },
+  {
+    "id": "highlight-color",
+    "title": "Highlight Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight Color.",
+    "docs_anchor": "#highlight-color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nhide:\n  - class\nignore:\n  - links\n  - highlight\nexternal:\n  - links\nexternalTypes:\n  - ContentTocLink[]\nprops:\n  highlight: true\n  highlightColor: 'neutral'\n  class: 'w-full'\n  links:\n    - id: usage\n      depth: 2\n      text: Usage\n      children:\n        - id: title\n          depth: 3\n          text: Title\n        - id: color\n          depth: 3\n          text: Color\n        - id: highlight\n          depth: 3\n          text: Highlight\n        - id: 'highlight-color'\n          depth: 3\n          text: Highlight Color\n        - id: 'highlight-variant'\n          depth: 3\n          text: Highlight Variant\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "highlight": true,
+      "highlightColor": "neutral",
+      "class": "w-full",
+      "links": [
+        {
+          "id": "usage",
+          "depth": 2,
+          "text": "Usage",
+          "children": [
+            {
+              "id": "title",
+              "depth": 3,
+              "text": "Title"
+            },
+            {
+              "id": "color",
+              "depth": 3,
+              "text": "Color"
+            },
+            {
+              "id": "highlight",
+              "depth": 3,
+              "text": "Highlight"
+            },
+            {
+              "id": "highlight-color",
+              "depth": 3,
+              "text": "Highlight Color"
+            },
+            {
+              "id": "highlight-variant",
+              "depth": 3,
+              "text": "Highlight Variant"
+            }
+          ]
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-toc/highlight-color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"highlight\": true,\n  \"highlightColor\": \"neutral\",\n  \"class\": \"w-full\",\n  \"links\": [{\"id\":\"usage\",\"depth\":2,\"text\":\"Usage\",\"children\":[{\"id\":\"title\",\"depth\":3,\"text\":\"Title\"},{\"id\":\"color\",\"depth\":3,\"text\":\"Color\"},{\"id\":\"highlight\",\"depth\":3,\"text\":\"Highlight\"},{\"id\":\"highlight-color\",\"depth\":3,\"text\":\"Highlight Color\"},{\"id\":\"highlight-variant\",\"depth\":3,\"text\":\"Highlight Variant\"}]}]\n})\n</script>\n\n<template>\n  <UContentToc v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c61b5b6ed698f6214283577c759e2ef51d65ff80915c65f4d9fd04057993f7c5"
+  },
+  {
+    "id": "highlight-variant",
+    "title": "Highlight Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight Variant.",
+    "docs_anchor": "#highlight-variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code{prefix=\"content\"}\n---\nprettier: true\ncollapse: true\nhide:\n  - class\nignore:\n  - links\n  - highlight\nexternal:\n  - links\nexternalTypes:\n  - ContentTocLink[]\nprops:\n  highlight: true\n  highlightColor: 'primary'\n  highlightVariant: 'circuit'\n  class: 'w-full'\n  links:\n    - id: usage\n      depth: 2\n      text: Usage\n      children:\n        - id: title\n          depth: 3\n          text: Title\n        - id: color\n          depth: 3\n          text: Color\n        - id: highlight\n          depth: 3\n          text: Highlight\n        - id: 'highlight-color'\n          depth: 3\n          text: Highlight Color\n        - id: 'highlight-variant'\n          depth: 3\n          text: Highlight Variant\n    - id: examples\n      depth: 2\n      text: Examples\n      children:\n        - id: within-a-page\n          depth: 3\n          text: Within a Page\n    - id: api\n      depth: 2\n      text: API\n      children:\n        - id: props\n          depth: 3\n          text: Props\n        - id: slots\n          depth: 3\n          text: Slots\n        - id: emits\n          depth: 3\n          text: Emits\n    - id: theme\n      depth: 2\n      text: Theme\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "highlight": true,
+      "highlightColor": "primary",
+      "highlightVariant": "circuit",
+      "class": "w-full",
+      "links": [
+        {
+          "id": "usage",
+          "depth": 2,
+          "text": "Usage",
+          "children": [
+            {
+              "id": "title",
+              "depth": 3,
+              "text": "Title"
+            },
+            {
+              "id": "color",
+              "depth": 3,
+              "text": "Color"
+            },
+            {
+              "id": "highlight",
+              "depth": 3,
+              "text": "Highlight"
+            },
+            {
+              "id": "highlight-color",
+              "depth": 3,
+              "text": "Highlight Color"
+            },
+            {
+              "id": "highlight-variant",
+              "depth": 3,
+              "text": "Highlight Variant"
+            }
+          ]
+        },
+        {
+          "id": "examples",
+          "depth": 2,
+          "text": "Examples",
+          "children": [
+            {
+              "id": "within-a-page",
+              "depth": 3,
+              "text": "Within a Page"
+            }
+          ]
+        },
+        {
+          "id": "api",
+          "depth": 2,
+          "text": "API",
+          "children": [
+            {
+              "id": "props",
+              "depth": 3,
+              "text": "Props"
+            },
+            {
+              "id": "slots",
+              "depth": 3,
+              "text": "Slots"
+            },
+            {
+              "id": "emits",
+              "depth": 3,
+              "text": "Emits"
+            }
+          ]
+        },
+        {
+          "id": "theme",
+          "depth": 2,
+          "text": "Theme"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "content-toc/highlight-variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"highlight\": true,\n  \"highlightColor\": \"primary\",\n  \"highlightVariant\": \"circuit\",\n  \"class\": \"w-full\",\n  \"links\": [{\"id\":\"usage\",\"depth\":2,\"text\":\"Usage\",\"children\":[{\"id\":\"title\",\"depth\":3,\"text\":\"Title\"},{\"id\":\"color\",\"depth\":3,\"text\":\"Color\"},{\"id\":\"highlight\",\"depth\":3,\"text\":\"Highlight\"},{\"id\":\"highlight-color\",\"depth\":3,\"text\":\"Highlight Color\"},{\"id\":\"highlight-variant\",\"depth\":3,\"text\":\"Highlight Variant\"}]},{\"id\":\"examples\",\"depth\":2,\"text\":\"Examples\",\"children\":[{\"id\":\"within-a-page\",\"depth\":3,\"text\":\"Within a Page\"}]},{\"id\":\"api\",\"depth\":2,\"text\":\"API\",\"children\":[{\"id\":\"props\",\"depth\":3,\"text\":\"Props\"},{\"id\":\"slots\",\"depth\":3,\"text\":\"Slots\"},{\"id\":\"emits\",\"depth\":3,\"text\":\"Emits\"}]},{\"id\":\"theme\",\"depth\":2,\"text\":\"Theme\"}]\n})\n</script>\n\n<template>\n  <UContentToc v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b1b04afab1fefc49c7ffc0a36cbe731b2d0547bcb7a466eff2065021d33f14d2"
+  }
+]

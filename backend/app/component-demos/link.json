@@ -1,0 +1,75 @@
+[
+  {
+    "id": "tag",
+    "title": "Tag",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Tag.",
+    "docs_anchor": "#tag",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  to: ''\n  as: 'button'\nslots:\n  default: Link\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "to": "",
+      "as": "button"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "link/tag.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"to\": \"\",\n  \"as\": \"button\"\n})\n</script>\n\n<template>\n  <ULink v-bind=\"demoProps\">\n    Link\n  </ULink>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "366ba599fddedfdccf6f56344ff255ded1c92cf0797a228c1c14efabc45cdf65"
+  },
+  {
+    "id": "style",
+    "title": "Style",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Style.",
+    "docs_anchor": "#style",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  to: /docs/components/link\nslots:\n  default: Link\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "to": "/docs/components/link"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "link/style.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"to\": \"/docs/components/link\"\n})\n</script>\n\n<template>\n  <ULink v-bind=\"demoProps\">\n    Link\n  </ULink>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "3e966396e24ace789ae310ceec383cfe6f16d14a85486ac6e6fc4251d9142877"
+  },
+  {
+    "id": "style-2",
+    "title": "Style",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Style.",
+    "docs_anchor": "#style",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - raw\nprops:\n  raw: true\n  to: /docs/components/link\n  activeClass: 'font-bold'\n  inactiveClass: 'text-muted'\nslots:\n  default: Link\n---\n\nLink\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "raw": true,
+      "to": "/docs/components/link",
+      "activeClass": "font-bold",
+      "inactiveClass": "text-muted"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "link/style-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"raw\": true,\n  \"to\": \"/docs/components/link\",\n  \"activeClass\": \"font-bold\",\n  \"inactiveClass\": \"text-muted\"\n})\n</script>\n\n<template>\n  <ULink v-bind=\"demoProps\">\n    Link\n  </ULink>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f0fd2bb5d04ec171ad6b6823ccfc2002cf1138202d783a8bab806700e0ecb924"
+  }
+]

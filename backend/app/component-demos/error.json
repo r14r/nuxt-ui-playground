@@ -1,0 +1,150 @@
+[
+  {
+    "id": "error",
+    "title": "Error",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Error.",
+    "docs_anchor": "#error",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprettier: true\nprops:\n  error:\n    status: 404\n    statusText: 'Page not found'\n    message: 'The page you are looking for does not exist.'\n  class: '!min-h-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "error": {
+        "status": 404,
+        "statusText": "Page not found",
+        "message": "The page you are looking for does not exist."
+      },
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "error/error.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"error\": {\"status\":404,\"statusText\":\"Page not found\",\"message\":\"The page you are looking for does not exist.\"},\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UError v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "03aa78a6d0fa2e1545f5fa2e446fb84a96dadb1efc9bf496c7b96c97d44b330e"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprettier: true\nignore:\n  - error.status\n  - error.statusText\n  - error.message\nprops:\n  icon: 'i-lucide-file-x'\n  error:\n    status: 404\n    statusText: 'Page not found'\n    message: 'The page you are looking for does not exist.'\n  class: '!min-h-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "icon": "i-lucide-file-x",
+      "error": {
+        "status": 404,
+        "statusText": "Page not found",
+        "message": "The page you are looking for does not exist."
+      },
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "error/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"icon\": \"i-lucide-file-x\",\n  \"error\": {\"status\":404,\"statusText\":\"Page not found\",\"message\":\"The page you are looking for does not exist.\"},\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UError v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "598431ef24c4607d78e2c22f435a9b9a645fca285c97f8c1ba634edcf4048749"
+  },
+  {
+    "id": "icon-2",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprettier: true\nignore:\n  - error.status\n  - error.statusText\n  - error.message\nprops:\n  error:\n    status: 404\n    statusText: 'Page not found'\n    message: 'The page you are looking for does not exist.'\n  class: '!min-h-96'\nslots:\n  leading: |\n\n    <img src=\"https://github.com/nuxt.png\" alt=\"Logo\" class=\"size-10 rounded-full\">\n---\n#leading\n:img{src=\"https://github.com/nuxt.png\" alt=\"Logo\" class=\"size-10 rounded-full\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "error": {
+        "status": 404,
+        "statusText": "Page not found",
+        "message": "The page you are looking for does not exist."
+      },
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "error/icon-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"error\": {\"status\":404,\"statusText\":\"Page not found\",\"message\":\"The page you are looking for does not exist.\"},\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UError v-bind=\"demoProps\">\n    <template #leading>\n      <img src=\"https://github.com/nuxt.png\" alt=\"Logo\" class=\"size-10 rounded-full\">\n    </template>\n  </UError>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f82e8bd146fa781ca8f2784edcb304ecf2959ccdc64ce1d46f8a80293d5a95a3"
+  },
+  {
+    "id": "clear",
+    "title": "Clear",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Clear.",
+    "docs_anchor": "#clear",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - error.status\n  - error.statusText\n  - error.message\n  - clear.color\n  - clear.size\n  - clear.icon\n  - clear.class\nprops:\n  clear:\n    color: neutral\n    size: xl\n    icon: i-lucide-arrow-left\n    class: 'rounded-full'\n  error:\n    status: 404\n    statusText: 'Page not found'\n    message: 'The page you are looking for does not exist.'\n  class: '!min-h-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "clear": {
+        "color": "neutral",
+        "size": "xl",
+        "icon": "i-lucide-arrow-left",
+        "class": "rounded-full"
+      },
+      "error": {
+        "status": 404,
+        "statusText": "Page not found",
+        "message": "The page you are looking for does not exist."
+      },
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "error/clear.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"clear\": {\"color\":\"neutral\",\"size\":\"xl\",\"icon\":\"i-lucide-arrow-left\",\"class\":\"rounded-full\"},\n  \"error\": {\"status\":404,\"statusText\":\"Page not found\",\"message\":\"The page you are looking for does not exist.\"},\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UError v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "434bdf4b9525124b2f153b812b8bb04177b7280c75a3c4704c43347f2b9a2384"
+  },
+  {
+    "id": "redirect",
+    "title": "Redirect",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Redirect.",
+    "docs_anchor": "#redirect",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - error.status\n  - error.statusText\n  - error.message\nprops:\n  redirect: '/docs/getting-started'\n  error:\n    status: 404\n    statusText: 'Page not found'\n    message: 'The page you are looking for does not exist.'\n  class: '!min-h-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "redirect": "/docs/getting-started",
+      "error": {
+        "status": 404,
+        "statusText": "Page not found",
+        "message": "The page you are looking for does not exist."
+      },
+      "class": "!min-h-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "error/redirect.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"redirect\": \"/docs/getting-started\",\n  \"error\": {\"status\":404,\"statusText\":\"Page not found\",\"message\":\"The page you are looking for does not exist.\"},\n  \"class\": \"!min-h-96\"\n})\n</script>\n\n<template>\n  <UError v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7046846e2ced258b21eb81718216f33f503d9b50602e6ad74a1caa105f47dfc5"
+  }
+]

@@ -1,0 +1,803 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a3a14217b0af15afcf47b8abeeab134cd9d990b8c471649f8c7d4c2dcf6ddff8"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a3a14217b0af15afcf47b8abeeab134cd9d990b8c471649f8c7d4c2dcf6ddff8"
+  },
+  {
+    "id": "multiple",
+    "title": "Multiple",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Multiple.",
+    "docs_anchor": "#multiple",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  multiple: true\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "multiple": true,
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/multiple.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"multiple\": true,\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0097b580742518a3dc475fd7e1a6f20ee11a705edd99a232570d57b11f4bce50"
+  },
+  {
+    "id": "nested",
+    "title": "Nested",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Nested.",
+    "docs_anchor": "#nested",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  nested: false\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "nested": false,
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/nested.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"nested\": false,\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9c03d66014aecdab154b088b7c8a10f3f74d7c82bc74f5c4c3200cf0554bc291"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  color: neutral\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b96ecb630f55be0e189bf7d3237d82ff7c5525a592c5a9f8f514195f327d0f72"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  size: xl\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "50a182524e383d49da9c9939d3154e34b77a565b4f2695045eed3f22a1c82f4b"
+  },
+  {
+    "id": "trailing-icon",
+    "title": "Trailing Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Trailing Icon.",
+    "docs_anchor": "#trailing-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  trailingIcon: 'i-lucide-arrow-down'\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          trailingIcon: 'i-lucide-chevron-down'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "trailingIcon": "i-lucide-arrow-down",
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "trailingIcon": "i-lucide-chevron-down",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/trailing-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"trailingIcon\": \"i-lucide-arrow-down\",\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"trailingIcon\":\"i-lucide-chevron-down\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6bb2be3b36df02752e8a80a19d117ab847758c105fa970e204f0e000297d82f1"
+  },
+  {
+    "id": "expanded-icon",
+    "title": "Expanded Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Expanded Icon.",
+    "docs_anchor": "#expanded-icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  expandedIcon: 'i-lucide-book-open'\n  collapsedIcon: 'i-lucide-book'\n  items:\n    - label: 'app/'\n      defaultExpanded: true\n      children:\n        - label: 'composables/'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components/'\n          defaultExpanded: true\n          children:\n            - label: 'Card.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n            - label: 'Button.vue'\n              icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "expandedIcon": "i-lucide-book-open",
+      "collapsedIcon": "i-lucide-book",
+      "items": [
+        {
+          "label": "app/",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables/",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components/",
+              "defaultExpanded": true,
+              "children": [
+                {
+                  "label": "Card.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                },
+                {
+                  "label": "Button.vue",
+                  "icon": "i-vscode-icons-file-type-vue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/expanded-icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"expandedIcon\": \"i-lucide-book-open\",\n  \"collapsedIcon\": \"i-lucide-book\",\n  \"items\": [{\"label\":\"app/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables/\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components/\",\"defaultExpanded\":true,\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "5f7cd22bc291eb65732668b8750973e68813253f643f10a3d6586b1b5603580a"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nhide:\n  - class\nignore:\n  - items\nexternal:\n  - items\nexternalTypes:\n  - TreeItem[]\nprops:\n  disabled: true\n  items:\n    - label: 'app'\n      icon: 'i-lucide-folder'\n      defaultExpanded: true\n      children:\n        - label: 'composables'\n          icon: 'i-lucide-folder'\n          children:\n            - label: 'useAuth.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n            - label: 'useUser.ts'\n              icon: 'i-vscode-icons-file-type-typescript'\n        - label: 'components'\n          icon: 'i-lucide-folder'\n          children:\n            - label: 'Home'\n              icon: 'i-lucide-folder'\n              children:\n                - label: 'Card.vue'\n                  icon: 'i-vscode-icons-file-type-vue'\n                - label: 'Button.vue'\n                  icon: 'i-vscode-icons-file-type-vue'\n    - label: 'app.vue'\n      icon: 'i-vscode-icons-file-type-vue'\n    - label: 'nuxt.config.ts'\n      icon: 'i-vscode-icons-file-type-nuxt'\n  class: 'w-60'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "items": [
+        {
+          "label": "app",
+          "icon": "i-lucide-folder",
+          "defaultExpanded": true,
+          "children": [
+            {
+              "label": "composables",
+              "icon": "i-lucide-folder",
+              "children": [
+                {
+                  "label": "useAuth.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                },
+                {
+                  "label": "useUser.ts",
+                  "icon": "i-vscode-icons-file-type-typescript"
+                }
+              ]
+            },
+            {
+              "label": "components",
+              "icon": "i-lucide-folder",
+              "children": [
+                {
+                  "label": "Home",
+                  "icon": "i-lucide-folder",
+                  "children": [
+                    {
+                      "label": "Card.vue",
+                      "icon": "i-vscode-icons-file-type-vue"
+                    },
+                    {
+                      "label": "Button.vue",
+                      "icon": "i-vscode-icons-file-type-vue"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "app.vue",
+          "icon": "i-vscode-icons-file-type-vue"
+        },
+        {
+          "label": "nuxt.config.ts",
+          "icon": "i-vscode-icons-file-type-nuxt"
+        }
+      ],
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "tree/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"items\": [{\"label\":\"app\",\"icon\":\"i-lucide-folder\",\"defaultExpanded\":true,\"children\":[{\"label\":\"composables\",\"icon\":\"i-lucide-folder\",\"children\":[{\"label\":\"useAuth.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"},{\"label\":\"useUser.ts\",\"icon\":\"i-vscode-icons-file-type-typescript\"}]},{\"label\":\"components\",\"icon\":\"i-lucide-folder\",\"children\":[{\"label\":\"Home\",\"icon\":\"i-lucide-folder\",\"children\":[{\"label\":\"Card.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"Button.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"}]}]}]},{\"label\":\"app.vue\",\"icon\":\"i-vscode-icons-file-type-vue\"},{\"label\":\"nuxt.config.ts\",\"icon\":\"i-vscode-icons-file-type-nuxt\"}],\n  \"class\": \"w-60\"\n})\n</script>\n\n<template>\n  <UTree v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9ec707d6ad903ea0371445310170f90935da70d5f663339aaa41b61bbaff6743"
+  },
+  {
+    "id": "model-value",
+    "title": "Control selected item(s)",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control selected item(s).",
+    "docs_anchor": "#control-selected-item-s",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeModelValueExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeModelValueExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items: TreeItem[] = [\n  {\n    label: 'app/',\n    defaultExpanded: true,\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n]\n\nconst value = ref()\n</script>\n\n<template>\n  <UTree v-model=\"value\" :items=\"items\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-model-value-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/model-value.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "9649dc31f7756ec3bd94d0e37adeb53337b662642aa5c6f47dad7b1226b4549b",
+    "generated_sha256": "b77a0bb7208136e7cd89b6a09b571928867a1dbfe12e0f70a4348d695d2e59bf",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "on-select",
+    "title": "Control selected item(s)",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control selected item(s).",
+    "docs_anchor": "#control-selected-item-s",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeOnSelectExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeOnSelectExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItemSelectEvent } from 'reka-ui'\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items: TreeItem[] = [\n  {\n    label: 'app/',\n    defaultExpanded: true,\n    onSelect: (e: Event) => {\n      e.preventDefault()\n    },\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n]\n\nfunction onSelect(e: TreeItemSelectEvent<TreeItem>) {\n  if (e.detail.originalEvent.type === 'click') {\n    e.preventDefault()\n  }\n}\n</script>\n\n<template>\n  <UTree :items=\"items\" @select=\"onSelect\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-on-select-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/on-select.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "a60885b2a005c58435db6e23d188e093a73ed7614d6dd2fdae1abb0fa5dd14ce",
+    "generated_sha256": "9d2bb8dd953dc97aed7637f09e964e5c1baea59a14a459890f2cb4b4da3540e9",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "expanded",
+    "title": "Control expanded items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control expanded items.",
+    "docs_anchor": "#control-expanded-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeExpandedExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeExpandedExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'app/',\n    id: 'app',\n    children: [\n      {\n        label: 'composables/',\n        id: 'app/composables',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        id: 'app/components',\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', id: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', id: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n] satisfies TreeItem[]\n\nconst expanded = ref(['app', 'app/composables'])\n</script>\n\n<template>\n  <UTree v-model:expanded=\"expanded\" :items=\"items\" :get-key=\"i => i.id\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-expanded-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/expanded.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "14b5302d403c730b89c0eb7f3ec7e2e28bcb8a25f0786f31806bf539af67f485",
+    "generated_sha256": "ff28c37e1c6389a249cb2238da6533b26d6c96086d4fa4ef14cd43ce221b41e2",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "on-toggle",
+    "title": "Control expanded items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control expanded items.",
+    "docs_anchor": "#control-expanded-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeOnToggleExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeOnToggleExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItemToggleEvent } from 'reka-ui'\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items: TreeItem[] = [\n  {\n    label: 'app/',\n    defaultExpanded: true,\n    onToggle: (e: Event) => {\n      e.preventDefault()\n    },\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n]\n\nfunction onToggle(e: TreeItemToggleEvent<TreeItem>) {\n  if (e.detail.originalEvent.type === 'keydown') {\n    e.preventDefault()\n  }\n}\n</script>\n\n<template>\n  <UTree :items=\"items\" @toggle=\"onToggle\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-on-toggle-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/on-toggle.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "caea131d691d058990958ce7aec1ee6dc18ff204705dd0910e2e67320f775820",
+    "generated_sha256": "782b83a81ca4b5e807e5d45e4d326c82357f992c62a4d3148ecbe6e536d1f68c",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "checkbox-items",
+    "title": "With checkbox in items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With checkbox in items.",
+    "docs_anchor": "#with-checkbox-in-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeCheckboxItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeCheckboxItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItemSelectEvent } from 'reka-ui'\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items: TreeItem[] = [\n  {\n    label: 'app/',\n    defaultExpanded: true,\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts' },\n          { label: 'useUser.ts' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue' },\n          { label: 'Button.vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue' },\n  { label: 'nuxt.config.ts' }\n]\n\nconst value = ref<(typeof items)>([])\n\nfunction onSelect(e: TreeItemSelectEvent<TreeItem>) {\n  if (e.detail.originalEvent.type === 'click') {\n    e.preventDefault()\n  }\n}\n</script>\n\n<template>\n  <UTree\n    v-model=\"value\"\n    :as=\"{ link: 'div' }\"\n    :items=\"items\"\n    multiple\n    propagate-select\n    bubble-select\n    @select=\"onSelect\"\n  >\n    <template #item-leading=\"{ selected, indeterminate, handleSelect }\">\n      <UCheckbox\n        :model-value=\"indeterminate ? 'indeterminate' : selected\"\n        tabindex=\"-1\"\n        @change=\"handleSelect\"\n        @click.stop\n      />\n    </template>\n  </UTree>\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-checkbox-items-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/checkbox-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "af7cae4b4df134710024a6105947e10c437558be4078658bdfb2008286369864",
+    "generated_sha256": "a86e0939e0b64faf93001efae0f52747495dfe05be1f0e0c21a2b2d9db69870b",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "drag-and-drop",
+    "title": "With drag and drop",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With drag and drop.",
+    "docs_anchor": "#with-drag-and-drop",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeDragAndDropExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeDragAndDropExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItem } from '@nuxt/ui'\nimport { useSortable } from '@vueuse/integrations/useSortable'\n\nconst items = shallowRef<TreeItem[]>([\n  {\n    label: 'app/',\n    defaultExpanded: true,\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n])\n\nfunction flatten(items: TreeItem[], parent = items): { item: TreeItem, parent: TreeItem[], index: number }[] {\n  return items.flatMap((item, index) => [\n    { item, parent, index },\n    ...(item.children?.length && item.defaultExpanded ? flatten(item.children, item.children) : [])\n  ])\n}\n\nfunction moveItem(oldIndex: number, newIndex: number) {\n  if (oldIndex === newIndex) return\n\n  const flat = flatten(items.value)\n  const source = flat[oldIndex]\n  const target = flat[newIndex]\n\n  if (!source || !target) return\n\n  const [moved] = source.parent.splice(source.index, 1)\n  if (!moved) return\n\n  const updatedFlat = flatten(items.value)\n  const updatedTarget = updatedFlat.find(({ item }) => item === target.item)\n  if (!updatedTarget) return\n\n  const insertIndex = oldIndex < newIndex ? updatedTarget.index + 1 : updatedTarget.index\n  updatedTarget.parent.splice(insertIndex, 0, moved)\n}\n\nconst tree = useTemplateRef<HTMLElement>('tree')\n\nuseSortable(tree, items, {\n  animation: 150,\n  ghostClass: 'opacity-50',\n  onUpdate: (e: any) => moveItem(e.oldIndex, e.newIndex)\n})\n</script>\n\n<template>\n  <UTree ref=\"tree\" :nested=\"false\" :unmount-on-hide=\"false\" :items=\"items\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-drag-and-drop-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/drag-and-drop.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "dc12157de1d3e6775b222d0e0207eaba418e067276b91453cd442d0f4c93aef7",
+    "generated_sha256": "33fda5ef81b11a4cdc2c5476f489b3a9230355c1652f5ae841f953c08a8a0efe",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "virtualize",
+    "title": "With virtualization",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With virtualization.",
+    "docs_anchor": "#with-virtualization",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeVirtualizeExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeVirtualizeExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items: TreeItem[] = Array(1000).fill(0).map((_, i) => ({\n  label: `Item ${i + 1}`,\n  children: [\n    { label: `Child ${i + 1}-1`, icon: 'i-lucide-file' },\n    { label: `Child ${i + 1}-2`, icon: 'i-lucide-file' }\n  ]\n}))\n</script>\n\n<template>\n  <UTree virtualize :items=\"items\" class=\"h-80\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-virtualize-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/virtualize.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "0ebee9a8832415ed143d00f15b3c99699db9a6f352c6839a4da64173f73ca39e",
+    "generated_sha256": "d9b2bd6bedda5ac70738e81ba4e209fb380029fca46cb4cc3704b1f06c6625c9",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/tree/TreeCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/tree/TreeCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { TreeItem } from '@nuxt/ui'\n\nconst items = [\n  {\n    label: 'app/',\n    slot: 'app' as const,\n    defaultExpanded: true,\n    children: [\n      {\n        label: 'composables/',\n        children: [\n          { label: 'useAuth.ts', icon: 'i-vscode-icons-file-type-typescript' },\n          { label: 'useUser.ts', icon: 'i-vscode-icons-file-type-typescript' }\n        ]\n      },\n      {\n        label: 'components/',\n        defaultExpanded: true,\n        children: [\n          { label: 'Card.vue', icon: 'i-vscode-icons-file-type-vue' },\n          { label: 'Button.vue', icon: 'i-vscode-icons-file-type-vue' }\n        ]\n      }\n    ]\n  },\n  { label: 'app.vue', icon: 'i-vscode-icons-file-type-vue' },\n  { label: 'nuxt.config.ts', icon: 'i-vscode-icons-file-type-nuxt' }\n] satisfies TreeItem[]\n</script>\n\n<template>\n  <UTree :items=\"items\">\n    <template #app=\"{ item }\">\n      <p class=\"italic font-bold\">\n        {{ item.label }}\n      </p>\n    </template>\n  </UTree>\n</template>",
+    "directive": "component-example",
+    "official_example": "tree-custom-slot-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-60"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "tree/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f6d61e1f5c54605d5c2f60458ccb0aa632fbcd7779ca28f2e30f04ed9fbcdde0",
+    "generated_sha256": "80a6cfbec0d3705ae0cc0a9cbf4b585f4436d4499a40c7b05276c4821801f196",
+    "sync_source": "github-archive"
+  }
+]

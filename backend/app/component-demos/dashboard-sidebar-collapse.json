@@ -1,0 +1,25 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - variant\nprops:\n  variant: 'subtle'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "variant": "subtle"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "dashboard-sidebar-collapse/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"variant\": \"subtle\"\n})\n</script>\n\n<template>\n  <UDashboardSidebarCollapse v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "590a322e65fffeacca3855ab22b770f18b3d63c8477636ffd9199008895b45d7"
+  }
+]

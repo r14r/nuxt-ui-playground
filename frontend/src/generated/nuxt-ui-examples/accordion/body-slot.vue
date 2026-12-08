@@ -1,0 +1,28 @@
+<script setup lang="ts">
+// @ts-nocheck
+
+import type { AccordionItem } from '@nuxt/ui'
+
+const items: AccordionItem[] = [
+  {
+    label: 'Icons',
+    icon: 'i-lucide-smile'
+  },
+  {
+    label: 'Colors',
+    icon: 'i-lucide-swatch-book'
+  },
+  {
+    label: 'Components',
+    icon: 'i-lucide-box'
+  }
+]
+</script>
+
+<template>
+  <UAccordion :items="items">
+    <template #body="{ item }">
+      This is the {{ item.label }} panel.
+    </template>
+  </UAccordion>
+</template>

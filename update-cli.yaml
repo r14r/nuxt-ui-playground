@@ -1,48 +1,142 @@
 schemaVersion: 2
+
 project:
-  name: GitHub Pages Documentation Template
-  slug: github-pages-template
-  type: generic
+  name: nuxtui-lab
+  type: docker-compose
+  description: Vue 3 + Nuxt UI + FastAPI lab installed by update-cli into ROOT/current
 
-workflows:
-  bootstrap:
-    tasks: [bootstrap]
-  setup:
-    tasks: [setup]
-  precommit:
-    tasks: [precommit]
-  test:
-    tasks: [test]
-  build:
-    tasks: [build]
-  ci:
-    tasks: [ci]
+defaults:
+  timeout: 60m
+  failFast: true
 
-tasks:
-  bootstrap:
-    steps:
-      - id: bootstrap
-        shell: just bootstrap
-  setup:
-    steps:
-      - id: setup
-        shell: just setup
-  precommit:
-    steps:
-      - id: precommit
-        shell: just precommit
-  test:
-    steps:
-      - id: test
-        shell: just test
-  build:
-    steps:
-      - id: build
-        shell: just build
-  ci:
-    steps:
-      - id: ci
-        shell: just ci
+requirements:
+  commands:
+    - docker
+    - python3
+    - just
+  optionalCommands:
+    - curl
+    - nvidia-cli
 
 run:
-  command: just run
+  description: Show Docker Compose service status from the installed current release
+  cwd: .
+  command: docker compose --env-file ../.env -f docker-compose.yaml ps
+
+workflows:
+  setup:
+    description: Rebuild the complete stack from scratch using just rebuild, then show status
+    tasks: [rebuild, status]
+  ci:
+    description: Validate project configuration and build all Docker images
+    tasks: [build]
+  build:
+    description: Build all Docker Compose images
+    tasks: [build]
+  install:
+    description: Start the stack while preserving ROOT/data
+    tasks: [install, status]
+  clean:
+    description: Stop containers without deleting ROOT/data
+    tasks: [clean]
+
+tasks:
+  prepare:
+    description: Synchronize ROOT/.env from current/.env.example without overwriting custom values
+    steps:
+      - id: ensure-env
+        name: Synchronize persistent environment
+        shell: python3 scripts/sync_env.py
+
+  data-check:
+    description: Verify ROOT/data using DATA_DIR=../data
+    requires: [prepare]
+    steps:
+      - id: check-data
+        name: Check persistent data directories
+        shell: python3 scripts/data_manager.py check
+
+  migration-check:
+    description: Detect legacy data that would require a manual migration; never copies or modifies data
+    requires: [data-check]
+    steps:
+      - id: migration-check
+        name: Check whether legacy data migration is recommended
+        shell: python3 scripts/data_manager.py migration-check
+
+  nvidia-config:
+    description: Create persistent ROOT/config/nvidia-config.json with NVIDIA model details and API keys
+    requires: [migration-check]
+    steps:
+      - id: nvidia-config
+        name: Create NVIDIA model configuration
+        shell: python3 scripts/export_nvidia_config.py
+
+  sync-demos:
+    description: Validate the bundled version-pinned Nuxt UI documentation snapshot
+    requires: [nvidia-config]
+    steps:
+      - id: sync-demos
+        name: Validate bundled Nuxt UI documentation demos
+        shell: python3 scripts/sync_nuxt_ui_demos.py --offline --strict
+
+  component-audit:
+    description: Verify Nuxt UI component links and explicit LiveDemo/demo-catalog coverage
+    requires: [sync-demos]
+    steps:
+      - id: component-audit
+        name: Audit Nuxt UI component catalog
+        shell: python3 scripts/component_audit.py
+
+  console-log-audit:
+    description: Reject frontend/backend console status messages containing START or END
+    requires: [component-audit]
+    steps:
+      - id: console-log-audit
+        name: Audit console status logging
+        shell: python3 scripts/console_log_audit.py
+
+  validate:
+    description: Validate Docker Compose using persistent ROOT/.env
+    requires: [console-log-audit]
+    steps:
+      - id: compose-config
+        name: Validate Docker Compose configuration
+        shell: docker compose --env-file ../.env -f docker-compose.yaml config >/dev/null
+
+  build:
+    description: Export NVIDIA configuration and build backend/frontend Docker images from ROOT/current
+    requires: [validate]
+    steps:
+      - id: compose-build
+        name: Build Docker Compose images
+        shell: docker compose --env-file ../.env -f docker-compose.yaml build
+
+  install:
+    description: Start application and AI services without replacing persistent ROOT/data
+    requires: [build]
+    steps:
+      - id: compose-up
+        name: Start Docker Compose stack
+        shell: docker compose --env-file ../.env -f docker-compose.yaml up -d
+
+  rebuild:
+    description: Perform a full clean rebuild using the project justfile
+    steps:
+      - id: just-rebuild
+        name: Rebuild complete Docker Compose stack
+        shell: just rebuild
+
+  status:
+    description: Show resulting service status
+    steps:
+      - id: compose-ps
+        name: Docker Compose status
+        shell: docker compose --env-file ../.env -f docker-compose.yaml ps
+
+  clean:
+    description: Stop and remove containers while preserving ROOT/data
+    steps:
+      - id: compose-down
+        name: Stop Docker Compose stack
+        shell: docker compose --env-file ../.env -f docker-compose.yaml down

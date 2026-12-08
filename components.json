@@ -1,0 +1,1074 @@
+[
+  {
+    "name": "App",
+    "component": "UApp",
+    "category": "Layout",
+    "slug": "app",
+    "description": "A wrapper to provide global configuration, toasts and tooltips to your app.",
+    "source_path": "src/runtime/components/App.vue"
+  },
+  {
+    "name": "Container",
+    "component": "UContainer",
+    "category": "Layout",
+    "slug": "container",
+    "description": "A layout element to center and constrain the width of your content.",
+    "source_path": "src/runtime/components/Container.vue"
+  },
+  {
+    "name": "Error",
+    "component": "UError",
+    "category": "Layout",
+    "slug": "error",
+    "description": "A pre-built error component with NuxtError support.",
+    "source_path": "src/runtime/components/Error.vue"
+  },
+  {
+    "name": "Footer",
+    "component": "UFooter",
+    "category": "Layout",
+    "slug": "footer",
+    "description": "A responsive footer for your site links and legal notices.",
+    "source_path": "src/runtime/components/Footer.vue"
+  },
+  {
+    "name": "Header",
+    "component": "UHeader",
+    "category": "Layout",
+    "slug": "header",
+    "description": "A responsive header for your site navigation.",
+    "source_path": "src/runtime/components/Header.vue"
+  },
+  {
+    "name": "Main",
+    "component": "UMain",
+    "category": "Layout",
+    "slug": "main",
+    "description": "A main element that fills the available viewport height.",
+    "source_path": "src/runtime/components/Main.vue"
+  },
+  {
+    "name": "Sidebar",
+    "component": "USidebar",
+    "category": "Layout",
+    "slug": "sidebar",
+    "description": "A collapsible sidebar with multiple visual variants.",
+    "source_path": "src/runtime/components/Sidebar.vue"
+  },
+  {
+    "name": "Splitter",
+    "component": "USplitter",
+    "category": "Layout",
+    "slug": "splitter",
+    "description": "A set of resizable panels separated by draggable handles.",
+    "source_path": "src/runtime/components/Splitter.vue"
+  },
+  {
+    "name": "Theme",
+    "component": "UTheme",
+    "category": "Layout",
+    "slug": "theme",
+    "description": "A headless component to theme child components.",
+    "source_path": "src/runtime/components/Theme.vue"
+  },
+  {
+    "name": "Alert",
+    "component": "UAlert",
+    "category": "Element",
+    "slug": "alert",
+    "description": "A callout to draw the user's attention.",
+    "source_path": "src/runtime/components/Alert.vue"
+  },
+  {
+    "name": "Avatar",
+    "component": "UAvatar",
+    "category": "Element",
+    "slug": "avatar",
+    "description": "An img element with fallback and Nuxt Image support.",
+    "source_path": "src/runtime/components/Avatar.vue"
+  },
+  {
+    "name": "AvatarGroup",
+    "component": "UAvatarGroup",
+    "category": "Element",
+    "slug": "avatar-group",
+    "description": "Stack multiple avatars in a group.",
+    "source_path": "src/runtime/components/AvatarGroup.vue"
+  },
+  {
+    "name": "Badge",
+    "component": "UBadge",
+    "category": "Element",
+    "slug": "badge",
+    "description": "A short text to represent a status or a category.",
+    "source_path": "src/runtime/components/Badge.vue"
+  },
+  {
+    "name": "Banner",
+    "component": "UBanner",
+    "category": "Element",
+    "slug": "banner",
+    "description": "Display a banner at the top of your website to inform users about important information.",
+    "source_path": "src/runtime/components/Banner.vue"
+  },
+  {
+    "name": "Button",
+    "component": "UButton",
+    "category": "Element",
+    "slug": "button",
+    "description": "A button element that can act as a link or trigger an action.",
+    "source_path": "src/runtime/components/Button.vue"
+  },
+  {
+    "name": "Calendar",
+    "component": "UCalendar",
+    "category": "Element",
+    "slug": "calendar",
+    "description": "A calendar component for selecting single dates, multiple dates or date ranges.",
+    "source_path": "src/runtime/components/Calendar.vue"
+  },
+  {
+    "name": "Card",
+    "component": "UCard",
+    "category": "Element",
+    "slug": "card",
+    "description": "Display content in a card with a header, body and footer.",
+    "source_path": "src/runtime/components/Card.vue"
+  },
+  {
+    "name": "Chip",
+    "component": "UChip",
+    "category": "Element",
+    "slug": "chip",
+    "description": "An indicator of a numeric value or a state.",
+    "source_path": "src/runtime/components/Chip.vue"
+  },
+  {
+    "name": "Collapsible",
+    "component": "UCollapsible",
+    "category": "Element",
+    "slug": "collapsible",
+    "description": "A collapsible element to toggle visibility of its content.",
+    "source_path": "src/runtime/components/Collapsible.vue"
+  },
+  {
+    "name": "FieldGroup",
+    "component": "UFieldGroup",
+    "category": "Element",
+    "slug": "field-group",
+    "description": "Group multiple button-like elements together.",
+    "source_path": "src/runtime/components/FieldGroup.vue"
+  },
+  {
+    "name": "Icon",
+    "component": "UIcon",
+    "category": "Element",
+    "slug": "icon",
+    "description": "A component to display any icon from Iconify or another component.",
+    "source_path": "src/runtime/components/Icon.vue"
+  },
+  {
+    "name": "Kbd",
+    "component": "UKbd",
+    "category": "Element",
+    "slug": "kbd",
+    "description": "A kbd element to display a keyboard key.",
+    "source_path": "src/runtime/components/Kbd.vue"
+  },
+  {
+    "name": "Progress",
+    "component": "UProgress",
+    "category": "Element",
+    "slug": "progress",
+    "description": "An indicator showing the progress of a task.",
+    "source_path": "src/runtime/components/Progress.vue"
+  },
+  {
+    "name": "ProgressGroup",
+    "component": "UProgressGroup",
+    "category": "Element",
+    "slug": "progress-group",
+    "description": "A progress bar split into multiple segments that add up to a total.",
+    "source_path": "src/runtime/components/ProgressGroup.vue"
+  },
+  {
+    "name": "Separator",
+    "component": "USeparator",
+    "category": "Element",
+    "slug": "separator",
+    "description": "Separates content horizontally or vertically.",
+    "source_path": "src/runtime/components/Separator.vue"
+  },
+  {
+    "name": "Skeleton",
+    "component": "USkeleton",
+    "category": "Element",
+    "slug": "skeleton",
+    "description": "A placeholder to show while content is loading.",
+    "source_path": "src/runtime/components/Skeleton.vue"
+  },
+  {
+    "name": "Toggle",
+    "component": "UToggle",
+    "category": "Element",
+    "slug": "toggle",
+    "description": "A button that can be pressed on or off.",
+    "source_path": "src/runtime/components/Toggle.vue"
+  },
+  {
+    "name": "ToggleGroup",
+    "component": "UToggleGroup",
+    "category": "Element",
+    "slug": "toggle-group",
+    "description": "A set of buttons that can be pressed on or off.",
+    "source_path": "src/runtime/components/ToggleGroup.vue"
+  },
+  {
+    "name": "Checkbox",
+    "component": "UCheckbox",
+    "category": "Form",
+    "slug": "checkbox",
+    "description": "An input element to toggle between checked and unchecked states.",
+    "source_path": "src/runtime/components/Checkbox.vue"
+  },
+  {
+    "name": "CheckboxGroup",
+    "component": "UCheckboxGroup",
+    "category": "Form",
+    "slug": "checkbox-group",
+    "description": "A set of checkboxes to select multiple options from a list.",
+    "source_path": "src/runtime/components/CheckboxGroup.vue"
+  },
+  {
+    "name": "ColorPicker",
+    "component": "UColorPicker",
+    "category": "Form",
+    "slug": "color-picker",
+    "description": "A component to select a color.",
+    "source_path": "src/runtime/components/ColorPicker.vue"
+  },
+  {
+    "name": "FileUpload",
+    "component": "UFileUpload",
+    "category": "Form",
+    "slug": "file-upload",
+    "description": "An input element to upload files.",
+    "source_path": "src/runtime/components/FileUpload.vue"
+  },
+  {
+    "name": "Form",
+    "component": "UForm",
+    "category": "Form",
+    "slug": "form",
+    "description": "A form component with built-in validation and submission handling.",
+    "source_path": "src/runtime/components/Form.vue"
+  },
+  {
+    "name": "FormField",
+    "component": "UFormField",
+    "category": "Form",
+    "slug": "form-field",
+    "description": "A wrapper for form elements that provides validation and error handling.",
+    "source_path": "src/runtime/components/FormField.vue"
+  },
+  {
+    "name": "Input",
+    "component": "UInput",
+    "category": "Form",
+    "slug": "input",
+    "description": "An input element to enter text.",
+    "source_path": "src/runtime/components/Input.vue"
+  },
+  {
+    "name": "InputDate",
+    "component": "UInputDate",
+    "category": "Form",
+    "slug": "input-date",
+    "description": "An input component for date selection.",
+    "source_path": "src/runtime/components/InputDate.vue"
+  },
+  {
+    "name": "InputMenu",
+    "component": "UInputMenu",
+    "category": "Form",
+    "slug": "input-menu",
+    "description": "An autocomplete input with real-time suggestions.",
+    "source_path": "src/runtime/components/InputMenu.vue"
+  },
+  {
+    "name": "InputNumber",
+    "component": "UInputNumber",
+    "category": "Form",
+    "slug": "input-number",
+    "description": "An input for numerical values with a customizable range.",
+    "source_path": "src/runtime/components/InputNumber.vue"
+  },
+  {
+    "name": "InputRating",
+    "component": "UInputRating",
+    "category": "Form",
+    "slug": "input-rating",
+    "description": "A component to display and collect ratings from users.",
+    "source_path": "src/runtime/components/InputRating.vue"
+  },
+  {
+    "name": "InputTags",
+    "component": "UInputTags",
+    "category": "Form",
+    "slug": "input-tags",
+    "description": "An input element that displays interactive tags.",
+    "source_path": "src/runtime/components/InputTags.vue"
+  },
+  {
+    "name": "InputTime",
+    "component": "UInputTime",
+    "category": "Form",
+    "slug": "input-time",
+    "description": "An input for selecting a time.",
+    "source_path": "src/runtime/components/InputTime.vue"
+  },
+  {
+    "name": "Listbox",
+    "component": "UListbox",
+    "category": "Form",
+    "slug": "listbox",
+    "description": "A selectable list of items with search, virtualization and rich item rendering.",
+    "source_path": "src/runtime/components/Listbox.vue"
+  },
+  {
+    "name": "PinInput",
+    "component": "UPinInput",
+    "category": "Form",
+    "slug": "pin-input",
+    "description": "An input element to enter a pin.",
+    "source_path": "src/runtime/components/PinInput.vue"
+  },
+  {
+    "name": "RadioGroup",
+    "component": "URadioGroup",
+    "category": "Form",
+    "slug": "radio-group",
+    "description": "A set of radio buttons to select a single option from a list.",
+    "source_path": "src/runtime/components/RadioGroup.vue"
+  },
+  {
+    "name": "Select",
+    "component": "USelect",
+    "category": "Form",
+    "slug": "select",
+    "description": "A select element to choose from a list of options.",
+    "source_path": "src/runtime/components/Select.vue"
+  },
+  {
+    "name": "SelectMenu",
+    "component": "USelectMenu",
+    "category": "Form",
+    "slug": "select-menu",
+    "description": "An advanced searchable select element.",
+    "source_path": "src/runtime/components/SelectMenu.vue"
+  },
+  {
+    "name": "Slider",
+    "component": "USlider",
+    "category": "Form",
+    "slug": "slider",
+    "description": "An input to select a numeric value within a range.",
+    "source_path": "src/runtime/components/Slider.vue"
+  },
+  {
+    "name": "Switch",
+    "component": "USwitch",
+    "category": "Form",
+    "slug": "switch",
+    "description": "A control that toggles between two states.",
+    "source_path": "src/runtime/components/Switch.vue"
+  },
+  {
+    "name": "Textarea",
+    "component": "UTextarea",
+    "category": "Form",
+    "slug": "textarea",
+    "description": "A textarea element to input multi-line text.",
+    "source_path": "src/runtime/components/Textarea.vue"
+  },
+  {
+    "name": "Accordion",
+    "component": "UAccordion",
+    "category": "Data",
+    "slug": "accordion",
+    "description": "A stacked set of collapsible panels.",
+    "source_path": "src/runtime/components/Accordion.vue"
+  },
+  {
+    "name": "Carousel",
+    "component": "UCarousel",
+    "category": "Data",
+    "slug": "carousel",
+    "description": "A carousel with motion and swipe built using Embla.",
+    "source_path": "src/runtime/components/Carousel.vue"
+  },
+  {
+    "name": "Chart",
+    "component": "UChart",
+    "category": "Data",
+    "slug": "chart",
+    "description": "A chart to visualize data as lines, areas, bars or a donut.",
+    "source_path": "src/runtime/components/Chart.vue"
+  },
+  {
+    "name": "Empty",
+    "component": "UEmpty",
+    "category": "Data",
+    "slug": "empty",
+    "description": "A component to display an empty state.",
+    "source_path": "src/runtime/components/Empty.vue"
+  },
+  {
+    "name": "Marquee",
+    "component": "UMarquee",
+    "category": "Data",
+    "slug": "marquee",
+    "description": "A component to create infinite scrolling content.",
+    "source_path": "src/runtime/components/Marquee.vue"
+  },
+  {
+    "name": "ScrollArea",
+    "component": "UScrollArea",
+    "category": "Data",
+    "slug": "scroll-area",
+    "description": "A flexible scroll container with virtualization support.",
+    "source_path": "src/runtime/components/ScrollArea.vue"
+  },
+  {
+    "name": "Table",
+    "component": "UTable",
+    "category": "Data",
+    "slug": "table",
+    "description": "A responsive table element to display data in rows and columns.",
+    "source_path": "src/runtime/components/Table.vue"
+  },
+  {
+    "name": "Timeline",
+    "component": "UTimeline",
+    "category": "Data",
+    "slug": "timeline",
+    "description": "A component that displays a sequence of events with dates, titles, icons or avatars.",
+    "source_path": "src/runtime/components/Timeline.vue"
+  },
+  {
+    "name": "Tree",
+    "component": "UTree",
+    "category": "Data",
+    "slug": "tree",
+    "description": "A tree view component to display and interact with hierarchical data structures.",
+    "source_path": "src/runtime/components/Tree.vue"
+  },
+  {
+    "name": "User",
+    "component": "UUser",
+    "category": "Data",
+    "slug": "user",
+    "description": "Display user information with name, description and avatar.",
+    "source_path": "src/runtime/components/User.vue"
+  },
+  {
+    "name": "Breadcrumb",
+    "component": "UBreadcrumb",
+    "category": "Navigation",
+    "slug": "breadcrumb",
+    "description": "A hierarchy of links to navigate through a website.",
+    "source_path": "src/runtime/components/Breadcrumb.vue"
+  },
+  {
+    "name": "CommandPalette",
+    "component": "UCommandPalette",
+    "category": "Navigation",
+    "slug": "command-palette",
+    "description": "A command palette with full-text search powered by Fuse.js for efficient fuzzy matching.",
+    "source_path": "src/runtime/components/CommandPalette.vue"
+  },
+  {
+    "name": "FooterColumns",
+    "component": "UFooterColumns",
+    "category": "Navigation",
+    "slug": "footer-columns",
+    "description": "A list of links as columns to display in your Footer.",
+    "source_path": "src/runtime/components/FooterColumns.vue"
+  },
+  {
+    "name": "Link",
+    "component": "ULink",
+    "category": "Navigation",
+    "slug": "link",
+    "description": "A wrapper around NuxtLink with extra props.",
+    "source_path": "src/runtime/components/Link.vue"
+  },
+  {
+    "name": "NavigationMenu",
+    "component": "UNavigationMenu",
+    "category": "Navigation",
+    "slug": "navigation-menu",
+    "description": "A list of links that can be displayed horizontally or vertically.",
+    "source_path": "src/runtime/components/NavigationMenu.vue"
+  },
+  {
+    "name": "Pagination",
+    "component": "UPagination",
+    "category": "Navigation",
+    "slug": "pagination",
+    "description": "A list of buttons or links to navigate through pages.",
+    "source_path": "src/runtime/components/Pagination.vue"
+  },
+  {
+    "name": "Stepper",
+    "component": "UStepper",
+    "category": "Navigation",
+    "slug": "stepper",
+    "description": "A set of steps that are used to indicate progress through a multi-step process.",
+    "source_path": "src/runtime/components/Stepper.vue"
+  },
+  {
+    "name": "Tabs",
+    "component": "UTabs",
+    "category": "Navigation",
+    "slug": "tabs",
+    "description": "A set of tab panels that are displayed one at a time.",
+    "source_path": "src/runtime/components/Tabs.vue"
+  },
+  {
+    "name": "ContextMenu",
+    "component": "UContextMenu",
+    "category": "Overlay",
+    "slug": "context-menu",
+    "description": "A menu to display actions when right-clicking on an element.",
+    "source_path": "src/runtime/components/ContextMenu.vue"
+  },
+  {
+    "name": "Drawer",
+    "component": "UDrawer",
+    "category": "Overlay",
+    "slug": "drawer",
+    "description": "A drawer that smoothly slides in and out of the screen.",
+    "source_path": "src/runtime/components/Drawer.vue"
+  },
+  {
+    "name": "DropdownMenu",
+    "component": "UDropdownMenu",
+    "category": "Overlay",
+    "slug": "dropdown-menu",
+    "description": "A menu to display actions when clicking on an element.",
+    "source_path": "src/runtime/components/DropdownMenu.vue"
+  },
+  {
+    "name": "Modal",
+    "component": "UModal",
+    "category": "Overlay",
+    "slug": "modal",
+    "description": "A dialog window that can be used to display a message or request user input.",
+    "source_path": "src/runtime/components/Modal.vue"
+  },
+  {
+    "name": "Popover",
+    "component": "UPopover",
+    "category": "Overlay",
+    "slug": "popover",
+    "description": "A non-modal dialog that floats around a trigger element.",
+    "source_path": "src/runtime/components/Popover.vue"
+  },
+  {
+    "name": "Slideover",
+    "component": "USlideover",
+    "category": "Overlay",
+    "slug": "slideover",
+    "description": "A dialog that slides in from any side of the screen.",
+    "source_path": "src/runtime/components/Slideover.vue"
+  },
+  {
+    "name": "Toast",
+    "component": "UToast",
+    "category": "Overlay",
+    "slug": "toast",
+    "description": "A succinct message to provide information or feedback to the user.",
+    "source_path": "src/runtime/components/Toast.vue"
+  },
+  {
+    "name": "Tooltip",
+    "component": "UTooltip",
+    "category": "Overlay",
+    "slug": "tooltip",
+    "description": "A popup that reveals information when hovering over an element.",
+    "source_path": "src/runtime/components/Tooltip.vue"
+  },
+  {
+    "name": "AuthForm",
+    "component": "UAuthForm",
+    "category": "Page",
+    "slug": "auth-form",
+    "description": "A customizable Form to create login, register or password reset forms.",
+    "source_path": "src/runtime/components/AuthForm.vue"
+  },
+  {
+    "name": "BlogPost",
+    "component": "UBlogPost",
+    "category": "Page",
+    "slug": "blog-post",
+    "description": "A customizable article to display in a blog page.",
+    "source_path": "src/runtime/components/BlogPost.vue"
+  },
+  {
+    "name": "BlogPosts",
+    "component": "UBlogPosts",
+    "category": "Page",
+    "slug": "blog-posts",
+    "description": "Display a list of blog posts in a responsive grid layout.",
+    "source_path": "src/runtime/components/BlogPosts.vue"
+  },
+  {
+    "name": "ChangelogVersion",
+    "component": "UChangelogVersion",
+    "category": "Page",
+    "slug": "changelog-version",
+    "description": "A customizable article to display in a changelog.",
+    "source_path": "src/runtime/components/ChangelogVersion.vue"
+  },
+  {
+    "name": "ChangelogVersions",
+    "component": "UChangelogVersions",
+    "category": "Page",
+    "slug": "changelog-versions",
+    "description": "Display a list of changelog versions in a timeline.",
+    "source_path": "src/runtime/components/ChangelogVersions.vue"
+  },
+  {
+    "name": "Page",
+    "component": "UPage",
+    "category": "Page",
+    "slug": "page",
+    "description": "A grid layout for your pages with left and right columns.",
+    "source_path": "src/runtime/components/Page.vue"
+  },
+  {
+    "name": "PageAnchors",
+    "component": "UPageAnchors",
+    "category": "Page",
+    "slug": "page-anchors",
+    "description": "A list of anchors to be displayed in the page.",
+    "source_path": "src/runtime/components/PageAnchors.vue"
+  },
+  {
+    "name": "PageAside",
+    "component": "UPageAside",
+    "category": "Page",
+    "slug": "page-aside",
+    "description": "A sticky aside to display your page navigation.",
+    "source_path": "src/runtime/components/PageAside.vue"
+  },
+  {
+    "name": "PageBody",
+    "component": "UPageBody",
+    "category": "Page",
+    "slug": "page-body",
+    "description": "The main content of your page.",
+    "source_path": "src/runtime/components/PageBody.vue"
+  },
+  {
+    "name": "PageCTA",
+    "component": "UPageCTA",
+    "category": "Page",
+    "slug": "page-cta",
+    "description": "A call to action section to display in your pages.",
+    "source_path": "src/runtime/components/PageCTA.vue"
+  },
+  {
+    "name": "PageCard",
+    "component": "UPageCard",
+    "category": "Page",
+    "slug": "page-card",
+    "description": "A pre-styled card component that displays a title, description and optional link.",
+    "source_path": "src/runtime/components/PageCard.vue"
+  },
+  {
+    "name": "PageColumns",
+    "component": "UPageColumns",
+    "category": "Page",
+    "slug": "page-columns",
+    "description": "A responsive multi-column layout system for organizing content side-by-side.",
+    "source_path": "src/runtime/components/PageColumns.vue"
+  },
+  {
+    "name": "PageFeature",
+    "component": "UPageFeature",
+    "category": "Page",
+    "slug": "page-feature",
+    "description": "A component to showcase key features of your application.",
+    "source_path": "src/runtime/components/PageFeature.vue"
+  },
+  {
+    "name": "PageGrid",
+    "component": "UPageGrid",
+    "category": "Page",
+    "slug": "page-grid",
+    "description": "A responsive grid system for displaying content in a flexible layout.",
+    "source_path": "src/runtime/components/PageGrid.vue"
+  },
+  {
+    "name": "PageHeader",
+    "component": "UPageHeader",
+    "category": "Page",
+    "slug": "page-header",
+    "description": "A responsive header for your pages.",
+    "source_path": "src/runtime/components/PageHeader.vue"
+  },
+  {
+    "name": "PageHero",
+    "component": "UPageHero",
+    "category": "Page",
+    "slug": "page-hero",
+    "description": "A responsive hero for your pages.",
+    "source_path": "src/runtime/components/PageHero.vue"
+  },
+  {
+    "name": "PageLinks",
+    "component": "UPageLinks",
+    "category": "Page",
+    "slug": "page-links",
+    "description": "A list of links to be displayed in the page.",
+    "source_path": "src/runtime/components/PageLinks.vue"
+  },
+  {
+    "name": "PageList",
+    "component": "UPageList",
+    "category": "Page",
+    "slug": "page-list",
+    "description": "A vertical list layout for displaying content in a stacked format.",
+    "source_path": "src/runtime/components/PageList.vue"
+  },
+  {
+    "name": "PageLogos",
+    "component": "UPageLogos",
+    "category": "Page",
+    "slug": "page-logos",
+    "description": "A list of logos or images to display on your pages.",
+    "source_path": "src/runtime/components/PageLogos.vue"
+  },
+  {
+    "name": "PageSection",
+    "component": "UPageSection",
+    "category": "Page",
+    "slug": "page-section",
+    "description": "A responsive section for your pages.",
+    "source_path": "src/runtime/components/PageSection.vue"
+  },
+  {
+    "name": "PricingPlan",
+    "component": "UPricingPlan",
+    "category": "Page",
+    "slug": "pricing-plan",
+    "description": "A customizable pricing plan to display in a pricing page.",
+    "source_path": "src/runtime/components/PricingPlan.vue"
+  },
+  {
+    "name": "PricingPlans",
+    "component": "UPricingPlans",
+    "category": "Page",
+    "slug": "pricing-plans",
+    "description": "Display a list of pricing plans in a responsive grid layout.",
+    "source_path": "src/runtime/components/PricingPlans.vue"
+  },
+  {
+    "name": "PricingTable",
+    "component": "UPricingTable",
+    "category": "Page",
+    "slug": "pricing-table",
+    "description": "A responsive pricing table component that displays tiered pricing plans with feature comparisons.",
+    "source_path": "src/runtime/components/PricingTable.vue"
+  },
+  {
+    "name": "DashboardGroup",
+    "component": "UDashboardGroup",
+    "category": "Dashboard",
+    "slug": "dashboard-group",
+    "description": "A fixed layout component that provides context for dashboard components with sidebar state management and persistence.",
+    "source_path": "src/runtime/components/DashboardGroup.vue"
+  },
+  {
+    "name": "DashboardNavbar",
+    "component": "UDashboardNavbar",
+    "category": "Dashboard",
+    "slug": "dashboard-navbar",
+    "description": "A responsive navbar to display in a dashboard.",
+    "source_path": "src/runtime/components/DashboardNavbar.vue"
+  },
+  {
+    "name": "DashboardPanel",
+    "component": "UDashboardPanel",
+    "category": "Dashboard",
+    "slug": "dashboard-panel",
+    "description": "A resizable panel to display in a dashboard.",
+    "source_path": "src/runtime/components/DashboardPanel.vue"
+  },
+  {
+    "name": "DashboardResizeHandle",
+    "component": "UDashboardResizeHandle",
+    "category": "Dashboard",
+    "slug": "dashboard-resize-handle",
+    "description": "A handle to resize a sidebar or panel.",
+    "source_path": "src/runtime/components/DashboardResizeHandle.vue"
+  },
+  {
+    "name": "DashboardSearch",
+    "component": "UDashboardSearch",
+    "category": "Dashboard",
+    "slug": "dashboard-search",
+    "description": "A ready-to-use CommandPalette to add to your dashboard.",
+    "source_path": "src/runtime/components/DashboardSearch.vue"
+  },
+  {
+    "name": "DashboardSearchButton",
+    "component": "UDashboardSearchButton",
+    "category": "Dashboard",
+    "slug": "dashboard-search-button",
+    "description": "A pre-styled Button to open the DashboardSearch modal.",
+    "source_path": "src/runtime/components/DashboardSearchButton.vue"
+  },
+  {
+    "name": "DashboardSidebar",
+    "component": "UDashboardSidebar",
+    "category": "Dashboard",
+    "slug": "dashboard-sidebar",
+    "description": "A resizable and collapsible sidebar to display in a dashboard.",
+    "source_path": "src/runtime/components/DashboardSidebar.vue"
+  },
+  {
+    "name": "DashboardSidebarCollapse",
+    "component": "UDashboardSidebarCollapse",
+    "category": "Dashboard",
+    "slug": "dashboard-sidebar-collapse",
+    "description": "A Button to collapse the sidebar on desktop.",
+    "source_path": "src/runtime/components/DashboardSidebarCollapse.vue"
+  },
+  {
+    "name": "DashboardSidebarToggle",
+    "component": "UDashboardSidebarToggle",
+    "category": "Dashboard",
+    "slug": "dashboard-sidebar-toggle",
+    "description": "A Button to toggle the sidebar on mobile.",
+    "source_path": "src/runtime/components/DashboardSidebarToggle.vue"
+  },
+  {
+    "name": "DashboardToolbar",
+    "component": "UDashboardToolbar",
+    "category": "Dashboard",
+    "slug": "dashboard-toolbar",
+    "description": "A toolbar to display under the navbar in a dashboard.",
+    "source_path": "src/runtime/components/DashboardToolbar.vue"
+  },
+  {
+    "name": "ChatAttachment",
+    "component": "UChatAttachment",
+    "category": "AI Chat",
+    "slug": "chat-attachment",
+    "description": "Display a file attached to a prompt or a chat message.",
+    "source_path": "src/runtime/components/ChatAttachment.vue"
+  },
+  {
+    "name": "ChatMessage",
+    "component": "UChatMessage",
+    "category": "AI Chat",
+    "slug": "chat-message",
+    "description": "Display a chat message with icon, avatar, and actions.",
+    "source_path": "src/runtime/components/ChatMessage.vue"
+  },
+  {
+    "name": "ChatMessages",
+    "component": "UChatMessages",
+    "category": "AI Chat",
+    "slug": "chat-messages",
+    "description": "Display a list of chat messages, designed to work seamlessly with Vercel AI SDK.",
+    "source_path": "src/runtime/components/ChatMessages.vue"
+  },
+  {
+    "name": "ChatPalette",
+    "component": "UChatPalette",
+    "category": "AI Chat",
+    "slug": "chat-palette",
+    "description": "A chat palette to create a chatbot interface inside an overlay.",
+    "source_path": "src/runtime/components/ChatPalette.vue"
+  },
+  {
+    "name": "ChatPrompt",
+    "component": "UChatPrompt",
+    "category": "AI Chat",
+    "slug": "chat-prompt",
+    "description": "An enhanced Textarea for submitting prompts in AI chat interfaces.",
+    "source_path": "src/runtime/components/ChatPrompt.vue"
+  },
+  {
+    "name": "ChatPromptSubmit",
+    "component": "UChatPromptSubmit",
+    "category": "AI Chat",
+    "slug": "chat-prompt-submit",
+    "description": "A Button for submitting chat prompts with automatic status handling.",
+    "source_path": "src/runtime/components/ChatPromptSubmit.vue"
+  },
+  {
+    "name": "ChatReasoning",
+    "component": "UChatReasoning",
+    "category": "AI Chat",
+    "slug": "chat-reasoning",
+    "description": "Display a collapsible AI reasoning or thinking process.",
+    "source_path": "src/runtime/components/ChatReasoning.vue"
+  },
+  {
+    "name": "ChatShimmer",
+    "component": "UChatShimmer",
+    "category": "AI Chat",
+    "slug": "chat-shimmer",
+    "description": "Display a text shimmer animation effect.",
+    "source_path": "src/runtime/components/ChatShimmer.vue"
+  },
+  {
+    "name": "ChatTool",
+    "component": "UChatTool",
+    "category": "AI Chat",
+    "slug": "chat-tool",
+    "description": "Display a collapsible AI tool invocation status.",
+    "source_path": "src/runtime/components/ChatTool.vue"
+  },
+  {
+    "name": "Editor",
+    "component": "UEditor",
+    "category": "Editor",
+    "slug": "editor",
+    "description": "A rich text editor component based on TipTap with support for markdown, HTML, and JSON content types.",
+    "source_path": "src/runtime/components/Editor.vue"
+  },
+  {
+    "name": "EditorDragHandle",
+    "component": "UEditorDragHandle",
+    "category": "Editor",
+    "slug": "editor-drag-handle",
+    "description": "A draggable handle for reordering and selecting blocks in the editor.",
+    "source_path": "src/runtime/components/EditorDragHandle.vue"
+  },
+  {
+    "name": "EditorEmojiMenu",
+    "component": "UEditorEmojiMenu",
+    "category": "Editor",
+    "slug": "editor-emoji-menu",
+    "description": "An emoji picker menu that displays emoji suggestions when typing the : character in the editor.",
+    "source_path": "src/runtime/components/EditorEmojiMenu.vue"
+  },
+  {
+    "name": "EditorMentionMenu",
+    "component": "UEditorMentionMenu",
+    "category": "Editor",
+    "slug": "editor-mention-menu",
+    "description": "A mention menu that displays user suggestions when typing a trigger character in the editor.",
+    "source_path": "src/runtime/components/EditorMentionMenu.vue"
+  },
+  {
+    "name": "EditorSuggestionMenu",
+    "component": "UEditorSuggestionMenu",
+    "category": "Editor",
+    "slug": "editor-suggestion-menu",
+    "description": "A command menu that displays formatting and action suggestions when typing the / character in the editor.",
+    "source_path": "src/runtime/components/EditorSuggestionMenu.vue"
+  },
+  {
+    "name": "EditorToolbar",
+    "component": "UEditorToolbar",
+    "category": "Editor",
+    "slug": "editor-toolbar",
+    "description": "A customizable toolbar for editor actions that can be displayed as fixed, bubble, or floating menu.",
+    "source_path": "src/runtime/components/EditorToolbar.vue"
+  },
+  {
+    "name": "ContentNavigation",
+    "component": "UContentNavigation",
+    "category": "Content",
+    "slug": "content-navigation",
+    "description": "An accordion-style navigation component for organizing page links.",
+    "source_path": "src/runtime/components/content/ContentNavigation.vue"
+  },
+  {
+    "name": "ContentSearch",
+    "component": "UContentSearch",
+    "category": "Content",
+    "slug": "content-search",
+    "description": "A ready-to-use CommandPalette to add to your documentation.",
+    "source_path": "src/runtime/components/content/ContentSearch.vue"
+  },
+  {
+    "name": "ContentSearchButton",
+    "component": "UContentSearchButton",
+    "category": "Content",
+    "slug": "content-search-button",
+    "description": "A pre-styled Button to open the ContentSearch modal.",
+    "source_path": "src/runtime/components/content/ContentSearchButton.vue"
+  },
+  {
+    "name": "ContentSurround",
+    "component": "UContentSurround",
+    "category": "Content",
+    "slug": "content-surround",
+    "description": "A pair of prev and next links to navigate between pages.",
+    "source_path": "src/runtime/components/content/ContentSurround.vue"
+  },
+  {
+    "name": "ContentToc",
+    "component": "UContentToc",
+    "category": "Content",
+    "slug": "content-toc",
+    "description": "A sticky Table of Contents with automatic active anchor link highlighting.",
+    "source_path": "src/runtime/components/content/ContentToc.vue"
+  },
+  {
+    "name": "ColorModeAvatar",
+    "component": "UColorModeAvatar",
+    "category": "Color Mode",
+    "slug": "color-mode-avatar",
+    "description": "An Avatar with a different source for light and dark mode.",
+    "source_path": "src/runtime/components/color-mode/ColorModeAvatar.vue"
+  },
+  {
+    "name": "ColorModeButton",
+    "component": "UColorModeButton",
+    "category": "Color Mode",
+    "slug": "color-mode-button",
+    "description": "A Button to switch between light and dark mode.",
+    "source_path": "src/runtime/components/color-mode/ColorModeButton.vue"
+  },
+  {
+    "name": "ColorModeImage",
+    "component": "UColorModeImage",
+    "category": "Color Mode",
+    "slug": "color-mode-image",
+    "description": "An image element with a different source for light and dark mode.",
+    "source_path": "src/runtime/components/color-mode/ColorModeImage.vue"
+  },
+  {
+    "name": "ColorModeSelect",
+    "component": "UColorModeSelect",
+    "category": "Color Mode",
+    "slug": "color-mode-select",
+    "description": "A Select to switch between system, dark and light mode.",
+    "source_path": "src/runtime/components/color-mode/ColorModeSelect.vue"
+  },
+  {
+    "name": "ColorModeSwitch",
+    "component": "UColorModeSwitch",
+    "category": "Color Mode",
+    "slug": "color-mode-switch",
+    "description": "A Switch to toggle between light and dark mode.",
+    "source_path": "src/runtime/components/color-mode/ColorModeSwitch.vue"
+  },
+  {
+    "name": "LocaleSelect",
+    "component": "ULocaleSelect",
+    "category": "i18n",
+    "slug": "locale-select",
+    "description": "A Select to switch between locales.",
+    "source_path": "src/runtime/components/locale/LocaleSelect.vue"
+  }
+]

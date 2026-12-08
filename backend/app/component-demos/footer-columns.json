@@ -1,0 +1,26 @@
+[
+  {
+    "id": "example",
+    "title": "Columns",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Columns.",
+    "docs_anchor": "#columns",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/footer/FooterColumnsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/footer/FooterColumnsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { FooterColumn } from '@nuxt/ui'\n\nconst columns: FooterColumn[] = [{\n  label: 'Community',\n  children: [{\n    label: 'Nuxters',\n    to: 'https://nuxters.nuxt.com',\n    target: '_blank'\n  }, {\n    label: 'Video Courses',\n    to: 'https://masteringnuxt.com/nuxt3?ref=nuxt',\n    target: '_blank'\n  }, {\n    label: 'Nuxt on GitHub',\n    to: 'https://github.com/nuxt',\n    target: '_blank'\n  }]\n}, {\n  label: 'Solutions',\n  children: [{\n    label: 'Nuxt Content',\n    to: 'https://content.nuxt.com/',\n    target: '_blank'\n  }, {\n    label: 'Nuxt DevTools',\n    to: 'https://devtools.nuxt.com/',\n    target: '_blank'\n  }, {\n    label: 'Nuxt Image',\n    to: 'https://image.nuxt.com/',\n    target: '_blank'\n  }, {\n    label: 'Nuxt UI',\n    to: 'https://ui.nuxt.com/',\n    target: '_blank'\n  }]\n}]\n</script>\n\n<template>\n  <UFooterColumns :columns=\"columns\">\n    <template #right>\n      <UFormField name=\"email\" label=\"Subscribe to our newsletter\" size=\"lg\">\n        <UInput type=\"email\" class=\"w-full\">\n          <template #trailing>\n            <UButton type=\"submit\" size=\"xs\" color=\"neutral\" label=\"Subscribe\" />\n          </template>\n        </UInput>\n      </UFormField>\n    </template>\n  </UFooterColumns>\n</template>",
+    "directive": "component-example",
+    "official_example": "footer-columns-example",
+    "preview": true,
+    "example_props": {
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "footer-columns/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "6bfaade69d679f5166006ec66b836baf789179d3ff44cdaee5768fd72717dae2",
+    "generated_sha256": "9302e4b39291502ba5b37172c2344d36e66aaf1d898ce97b7dcaa1c54eba5d88",
+    "sync_source": "github-archive"
+  }
+]

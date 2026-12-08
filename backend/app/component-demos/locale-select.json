@@ -1,0 +1,24 @@
+[
+  {
+    "id": "example",
+    "title": "Locales",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Locales.",
+    "docs_anchor": "#locales",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/locale/LocaleSelectExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/locale/LocaleSelectExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport * as locales from '@nuxt/ui/locale'\n\nconst locale = ref('en')\n</script>\n\n<template>\n  <ULocaleSelect v-model=\"locale\" :locales=\"Object.values(locales)\" class=\"w-48\" />\n</template>",
+    "directive": "component-example",
+    "official_example": "locale-select-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "locale-select/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "32a967c47f1d89881c642c0ca3cfdfd887b859eb0f152392453a50f6d39c29f3",
+    "generated_sha256": "8c82db8589a5e6736fa263f65b7e8abed958c33df6a89adec46c130b9841075e",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,436 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/auth-form/AuthFormExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/auth-form/AuthFormExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport * as z from 'zod'\nimport type { FormSubmitEvent, AuthFormField } from '@nuxt/ui'\n\nconst toast = useToast()\n\nconst fields: AuthFormField[] = [{\n  name: 'email',\n  type: 'email',\n  label: 'Email',\n  placeholder: 'Enter your email',\n  required: true\n}, {\n  name: 'password',\n  label: 'Password',\n  type: 'password',\n  placeholder: 'Enter your password',\n  required: true\n}, {\n  name: 'remember',\n  label: 'Remember me',\n  type: 'checkbox'\n}]\n\nconst providers = [{\n  label: 'Google',\n  icon: 'i-simple-icons-google',\n  onClick: () => {\n    toast.add({ title: 'Google', description: 'Login with Google' })\n  }\n}, {\n  label: 'GitHub',\n  icon: 'i-simple-icons-github',\n  onClick: () => {\n    toast.add({ title: 'GitHub', description: 'Login with GitHub' })\n  }\n}]\n\nconst schema = z.object({\n  email: z.email('Invalid email'),\n  password: z.string('Password is required').min(8, 'Must be at least 8 characters')\n})\n\ntype Schema = z.output<typeof schema>\n\nfunction onSubmit(payload: FormSubmitEvent<Schema>) {\n  console.log('Submitted', payload)\n}\n</script>\n\n<template>\n  <div class=\"flex flex-col items-center justify-center gap-4 p-4\">\n    <UPageCard class=\"w-full max-w-md\">\n      <UAuthForm\n        :schema=\"schema\"\n        title=\"Login\"\n        description=\"Enter your credentials to access your account.\"\n        icon=\"i-lucide-user\"\n        :fields=\"fields\"\n        :providers=\"providers\"\n        @submit=\"onSubmit\"\n      />\n    </UPageCard>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "auth-form-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "auth-form/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "c04aff27978b5f97df695845623aaabefd4a13708d79c885094a94b9d59eeed2",
+    "generated_sha256": "0e985f17908618fa5f91c5d6cb4c2a4c6ea51feaf60c80722436a3e58f30412c",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "fields",
+    "title": "Fields",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Fields.",
+    "docs_anchor": "#fields",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - class\nexternal:\n  - fields\nexternalTypes:\n  - AuthFormField[]\nprops:\n  fields:\n    - name: 'email'\n      type: 'email'\n      label: 'Email'\n      placeholder: 'Enter your email'\n      required: true\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n      placeholder: 'Enter your password'\n      required: true\n    - name: 'country'\n      type: 'select'\n      label: 'Country'\n      placeholder: 'Select country'\n      items:\n        - label: 'United States'\n          value: 'us'\n        - label: 'France'\n          value: 'fr'\n        - label: 'United Kingdom'\n          value: 'uk'\n        - label: 'Australia'\n          value: 'au'\n    - name: 'otp'\n      type: 'otp'\n      label: 'OTP'\n      length: 6\n      placeholder: '\u25cb'\n    - name: 'remember'\n      type: 'checkbox'\n      label: 'Remember me'\n      description: 'You will be logged in for 30 days.'\n  class: 'max-w-sm'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email",
+          "placeholder": "Enter your email",
+          "required": true
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password",
+          "placeholder": "Enter your password",
+          "required": true
+        },
+        {
+          "name": "country",
+          "type": "select",
+          "label": "Country",
+          "placeholder": "Select country",
+          "items": [
+            {
+              "label": "United States",
+              "value": "us"
+            },
+            {
+              "label": "France",
+              "value": "fr"
+            },
+            {
+              "label": "United Kingdom",
+              "value": "uk"
+            },
+            {
+              "label": "Australia",
+              "value": "au"
+            }
+          ]
+        },
+        {
+          "name": "otp",
+          "type": "otp",
+          "label": "OTP",
+          "length": 6,
+          "placeholder": "\u25cb"
+        },
+        {
+          "name": "remember",
+          "type": "checkbox",
+          "label": "Remember me",
+          "description": "You will be logged in for 30 days."
+        }
+      ],
+      "class": "max-w-sm"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/fields.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"fields\": [{\"name\":\"email\",\"type\":\"email\",\"label\":\"Email\",\"placeholder\":\"Enter your email\",\"required\":true},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\",\"placeholder\":\"Enter your password\",\"required\":true},{\"name\":\"country\",\"type\":\"select\",\"label\":\"Country\",\"placeholder\":\"Select country\",\"items\":[{\"label\":\"United States\",\"value\":\"us\"},{\"label\":\"France\",\"value\":\"fr\"},{\"label\":\"United Kingdom\",\"value\":\"uk\"},{\"label\":\"Australia\",\"value\":\"au\"}]},{\"name\":\"otp\",\"type\":\"otp\",\"label\":\"OTP\",\"length\":6,\"placeholder\":\"\u25cb\"},{\"name\":\"remember\",\"type\":\"checkbox\",\"label\":\"Remember me\",\"description\":\"You will be logged in for 30 days.\"}],\n  \"class\": \"max-w-sm\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f002b6b0177326241360714a9abcd0a5cf8490d8f10c3efccce7879c780ed779"
+  },
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - class\nexternal:\n  - fields\nexternalTypes:\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "054965d586d9969eae2254d1330b33b0d8f525be01f3ab57639a87636f745126"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - class\nexternal:\n  - fields\nexternalTypes:\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a6a4e0ef3faccfa62b69d5ae7aa4fa3758f82b04fc5c93496ada56fd322dd33f"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - description\n  - class\nexternal:\n  - fields\nexternalTypes:\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  icon: 'i-lucide-user'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "icon": "i-lucide-user",
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"icon\": \"i-lucide-user\",\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "36ab534e58f78da9d9b10ba2cc6e6a2d7dc2c9e82d525053f60a08684e713e6d"
+  },
+  {
+    "id": "providers",
+    "title": "Providers",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Providers.",
+    "docs_anchor": "#providers",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - description\n  - icon\n  - providers\n  - headerAlign\n  - class\nexternal:\n  - providers\n  - fields\nexternalTypes:\n  - ButtonProps[]\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  icon: 'i-lucide-user'\n  providers:\n    - label: 'Google'\n      icon: 'i-simple-icons-google'\n      color: 'neutral'\n      variant: 'subtle'\n    - label: 'GitHub'\n      icon: 'i-simple-icons-github'\n      color: 'neutral'\n      variant: 'subtle'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "icon": "i-lucide-user",
+      "providers": [
+        {
+          "label": "Google",
+          "icon": "i-simple-icons-google",
+          "color": "neutral",
+          "variant": "subtle"
+        },
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ],
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/providers.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"icon\": \"i-lucide-user\",\n  \"providers\": [{\"label\":\"Google\",\"icon\":\"i-simple-icons-google\",\"color\":\"neutral\",\"variant\":\"subtle\"},{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"color\":\"neutral\",\"variant\":\"subtle\"}],\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "96d916fb58d195d3d42828cb2d99f658373b6145b7c24cd6ed107925be10fc3e"
+  },
+  {
+    "id": "separator",
+    "title": "Separator",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Separator.",
+    "docs_anchor": "#separator",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - description\n  - icon\n  - providers\n  - class\nexternal:\n  - providers\n  - fields\nexternalTypes:\n  - ButtonProps[]\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  icon: 'i-lucide-user'\n  providers:\n    - label: 'Google'\n      icon: 'i-simple-icons-google'\n      color: 'neutral'\n      variant: 'subtle'\n    - label: 'GitHub'\n      icon: 'i-simple-icons-github'\n      color: 'neutral'\n      variant: 'subtle'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  separator: 'Providers'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "icon": "i-lucide-user",
+      "providers": [
+        {
+          "label": "Google",
+          "icon": "i-simple-icons-google",
+          "color": "neutral",
+          "variant": "subtle"
+        },
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ],
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "separator": "Providers",
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/separator.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"icon\": \"i-lucide-user\",\n  \"providers\": [{\"label\":\"Google\",\"icon\":\"i-simple-icons-google\",\"color\":\"neutral\",\"variant\":\"subtle\"},{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"color\":\"neutral\",\"variant\":\"subtle\"}],\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"separator\": \"Providers\",\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ff41ce484fdeb4cdea9d662afdffc103990a5c0aef3fb8674115f6ab4f9e89d8"
+  },
+  {
+    "id": "separator-2",
+    "title": "Separator",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Separator.",
+    "docs_anchor": "#separator",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - description\n  - icon\n  - providers\n  - class\nexternal:\n  - providers\n  - fields\nexternalTypes:\n  - ButtonProps[]\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  icon: 'i-lucide-user'\n  providers:\n    - label: 'Google'\n      icon: 'i-simple-icons-google'\n      color: 'neutral'\n      variant: 'subtle'\n    - label: 'GitHub'\n      icon: 'i-simple-icons-github'\n      color: 'neutral'\n      variant: 'subtle'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  separator:\n    icon: 'i-lucide-user'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "icon": "i-lucide-user",
+      "providers": [
+        {
+          "label": "Google",
+          "icon": "i-simple-icons-google",
+          "color": "neutral",
+          "variant": "subtle"
+        },
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "color": "neutral",
+          "variant": "subtle"
+        }
+      ],
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "separator": {
+        "icon": "i-lucide-user"
+      },
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/separator-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"icon\": \"i-lucide-user\",\n  \"providers\": [{\"label\":\"Google\",\"icon\":\"i-simple-icons-google\",\"color\":\"neutral\",\"variant\":\"subtle\"},{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"color\":\"neutral\",\"variant\":\"subtle\"}],\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"separator\": {\"icon\":\"i-lucide-user\"},\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7183b8e1815a17a5fff746f8ad70c1baee6260c46b55724718cfeed612093943"
+  },
+  {
+    "id": "submit",
+    "title": "Submit",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Submit.",
+    "docs_anchor": "#submit",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - fields\n  - title\n  - description\n  - icon\n  - providers\n  - submit.label\n  - submit.color\n  - submit.variant\n  - class\nexternal:\n  - fields\nexternalTypes:\n  - AuthFormField[]\nprops:\n  title: 'Login'\n  description: 'Enter your credentials to access your account.'\n  icon: 'i-lucide-user'\n  fields:\n    - name: 'email'\n      type: text\n      label: 'Email'\n    - name: 'password'\n      type: 'password'\n      label: 'Password'\n  submit:\n    label: 'Submit'\n    color: 'error'\n    variant: 'subtle'\n  class: 'max-w-md'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Login",
+      "description": "Enter your credentials to access your account.",
+      "icon": "i-lucide-user",
+      "fields": [
+        {
+          "name": "email",
+          "type": "text",
+          "label": "Email"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "label": "Password"
+        }
+      ],
+      "submit": {
+        "label": "Submit",
+        "color": "error",
+        "variant": "subtle"
+      },
+      "class": "max-w-md"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "auth-form/submit.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Login\",\n  \"description\": \"Enter your credentials to access your account.\",\n  \"icon\": \"i-lucide-user\",\n  \"fields\": [{\"name\":\"email\",\"type\":\"text\",\"label\":\"Email\"},{\"name\":\"password\",\"type\":\"password\",\"label\":\"Password\"}],\n  \"submit\": {\"label\":\"Submit\",\"color\":\"error\",\"variant\":\"subtle\"},\n  \"class\": \"max-w-md\"\n})\n</script>\n\n<template>\n  <UAuthForm v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "51eeb56f79a08ed55c00fd47ef00dc9ed83a46256a4da2b19c8fbb88352a4cff"
+  },
+  {
+    "id": "page",
+    "title": "Within a page",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Within a page.",
+    "docs_anchor": "#within-a-page",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/auth-form/AuthFormPageExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/auth-form/AuthFormPageExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport * as z from 'zod'\nimport type { FormSubmitEvent, AuthFormField } from '@nuxt/ui'\n\nconst toast = useToast()\n\nconst fields: AuthFormField[] = [{\n  name: 'email',\n  type: 'email',\n  label: 'Email',\n  placeholder: 'Enter your email',\n  required: true\n}, {\n  name: 'password',\n  label: 'Password',\n  type: 'password',\n  placeholder: 'Enter your password',\n  required: true\n}, {\n  name: 'remember',\n  label: 'Remember me',\n  type: 'checkbox'\n}]\n\nconst providers = [{\n  label: 'Google',\n  icon: 'i-simple-icons-google',\n  onClick: () => {\n    toast.add({ title: 'Google', description: 'Login with Google' })\n  }\n}, {\n  label: 'GitHub',\n  icon: 'i-simple-icons-github',\n  onClick: () => {\n    toast.add({ title: 'GitHub', description: 'Login with GitHub' })\n  }\n}]\n\nconst schema = z.object({\n  email: z.email('Invalid email'),\n  password: z.string('Password is required').min(8, 'Must be at least 8 characters')\n})\n\ntype Schema = z.output<typeof schema>\n\nfunction onSubmit(payload: FormSubmitEvent<Schema>) {\n  console.log('Submitted', payload)\n}\n</script>\n\n<template>\n  <div class=\"flex flex-col items-center justify-center gap-4 p-4\">\n    <UPageCard class=\"w-full max-w-md\">\n      <UAuthForm\n        :schema=\"schema\"\n        :fields=\"fields\"\n        :providers=\"providers\"\n        title=\"Welcome back!\"\n        icon=\"i-lucide-lock\"\n        @submit=\"onSubmit\"\n      >\n        <template #description>\n          Don't have an account? <ULink to=\"#\" class=\"text-primary font-medium\">Sign up</ULink>.\n        </template>\n        <template #password-hint>\n          <ULink to=\"#\" class=\"text-primary font-medium\" tabindex=\"-1\">Forgot password?</ULink>\n        </template>\n        <template #validation>\n          <UAlert color=\"error\" icon=\"i-lucide-info\" title=\"Error signing in\" />\n        </template>\n        <template #footer>\n          By signing in, you agree to our <ULink to=\"#\" class=\"text-primary font-medium\">Terms of Service</ULink>.\n        </template>\n      </UAuthForm>\n    </UPageCard>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "auth-form-page-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "auth-form/page.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "7d8aa2053cbb8dabd912f4dbc96dee0b02354dca0fde133ce24f53b1c71e7712",
+    "generated_sha256": "54718ec31ea28fd66735b9384482a9d47d40b4197cd7578fdc06a1abc61ad2df",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - ContextMenuItem[][]\nprops:\n  items:\n    - - label: Appearance\n        children:\n          - label: System\n            icon: i-lucide-monitor\n          - label: Light\n            icon: i-lucide-sun\n          - label: Dark\n            icon: i-lucide-moon\n    - - label: Show Sidebar\n        kbds:\n          - meta\n          - s\n      - label: Show Toolbar\n        kbds:\n          - shift\n          - meta\n          - d\n      - label: Collapse Pinned Tabs\n        disabled: true\n    - - label: Refresh the Page\n      - label: Clear Cookies and Refresh\n      - label: Clear Cache and Refresh\n      - type: separator\n      - label: Developer\n        children:\n          - - label: View Source\n              kbds:\n                - meta\n                - shift\n                - u\n            - label: Developer Tools\n              kbds:\n                - option\n                - meta\n                - i\n            - label: Inspect Elements\n              kbds:\n                - option\n                - meta\n                - c\n          - - label: JavaScript Console\n              kbds:\n                - option\n                - meta\n                - j\nslots:\n  default: |\n\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n---\n\n:div{class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\"}[Right click here]\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- label": "Appearance",
+          "children": [
+            {
+              "label": "System",
+              "icon": "i-lucide-monitor"
+            },
+            {
+              "label": "Light",
+              "icon": "i-lucide-sun"
+            },
+            {
+              "label": "Dark",
+              "icon": "i-lucide-moon"
+            }
+          ]
+        },
+        {
+          "- label": "Show Sidebar",
+          "kbds": [
+            "meta",
+            "s"
+          ]
+        },
+        {
+          "- label": "Refresh the Page"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "context-menu/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- label\":\"Appearance\",\"children\":[{\"label\":\"System\",\"icon\":\"i-lucide-monitor\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\"}]},{\"- label\":\"Show Sidebar\",\"kbds\":[\"meta\",\"s\"]},{\"- label\":\"Refresh the Page\"}]\n})\n</script>\n\n<template>\n  <UContextMenu v-bind=\"demoProps\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n  Right click here\n  </div>\n  </UContextMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "09c3d9f0caa14b56472cc824b87d055f01378459a4f1d21e38f211ceb923ea64"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - ContextMenuItem[][]\nprops:\n  items:\n    - - label: Appearance\n        children:\n          - label: System\n            icon: i-lucide-monitor\n          - label: Light\n            icon: i-lucide-sun\n          - label: Dark\n            icon: i-lucide-moon\n    - - label: Show Sidebar\n        kbds:\n          - meta\n          - s\n      - label: Show Toolbar\n        kbds:\n          - shift\n          - meta\n          - d\n      - label: Collapse Pinned Tabs\n        disabled: true\n    - - label: Refresh the Page\n      - label: Clear Cookies and Refresh\n      - label: Clear Cache and Refresh\n      - type: separator\n      - label: Developer\n        children:\n          - - label: View Source\n              kbds:\n                - meta\n                - shift\n                - u\n            - label: Developer Tools\n              kbds:\n                - option\n                - meta\n                - i\n            - label: Inspect Elements\n              kbds:\n                - option\n                - meta\n                - c\n          - - label: JavaScript Console\n              kbds:\n                - option\n                - meta\n                - j\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n---\n\n:div{class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\"}[Right click here]\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "- label": "Appearance",
+          "children": [
+            {
+              "label": "System",
+              "icon": "i-lucide-monitor"
+            },
+            {
+              "label": "Light",
+              "icon": "i-lucide-sun"
+            },
+            {
+              "label": "Dark",
+              "icon": "i-lucide-moon"
+            }
+          ]
+        },
+        {
+          "- label": "Show Sidebar",
+          "kbds": [
+            "meta",
+            "s"
+          ]
+        },
+        {
+          "- label": "Refresh the Page"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "context-menu/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"- label\":\"Appearance\",\"children\":[{\"label\":\"System\",\"icon\":\"i-lucide-monitor\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\"}]},{\"- label\":\"Show Sidebar\",\"kbds\":[\"meta\",\"s\"]},{\"- label\":\"Refresh the Page\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UContextMenu v-bind=\"demoProps\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n  Right click here\n  </div>\n  </UContextMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8786b29207222b9d54a5872d5595c47d08cb892b4c7d59c187b17cae49271eba"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - ContextMenuItem[]\nprops:\n  size: xl\n  items:\n    - label: System\n      icon: i-lucide-monitor\n    - label: Light\n      icon: i-lucide-sun\n    - label: Dark\n      icon: i-lucide-moon\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n---\n\n:div{class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\"}[Right click here]\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "label": "System",
+          "icon": "i-lucide-monitor"
+        },
+        {
+          "label": "Light",
+          "icon": "i-lucide-sun"
+        },
+        {
+          "label": "Dark",
+          "icon": "i-lucide-moon"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "context-menu/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"label\":\"System\",\"icon\":\"i-lucide-monitor\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UContextMenu v-bind=\"demoProps\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n  Right click here\n  </div>\n  </UContextMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e96404d7380ee12506801aecab385db79a6d5ac11dae8660ad6737fa8763ed3d"
+  },
+  {
+    "id": "modal",
+    "title": "Modal",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Modal.",
+    "docs_anchor": "#modal",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - ContextMenuItem[]\nprops:\n  modal: false\n  items:\n    - label: System\n      icon: i-lucide-monitor\n    - label: Light\n      icon: i-lucide-sun\n    - label: Dark\n      icon: i-lucide-moon\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n---\n\n:div{class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\"}[Right click here]\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "modal": false,
+      "items": [
+        {
+          "label": "System",
+          "icon": "i-lucide-monitor"
+        },
+        {
+          "label": "Light",
+          "icon": "i-lucide-sun"
+        },
+        {
+          "label": "Dark",
+          "icon": "i-lucide-moon"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "context-menu/modal.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"modal\": false,\n  \"items\": [{\"label\":\"System\",\"icon\":\"i-lucide-monitor\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UContextMenu v-bind=\"demoProps\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n  Right click here\n  </div>\n  </UContextMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9432a995b0abf2638a680e52fd8542876eb2dcb8c1b5f42307028b743dec99e6"
+  },
+  {
+    "id": "disabled",
+    "title": "Disabled",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Disabled.",
+    "docs_anchor": "#disabled",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\ncollapse: true\nignore:\n  - items\n  - ui.content\nexternal:\n  - items\nexternalTypes:\n  - ContextMenuItem[]\nprops:\n  disabled: true\n  items:\n    - label: System\n      icon: i-lucide-monitor\n    - label: Light\n      icon: i-lucide-sun\n    - label: Dark\n      icon: i-lucide-moon\n  ui:\n    content: 'w-48'\nslots:\n  default: |\n\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n---\n\n:div{class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\"}[Right click here]\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "disabled": true,
+      "items": [
+        {
+          "label": "System",
+          "icon": "i-lucide-monitor"
+        },
+        {
+          "label": "Light",
+          "icon": "i-lucide-sun"
+        },
+        {
+          "label": "Dark",
+          "icon": "i-lucide-moon"
+        }
+      ],
+      "ui": {
+        "content": "w-48"
+      }
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "context-menu/disabled.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"disabled\": true,\n  \"items\": [{\"label\":\"System\",\"icon\":\"i-lucide-monitor\"},{\"label\":\"Light\",\"icon\":\"i-lucide-sun\"},{\"label\":\"Dark\",\"icon\":\"i-lucide-moon\"}],\n  \"ui\": {\"content\":\"w-48\"}\n})\n</script>\n\n<template>\n  <UContextMenu v-bind=\"demoProps\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n  Right click here\n  </div>\n  </UContextMenu>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "24106ee85a2506f6e79032c7120394850c09b416f83cc766c097ab8927e0dc34"
+  },
+  {
+    "id": "checkbox-items",
+    "title": "With checkbox items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With checkbox items.",
+    "docs_anchor": "#with-checkbox-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuCheckboxItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuCheckboxItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContextMenuItem } from '@nuxt/ui'\n\nconst showSidebar = ref(true)\nconst showToolbar = ref(false)\n\nconst items = computed<ContextMenuItem[]>(() => [{\n  label: 'View',\n  type: 'label' as const\n}, {\n  type: 'separator' as const\n}, {\n  label: 'Show Sidebar',\n  type: 'checkbox' as const,\n  checked: showSidebar.value,\n  onUpdateChecked(checked: boolean) {\n    showSidebar.value = checked\n  },\n  onSelect(e: Event) {\n    e.preventDefault()\n  }\n}, {\n  label: 'Show Toolbar',\n  type: 'checkbox' as const,\n  checked: showToolbar.value,\n  onUpdateChecked(checked: boolean) {\n    showToolbar.value = checked\n  }\n}, {\n  label: 'Collapse Pinned Tabs',\n  type: 'checkbox' as const,\n  disabled: true\n}])\n</script>\n\n<template>\n  <UContextMenu :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n  </UContextMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "context-menu-checkbox-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "context-menu/checkbox-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "5d3550cedc4c9cfc132990c00ea2a26217a7a09fca5a201469de4aded5d9e7b7",
+    "generated_sha256": "470b2bb51d9b5542776195464ac5b306093587dd7e0475fa67a026c6f4304dd2",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "color-items",
+    "title": "With color items",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With color items.",
+    "docs_anchor": "#with-color-items",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuColorItemsExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuColorItemsExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContextMenuItem } from '@nuxt/ui'\n\nconst items: ContextMenuItem[][] = [\n  [\n    {\n      label: 'View',\n      icon: 'i-lucide-eye'\n    },\n    {\n      label: 'Copy',\n      icon: 'i-lucide-copy'\n    },\n    {\n      label: 'Edit',\n      icon: 'i-lucide-pencil'\n    }\n  ],\n  [\n    {\n      label: 'Delete',\n      color: 'error' as const,\n      icon: 'i-lucide-trash'\n    }\n  ]\n]\n</script>\n\n<template>\n  <UContextMenu :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n  </UContextMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "context-menu-color-items-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "context-menu/color-items.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "34aa6b297774359a5ec9a89c28b87349b1b9084aba5f85b104123151060e0886",
+    "generated_sha256": "bbb6a6e58272d01763c61d6f4d460cb3de9b162ef55a3d51436af033f446ce90",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "open",
+    "title": "Control open state",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: Control open state.",
+    "docs_anchor": "#control-open-state",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuOpenExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuOpenExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContextMenuItem } from '@nuxt/ui'\n\nconst open = ref(false)\n\ndefineShortcuts({\n  o: () => open.value = !open.value\n})\n\nconst items: ContextMenuItem[] = [\n  {\n    label: 'Profile',\n    icon: 'i-lucide-user'\n  }, {\n    label: 'Billing',\n    icon: 'i-lucide-credit-card'\n  }, {\n    label: 'Settings',\n    icon: 'i-lucide-cog'\n  }\n]\n</script>\n\n<template>\n  <UContextMenu v-model:open=\"open\" :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n  </UContextMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "context-menu-open-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "context-menu/open.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "df8596b2fbc1b9d7b4036ef9f91a437f97e4cd44bdbfb7b9a3d5d5de91a4f28c",
+    "generated_sha256": "706d89265902765d4c0a53fbce3180855246f4c901e5b3128aa2c3fb54f2bcdb",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-slot",
+    "title": "With custom slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom slot.",
+    "docs_anchor": "#with-custom-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuCustomSlotExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/context-menu/ContextMenuCustomSlotExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ContextMenuItem } from '@nuxt/ui'\n\nconst loading = ref(true)\n\nconst items = [\n  {\n    label: 'Refresh the Page',\n    slot: 'refresh' as const\n  },\n  {\n    label: 'Clear Cookies and Refresh'\n  },\n  {\n    label: 'Clear Cache and Refresh'\n  }\n] satisfies ContextMenuItem[]\n</script>\n\n<template>\n  <UContextMenu :items=\"items\" :ui=\"{ content: 'w-48' }\">\n    <div class=\"flex items-center justify-center rounded-md border border-dashed border-accented text-sm aspect-video w-72\">\n      Right click here\n    </div>\n\n    <template #refresh-label>\n      {{ loading ? 'Refreshing...' : 'Refresh the Page' }}\n    </template>\n\n    <template #refresh-trailing>\n      <UIcon v-if=\"loading\" name=\"i-lucide-loader-circle\" class=\"shrink-0 size-5 text-primary animate-spin\" />\n    </template>\n  </UContextMenu>\n</template>",
+    "directive": "component-example",
+    "official_example": "context-menu-custom-slot-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "context-menu/custom-slot.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "aa770af58ccca5e43600369b80ef9113d009e02e12470482f428834cd0cf5811",
+    "generated_sha256": "6efa97cb19754a02ecaeaeb24fe218cc8ce9fa04f91b5cb820141c3b5cafaaa3",
+    "sync_source": "github-archive"
+  }
+]

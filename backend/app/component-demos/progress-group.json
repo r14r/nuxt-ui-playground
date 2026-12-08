@@ -1,0 +1,342 @@
+[
+  {
+    "id": "usage",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - max\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  max: 128\n  items:\n    - label: 'System'\n      value: 24\n      color: 'neutral'\n      icon: 'i-lucide-cog'\n    - label: 'Apps'\n      value: 8\n      color: 'error'\n      icon: 'i-lucide-app-window'\n    - label: 'Documents'\n      value: 12\n      color: 'warning'\n      icon: 'i-lucide-file'\n    - label: 'Multimedia'\n      value: 42\n      color: 'success'\n      icon: 'i-lucide-film'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "max": 128,
+      "items": [
+        {
+          "label": "System",
+          "value": 24,
+          "color": "neutral",
+          "icon": "i-lucide-cog"
+        },
+        {
+          "label": "Apps",
+          "value": 8,
+          "color": "error",
+          "icon": "i-lucide-app-window"
+        },
+        {
+          "label": "Documents",
+          "value": 12,
+          "color": "warning",
+          "icon": "i-lucide-file"
+        },
+        {
+          "label": "Multimedia",
+          "value": 42,
+          "color": "success",
+          "icon": "i-lucide-film"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/usage.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"max\": 128,\n  \"items\": [{\"label\":\"System\",\"value\":24,\"color\":\"neutral\",\"icon\":\"i-lucide-cog\"},{\"label\":\"Apps\",\"value\":8,\"color\":\"error\",\"icon\":\"i-lucide-app-window\"},{\"label\":\"Documents\",\"value\":12,\"color\":\"warning\",\"icon\":\"i-lucide-file\"},{\"label\":\"Multimedia\",\"value\":42,\"color\":\"success\",\"icon\":\"i-lucide-film\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "afe8d1f746ac2771ebb1368646bf27ed24335a2f5ea14752b5389f54e45067db"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  items:\n    - label: 'Compute'\n      value: 42\n      color: 'primary'\n    - label: 'Storage'\n      value: 18\n      color: 'info'\n    - label: 'Bandwidth'\n      value: 9\n      color: 'warning'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "items": [
+        {
+          "label": "Compute",
+          "value": 42,
+          "color": "primary"
+        },
+        {
+          "label": "Storage",
+          "value": 18,
+          "color": "info"
+        },
+        {
+          "label": "Bandwidth",
+          "value": 9,
+          "color": "warning"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"items\": [{\"label\":\"Compute\",\"value\":42,\"color\":\"primary\"},{\"label\":\"Storage\",\"value\":18,\"color\":\"info\"},{\"label\":\"Bandwidth\",\"value\":9,\"color\":\"warning\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7805e7b51cbc2ef2e7496294f9f7cfb1ed3c66c0d727db770908b38976feb90e"
+  },
+  {
+    "id": "max",
+    "title": "Max",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Max.",
+    "docs_anchor": "#max",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  max: 512\n  items:\n    - label: 'Used'\n      value: 128\n      color: 'primary'\n    - label: 'Reserved'\n      value: 64\n      color: 'neutral'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "max": 512,
+      "items": [
+        {
+          "label": "Used",
+          "value": 128,
+          "color": "primary"
+        },
+        {
+          "label": "Reserved",
+          "value": 64,
+          "color": "neutral"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/max.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"max\": 512,\n  \"items\": [{\"label\":\"Used\",\"value\":128,\"color\":\"primary\"},{\"label\":\"Reserved\",\"value\":64,\"color\":\"neutral\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "2de6b7db80c6bb2235e120955389c02dffc6889bdf5d511e26e98941a0f0eb37"
+  },
+  {
+    "id": "status",
+    "title": "Status",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Status.",
+    "docs_anchor": "#status",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  status: true\n  max: 128\n  items:\n    - label: 'System'\n      value: 24\n      color: 'neutral'\n    - label: 'Apps'\n      value: 8\n      color: 'error'\n    - label: 'Multimedia'\n      value: 42\n      color: 'success'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "status": true,
+      "max": 128,
+      "items": [
+        {
+          "label": "System",
+          "value": 24,
+          "color": "neutral"
+        },
+        {
+          "label": "Apps",
+          "value": 8,
+          "color": "error"
+        },
+        {
+          "label": "Multimedia",
+          "value": 42,
+          "color": "success"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/status.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"status\": true,\n  \"max\": 128,\n  \"items\": [{\"label\":\"System\",\"value\":24,\"color\":\"neutral\"},{\"label\":\"Apps\",\"value\":8,\"color\":\"error\"},{\"label\":\"Multimedia\",\"value\":42,\"color\":\"success\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "34f968c3029b4bcfd498dc44174c2ff78312e3afc6b72e6f38cf7a22da8604aa"
+  },
+  {
+    "id": "color",
+    "title": "Color",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Color.",
+    "docs_anchor": "#color",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  color: neutral\n  items:\n    - label: 'Read'\n      value: 42\n    - label: 'Write'\n      value: 18\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "color": "neutral",
+      "items": [
+        {
+          "label": "Read",
+          "value": 42
+        },
+        {
+          "label": "Write",
+          "value": 18
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/color.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"color\": \"neutral\",\n  \"items\": [{\"label\":\"Read\",\"value\":42},{\"label\":\"Write\",\"value\":18}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "22a9d1d3038466ebb41d44f91b6d3bd5a0345fff5687b842d6db9d93256d4ecf"
+  },
+  {
+    "id": "size",
+    "title": "Size",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Size.",
+    "docs_anchor": "#size",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  size: xl\n  items:\n    - label: 'Read'\n      value: 42\n      color: 'primary'\n    - label: 'Write'\n      value: 18\n      color: 'info'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "size": "xl",
+      "items": [
+        {
+          "label": "Read",
+          "value": 42,
+          "color": "primary"
+        },
+        {
+          "label": "Write",
+          "value": 18,
+          "color": "info"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/size.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"size\": \"xl\",\n  \"items\": [{\"label\":\"Read\",\"value\":42,\"color\":\"primary\"},{\"label\":\"Write\",\"value\":18,\"color\":\"info\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1c534327a89fbded9039d56e8f5daa7878d5709ed006059119b61a4f16a7eb0a"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nignore:\n  - items\n  - class\nexternal:\n  - items\nexternalTypes:\n  - ProgressGroupItem[]\nprops:\n  orientation: vertical\n  items:\n    - label: 'Read'\n      value: 42\n      color: 'primary'\n    - label: 'Write'\n      value: 18\n      color: 'info'\n  class: 'h-48'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "orientation": "vertical",
+      "items": [
+        {
+          "label": "Read",
+          "value": 42,
+          "color": "primary"
+        },
+        {
+          "label": "Write",
+          "value": 18,
+          "color": "info"
+        }
+      ],
+      "class": "h-48"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "progress-group/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { h } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"orientation\": \"vertical\",\n  \"items\": [{\"label\":\"Read\",\"value\":42,\"color\":\"primary\"},{\"label\":\"Write\",\"value\":18,\"color\":\"info\"}],\n  \"class\": \"h-48\"\n})\n</script>\n\n<template>\n  <UProgressGroup v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f731a88b6ee5ad691bd8df6031e9c64703b06b4886d2759eb689f3467f7fe47b"
+  },
+  {
+    "id": "status-2",
+    "title": "With status slot",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With status slot.",
+    "docs_anchor": "#with-status-slot",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupStatusExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupStatusExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ProgressGroupItem } from '@nuxt/ui'\n\nconst max = 128\n\nconst items: ProgressGroupItem[] = [\n  { label: 'System', value: 24, color: 'neutral', icon: 'i-lucide-cog' },\n  { label: 'Apps', value: 8, color: 'error', icon: 'i-lucide-app-window' },\n  { label: 'Documents', value: 12, color: 'warning', icon: 'i-lucide-file' },\n  { label: 'Multimedia', value: 42, color: 'success', icon: 'i-lucide-film' }\n]\n\nconst used = items.reduce((total, item) => total + (item.value ?? 0), 0)\n</script>\n\n<template>\n  <UProgressGroup :items=\"items\" :max=\"max\" status class=\"w-96\" :ui=\"{ status: 'w-full justify-between' }\">\n    <template #status>\n      <p>{{ used }}GB used</p>\n      <p class=\"text-muted\">\n        {{ max - used }}GB remaining\n      </p>\n    </template>\n  </UProgressGroup>\n</template>",
+    "directive": "component-example",
+    "official_example": "progress-group-status-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "progress-group/status-2.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "412bd3ada6c0f85353d7f9ba740e24467dbfcd2204004cda894940734c214eeb",
+    "generated_sha256": "db8a1bfa3d4b3912f974c5fba711d9525e8ee2b63477250d82c80096dbe356ed",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "item",
+    "title": "With item slots",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With item slots.",
+    "docs_anchor": "#with-item-slots",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupItemExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupItemExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ProgressGroupItem } from '@nuxt/ui'\n\nconst items: ProgressGroupItem[] = [\n  { label: 'System', value: 24, color: 'neutral' },\n  { label: 'Apps', value: 8, color: 'error' },\n  { label: 'Documents', value: 12, color: 'warning' },\n  { label: 'Multimedia', value: 42, color: 'success' }\n]\n</script>\n\n<template>\n  <UProgressGroup :items=\"items\" :max=\"128\" class=\"w-96\">\n    <template #item-label=\"{ item }\">\n      <span class=\"font-medium\">{{ item.label }}</span>\n    </template>\n\n    <template #item-trailing=\"{ item }\">\n      {{ item.value }}GB\n    </template>\n  </UProgressGroup>\n</template>",
+    "directive": "component-example",
+    "official_example": "progress-group-item-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "progress-group/item.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "42f5e67b1bad652a360cc13bf7da3c655542004eb633b2ddc0308c977f733c4f",
+    "generated_sha256": "d7e4525224f58fea3009acca1a0d7e07f38bbfa24b91147f7957994937843772",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-color",
+    "title": "With custom colors",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom colors.",
+    "docs_anchor": "#with-custom-colors",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupCustomColorExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/progress-group/ProgressGroupCustomColorExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { ProgressGroupItem } from '@nuxt/ui'\n\nconst max = 128\n\nconst items: ProgressGroupItem[] = [\n  { label: 'System prompt', value: 4.2, color: 'var(--color-neutral-400)' },\n  { label: 'Tool definitions', value: 18.4, color: 'var(--color-violet-400)' },\n  { label: 'Rules', value: 12.8, color: 'var(--color-green-400)' },\n  { label: 'Skills', value: 7.1, color: 'var(--color-amber-400)' },\n  { label: 'MCP & dynamic tools', value: 17.1, color: 'var(--color-rose-400)' },\n  { label: 'Subagent definitions', value: 5.5, color: 'var(--color-sky-400)' },\n  { label: 'Conversation', value: 24.6, color: 'var(--color-orange-400)' }\n]\n\nconst used = items.reduce((total, item) => total + (item.value ?? 0), 0)\n</script>\n\n<template>\n  <UProgressGroup :items=\"items\" :max=\"max\" status class=\"w-96\" :ui=\"{ status: 'w-full justify-between' }\">\n    <template #status=\"{ percent }\">\n      <p>{{ percent }}% Full</p>\n      <p class=\"text-muted\">\n        ~{{ used.toFixed(1) }}K / {{ max }}K Tokens\n      </p>\n    </template>\n\n    <template #item-trailing=\"{ item }\">\n      {{ item.value }}K\n    </template>\n  </UProgressGroup>\n</template>",
+    "directive": "component-example",
+    "official_example": "progress-group-custom-color-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "progress-group/custom-color.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "3f320a0a1f6332e11a4a30c07ebf9cf7c7cc1c2d2e8ec46c625ce007113a8caf",
+    "generated_sha256": "a8b2b893c049a45fbcda9666850e9db6a0cbb9716a76bda144cf54c6e83ddbde",
+    "sync_source": "github-archive"
+  }
+]

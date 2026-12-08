@@ -1,0 +1,111 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nprops:\n  title: 'PageHeader'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "PageHeader",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-header/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"PageHeader\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPageHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "ace0019600ea3ebb905e4a95b7623caf651196928eae46196eb2c764c8315abf"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\nhide:\n  - class\nprops:\n  title: 'PageHeader'\n  description: 'A responsive page header with title, description and actions.'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "PageHeader",
+      "description": "A responsive page header with title, description and actions.",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-header/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"PageHeader\",\n  \"description\": \"A responsive page header with title, description and actions.\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPageHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "9809e9b490a98ee1b6f2945f7836e09868bab2e60f6d2697273e6e51d45a2c47"
+  },
+  {
+    "id": "headline",
+    "title": "Headline",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Headline.",
+    "docs_anchor": "#headline",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - description\nhide:\n  - class\nprops:\n  title: 'PageHeader'\n  description: 'A responsive page header with title, description and actions.'\n  headline: 'Components'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "PageHeader",
+      "description": "A responsive page header with title, description and actions.",
+      "headline": "Components",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-header/headline.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"PageHeader\",\n  \"description\": \"A responsive page header with title, description and actions.\",\n  \"headline\": \"Components\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPageHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "58e6dfe3150cd1708995846915ac5af46de44bb60d163fe1a552bdd5d88d9f97"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - headline\n  - links\nhide:\n  - class\nprops:\n  title: 'PageHeader'\n  description: 'A responsive page header with title, description and actions.'\n  headline: 'Components'\n  links:\n    - label: 'GitHub'\n      icon: i-simple-icons-github\n      to: 'https://github.com/nuxt/ui/tree/v4/src/runtime/components/PageHeader.vue'\n      target: '_blank'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "PageHeader",
+      "description": "A responsive page header with title, description and actions.",
+      "headline": "Components",
+      "links": [
+        {
+          "label": "GitHub",
+          "icon": "i-simple-icons-github",
+          "to": "https://github.com/nuxt/ui/tree/v4/src/runtime/components/PageHeader.vue",
+          "target": "_blank"
+        }
+      ],
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-header/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"PageHeader\",\n  \"description\": \"A responsive page header with title, description and actions.\",\n  \"headline\": \"Components\",\n  \"links\": [{\"label\":\"GitHub\",\"icon\":\"i-simple-icons-github\",\"to\":\"https://github.com/nuxt/ui/tree/v4/src/runtime/components/PageHeader.vue\",\"target\":\"_blank\"}],\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPageHeader v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "abe5c26a0743dd8d2c1d944bf0f71f5053734386cfaed8ac9ccf9b64d88a1285"
+  }
+]

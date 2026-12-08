@@ -1,0 +1,161 @@
+[
+  {
+    "id": "example",
+    "title": "Usage",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Usage.",
+    "docs_anchor": "#usage",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/splitter/SplitterExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/splitter/SplitterExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SplitterItem } from '@nuxt/ui'\n\nconst card = 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\n\nconst items: SplitterItem[] = [\n  { slot: 'left', minSize: 15, defaultSize: 25, class: card },\n  { slot: 'main', minSize: 30, defaultSize: 50, class: card },\n  { slot: 'right', minSize: 15, defaultSize: 25, class: card }\n]\n</script>\n\n<template>\n  <div class=\"w-full h-96\">\n    <USplitter id=\"splitter-example\" :items=\"items\">\n      <template #left>\n        Left\n      </template>\n\n      <template #main>\n        Main\n      </template>\n\n      <template #right>\n        Right\n      </template>\n    </USplitter>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "splitter-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "splitter/example.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "2f461a6ebfc64688fc0bbb989bf856d9440cf9e1b273e7e231180d5f47571888",
+    "generated_sha256": "685af10e779845298fa1247049c8300ebae4b043c4c27c6d98444f87bfaf3e55",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "items",
+    "title": "Items",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Items.",
+    "docs_anchor": "#items",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nclass: 'h-96'\nprettier: true\nignore:\n  - items\n  - id\nexternal:\n  - items\nexternalTypes:\n  - SplitterItem[]\nprops:\n  id: 'splitter-items'\n  items:\n    - slot: 'sidebar'\n      minSize: 15\n      maxSize: 40\n      defaultSize: 25\n      class: 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\n    - slot: 'main'\n      defaultSize: 75\n      class: 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\nslots:\n  sidebar: Sidebar\n  main: Main\n---\n\n#sidebar\nSidebar\n\n#main\nMain\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "id": "splitter-items",
+      "items": [
+        {
+          "slot": "sidebar",
+          "minSize": 15,
+          "maxSize": 40,
+          "defaultSize": 25,
+          "class": "bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium"
+        },
+        {
+          "slot": "main",
+          "defaultSize": 75,
+          "class": "bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "splitter/items.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"id\": \"splitter-items\",\n  \"items\": [{\"slot\":\"sidebar\",\"minSize\":15,\"maxSize\":40,\"defaultSize\":25,\"class\":\"bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium\"},{\"slot\":\"main\",\"defaultSize\":75,\"class\":\"bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium\"}]\n})\n</script>\n\n<template>\n  <USplitter v-bind=\"demoProps\">\n    <template #sidebar>\n      Sidebar\n    </template>\n    <template #main>\n      Main\n    </template>\n  </USplitter>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "d16a34f2990c49a3d5d43e9894c664f8ad78f99a185f9f293f4a8de802040460"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\ncollapse: true\nclass: 'h-96'\nprettier: true\nignore:\n  - items\n  - id\nexternal:\n  - items\nexternalTypes:\n  - SplitterItem[]\nprops:\n  id: 'splitter-orientation'\n  orientation: 'vertical'\n  items:\n    - slot: 'first'\n      class: 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\n    - slot: 'second'\n      class: 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\nslots:\n  first: First\n  second: Second\n---\n\n#first\nFirst\n\n#second\nSecond\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "id": "splitter-orientation",
+      "orientation": "vertical",
+      "items": [
+        {
+          "slot": "first",
+          "class": "bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium"
+        },
+        {
+          "slot": "second",
+          "class": "bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "splitter/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"id\": \"splitter-orientation\",\n  \"orientation\": \"vertical\",\n  \"items\": [{\"slot\":\"first\",\"class\":\"bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium\"},{\"slot\":\"second\",\"class\":\"bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium\"}]\n})\n</script>\n\n<template>\n  <USplitter v-bind=\"demoProps\">\n    <template #first>\n      First\n    </template>\n    <template #second>\n      Second\n    </template>\n  </USplitter>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e07d2017d4bde91df5584cd56e9136cd976098f091b8e247625f160c61e6816f"
+  },
+  {
+    "id": "collapsible",
+    "title": "With collapsible panel",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With collapsible panel.",
+    "docs_anchor": "#with-collapsible-panel",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/splitter/SplitterCollapsibleExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/splitter/SplitterCollapsibleExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SplitterItem } from '@nuxt/ui'\n\nconst items: SplitterItem[] = [\n  { slot: 'sidebar', sizeUnit: 'px', minSize: 150, defaultSize: 250, collapsible: true, collapsedSize: 48, class: 'bg-elevated/50 border border-default rounded-xl' },\n  { slot: 'main', class: 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium' }\n]\n</script>\n\n<template>\n  <div class=\"w-full h-96\">\n    <USplitter id=\"splitter-collapsible-example\" :items=\"items\">\n      <template #sidebar=\"{ collapsed, collapse, expand }\">\n        <div class=\"flex-1 flex items-center justify-center p-2\">\n          <UButton\n            :icon=\"collapsed ? 'i-lucide-panel-left-open' : 'i-lucide-panel-left-close'\"\n            :label=\"collapsed ? undefined : 'Collapse'\"\n            :aria-label=\"collapsed ? 'Expand' : undefined\"\n            color=\"neutral\"\n            variant=\"subtle\"\n            @click=\"collapsed ? expand() : collapse()\"\n          />\n        </div>\n      </template>\n\n      <template #main>\n        Main\n      </template>\n    </USplitter>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "splitter-collapsible-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "splitter/collapsible.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "cc1cf0d28738d1411b64a20a13f5e7052069ca4e77bb901e8248ae3a01a93f88",
+    "generated_sha256": "85e5263a204115c86d9f542353ca42a1ae1d1146579afd2c2e3142ebecce3b5b",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "nested",
+    "title": "With nested splitters",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With nested splitters.",
+    "docs_anchor": "#with-nested-splitters",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/splitter/SplitterNestedExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/splitter/SplitterNestedExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SplitterItem } from '@nuxt/ui'\n\nconst card = 'bg-elevated/50 border border-default rounded-xl items-center justify-center text-muted font-medium'\n\nconst items: SplitterItem[] = [\n  { slot: 'left', minSize: 20, class: card },\n  { slot: 'right', minSize: 20 }\n]\n\nconst nested: SplitterItem[] = [\n  { slot: 'top', minSize: 20, class: card },\n  { slot: 'bottom', minSize: 20, class: card }\n]\n</script>\n\n<template>\n  <div class=\"w-full h-96\">\n    <USplitter id=\"splitter-nested-example\" :items=\"items\">\n      <template #left>\n        Left\n      </template>\n\n      <template #right>\n        <USplitter id=\"splitter-nested-example-inner\" orientation=\"vertical\" :items=\"nested\">\n          <template #top>\n            Top\n          </template>\n\n          <template #bottom>\n            Bottom\n          </template>\n        </USplitter>\n      </template>\n    </USplitter>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "splitter-nested-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "splitter/nested.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "f521fb9a0f496a4f22ca0401df6c5c9f48ac15cb3fbb2a0de23fac36d50b2c05",
+    "generated_sha256": "c5e378deddcd8eee4966403f3db96d938bdaab577c8b731258ae47a48b8ea570",
+    "sync_source": "github-archive"
+  },
+  {
+    "id": "custom-handle",
+    "title": "With custom handle",
+    "section": "Examples",
+    "description": "Official Nuxt UI v4 documentation demo: With custom handle.",
+    "docs_anchor": "#with-custom-handle",
+    "source_url": "https://github.com/nuxt/ui/blob/v4.13.1/docs/app/components/content/examples/splitter/SplitterCustomHandleExample.vue",
+    "source_raw_url": "https://raw.githubusercontent.com/nuxt/ui/v4.13.1/docs/app/components/content/examples/splitter/SplitterCustomHandleExample.vue",
+    "source_code": "<script setup lang=\"ts\">\nimport type { SplitterItem } from '@nuxt/ui'\n\nconst items: SplitterItem[] = [\n  { slot: 'left', minSize: 20, defaultSize: 30, class: 'items-center justify-center text-muted font-medium' },\n  { slot: 'right', defaultSize: 70, class: 'items-center justify-center text-muted font-medium' }\n]\n</script>\n\n<template>\n  <div class=\"w-full h-96\">\n    <USplitter id=\"splitter-custom-handle-example\" :items=\"items\" :ui=\"{ handle: 'data-[orientation=horizontal]:w-px data-[orientation=vertical]:h-px bg-border transition-colors data-[state=hover]:bg-primary data-[state=drag]:bg-primary' }\" class=\"rounded-lg border border-default overflow-hidden\">\n      <template #left>\n        Left\n      </template>\n\n      <template #right>\n        Right\n      </template>\n    </USplitter>\n  </div>\n</template>",
+    "directive": "component-example",
+    "official_example": "splitter-custom-handle-example",
+    "preview": true,
+    "example_props": {},
+    "example_options": [],
+    "runtime_mode": "official-source",
+    "generated_component": "splitter/custom-handle.vue",
+    "source_kind": "official-vue-example",
+    "runtime_status": "SOURCE BACKED",
+    "source_sha256": "8c5b8492696d68ac5694aac460db6cd4a26884b3ef95dd868b8db3acc7a8683c",
+    "generated_sha256": "283e66267b32e888404e386d179b1d5f1700bcc5f9eac57d6657d26e48aba4a9",
+    "sync_source": "github-archive"
+  }
+]

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprops:\n  title: 'Beautiful Vue UI components'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\"\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "8fc944201997ee3a52d9f6d6c7588832b927ba3a78cd15f4028a9ee5c73519a5"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt."
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\"\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "286b66a4a01d14e972f2f58ca3785df05050fa9def2624229aaafd346df1c95a"
+  },
+  {
+    "id": "headline",
+    "title": "Headline",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Headline.",
+    "docs_anchor": "#headline",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - description\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  headline: 'Features'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "headline": "Features"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/headline.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"headline\": \"Features\"\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "61221b5538e60d1f61c4447fe07a1e88b78c9ba376c3a815b14e62b1a4931c3d"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Icon.",
+    "docs_anchor": "#icon",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nignore:\n  - title\n  - description\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  icon: 'i-lucide-rocket'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "icon": "i-lucide-rocket"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/icon.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"icon\": \"i-lucide-rocket\"\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "45864f48c425ddd2c214ab1b9ed956720f8efd4b65a1c93fb7fa92f889c04ee6"
+  },
+  {
+    "id": "features",
+    "title": "Features",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Features.",
+    "docs_anchor": "#features",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - features\nexternalTypes:\n  - PageFeatureProps[]\nignore:\n  - title\n  - description\n  - features\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  features:\n    - title: 'Icons'\n      description: 'Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.'\n      icon: 'i-lucide-smile'\n      to: '/docs/getting-started/integrations/icons'\n    - title: 'Fonts'\n      description: 'Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.'\n      icon: 'i-lucide-a-large-small'\n      to: '/docs/getting-started/integrations/fonts'\n    - title: 'Color Mode'\n      description: 'Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.'\n      icon: 'i-lucide-sun-moon'\n      to: '/docs/getting-started/integrations/color-mode'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "features": [
+        {
+          "title": "Icons",
+          "description": "Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.",
+          "icon": "i-lucide-smile",
+          "to": "/docs/getting-started/integrations/icons"
+        },
+        {
+          "title": "Fonts",
+          "description": "Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.",
+          "icon": "i-lucide-a-large-small",
+          "to": "/docs/getting-started/integrations/fonts"
+        },
+        {
+          "title": "Color Mode",
+          "description": "Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.",
+          "icon": "i-lucide-sun-moon",
+          "to": "/docs/getting-started/integrations/color-mode"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/features.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { provide } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"features\": [{\"title\":\"Icons\",\"description\":\"Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.\",\"icon\":\"i-lucide-smile\",\"to\":\"/docs/getting-started/integrations/icons\"},{\"title\":\"Fonts\",\"description\":\"Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.\",\"icon\":\"i-lucide-a-large-small\",\"to\":\"/docs/getting-started/integrations/fonts\"},{\"title\":\"Color Mode\",\"description\":\"Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.\",\"icon\":\"i-lucide-sun-moon\",\"to\":\"/docs/getting-started/integrations/color-mode\"}]\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "6f6f89b57dac9ae12171fb111216bafbef803aa12d1297650f6839ae34eb7f16"
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Links.",
+    "docs_anchor": "#links",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - links\nexternalTypes:\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - links\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  links:\n    - label: 'Get started'\n      to: '/docs/getting-started'\n      icon: 'i-lucide-square-play'\n      color: 'neutral'\n    - label: 'Explore components'\n      to: '/docs/components/app'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "links": [
+        {
+          "label": "Get started",
+          "to": "/docs/getting-started",
+          "icon": "i-lucide-square-play",
+          "color": "neutral"
+        },
+        {
+          "label": "Explore components",
+          "to": "/docs/components/app",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/links.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"links\": [{\"label\":\"Get started\",\"to\":\"/docs/getting-started\",\"icon\":\"i-lucide-square-play\",\"color\":\"neutral\"},{\"label\":\"Explore components\",\"to\":\"/docs/components/app\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "7be7cc360ac250a2ba27682e2d78d1a3c3a0271aa38146b639850e5bd868b061"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - features\n  - links\nexternalTypes:\n  - PageFeatureProps[]\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - icon\n  - features\n  - links\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  icon: 'i-lucide-rocket'\n  orientation: horizontal\n  features:\n    - title: 'Icons'\n      description: 'Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.'\n      icon: 'i-lucide-smile'\n      to: '/docs/getting-started/integrations/icons'\n    - title: 'Fonts'\n      description: 'Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.'\n      icon: 'i-lucide-a-large-small'\n      to: '/docs/getting-started/integrations/fonts'\n    - title: 'Color Mode'\n      description: 'Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.'\n      icon: 'i-lucide-sun-moon'\n      to: '/docs/getting-started/integrations/color-mode'\n  links:\n    - label: 'Explore components'\n      to: '/docs/components/app'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n---\n\n:img{src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "icon": "i-lucide-rocket",
+      "orientation": "horizontal",
+      "features": [
+        {
+          "title": "Icons",
+          "description": "Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.",
+          "icon": "i-lucide-smile",
+          "to": "/docs/getting-started/integrations/icons"
+        },
+        {
+          "title": "Fonts",
+          "description": "Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.",
+          "icon": "i-lucide-a-large-small",
+          "to": "/docs/getting-started/integrations/fonts"
+        },
+        {
+          "title": "Color Mode",
+          "description": "Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.",
+          "icon": "i-lucide-sun-moon",
+          "to": "/docs/getting-started/integrations/color-mode"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore components",
+          "to": "/docs/components/app",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { provide } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"icon\": \"i-lucide-rocket\",\n  \"orientation\": \"horizontal\",\n  \"features\": [{\"title\":\"Icons\",\"description\":\"Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.\",\"icon\":\"i-lucide-smile\",\"to\":\"/docs/getting-started/integrations/icons\"},{\"title\":\"Fonts\",\"description\":\"Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.\",\"icon\":\"i-lucide-a-large-small\",\"to\":\"/docs/getting-started/integrations/fonts\"},{\"title\":\"Color Mode\",\"description\":\"Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.\",\"icon\":\"i-lucide-sun-moon\",\"to\":\"/docs/getting-started/integrations/color-mode\"}],\n  \"links\": [{\"label\":\"Explore components\",\"to\":\"/docs/components/app\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\">\n    <img src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n  </UPageSection>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "69adbc1253fa1be669df9530edab44949a1871baf973d68c01b89aca66c4fa99"
+  },
+  {
+    "id": "reverse",
+    "title": "Reverse",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Reverse.",
+    "docs_anchor": "#reverse",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nexternal:\n  - features\n  - links\nexternalTypes:\n  - PageFeatureProps[]\n  - ButtonProps[]\nignore:\n  - title\n  - description\n  - icon\n  - features\n  - links\nprops:\n  title: 'Beautiful Vue UI components'\n  description: 'Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.'\n  icon: 'i-lucide-rocket'\n  orientation: horizontal\n  reverse: true\n  features:\n    - title: 'Icons'\n      description: 'Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.'\n      icon: 'i-lucide-smile'\n      to: '/docs/getting-started/integrations/icons'\n    - title: 'Fonts'\n      description: 'Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.'\n      icon: 'i-lucide-a-large-small'\n      to: '/docs/getting-started/integrations/fonts'\n    - title: 'Color Mode'\n      description: 'Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.'\n      icon: 'i-lucide-sun-moon'\n      to: '/docs/getting-started/integrations/color-mode'\n  links:\n    - label: 'Explore components'\n      to: '/docs/components/app'\n      color: 'neutral'\n      variant: 'subtle'\n      trailingIcon: 'i-lucide-arrow-right'\nslots:\n  default: |\n\n    <img src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n---\n\n:img{src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\"}\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Beautiful Vue UI components",
+      "description": "Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.",
+      "icon": "i-lucide-rocket",
+      "orientation": "horizontal",
+      "reverse": true,
+      "features": [
+        {
+          "title": "Icons",
+          "description": "Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.",
+          "icon": "i-lucide-smile",
+          "to": "/docs/getting-started/integrations/icons"
+        },
+        {
+          "title": "Fonts",
+          "description": "Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.",
+          "icon": "i-lucide-a-large-small",
+          "to": "/docs/getting-started/integrations/fonts"
+        },
+        {
+          "title": "Color Mode",
+          "description": "Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.",
+          "icon": "i-lucide-sun-moon",
+          "to": "/docs/getting-started/integrations/color-mode"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore components",
+          "to": "/docs/components/app",
+          "color": "neutral",
+          "variant": "subtle",
+          "trailingIcon": "i-lucide-arrow-right"
+        }
+      ]
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "page-section/reverse.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { provide } from 'vue'\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Beautiful Vue UI components\",\n  \"description\": \"Nuxt UI provides a comprehensive suite of components and utilities to help you build beautiful and accessible web applications with Vue and Nuxt.\",\n  \"icon\": \"i-lucide-rocket\",\n  \"orientation\": \"horizontal\",\n  \"reverse\": true,\n  \"features\": [{\"title\":\"Icons\",\"description\":\"Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.\",\"icon\":\"i-lucide-smile\",\"to\":\"/docs/getting-started/integrations/icons\"},{\"title\":\"Fonts\",\"description\":\"Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.\",\"icon\":\"i-lucide-a-large-small\",\"to\":\"/docs/getting-started/integrations/fonts\"},{\"title\":\"Color Mode\",\"description\":\"Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.\",\"icon\":\"i-lucide-sun-moon\",\"to\":\"/docs/getting-started/integrations/color-mode\"}],\n  \"links\": [{\"label\":\"Explore components\",\"to\":\"/docs/components/app\",\"color\":\"neutral\",\"variant\":\"subtle\",\"trailingIcon\":\"i-lucide-arrow-right\"}]\n})\n</script>\n\n<template>\n  <UPageSection v-bind=\"demoProps\">\n    <img src=\"https://picsum.photos/704/1294\" width=\"352\" height=\"647\" alt=\"Illustration\" class=\"w-full rounded-lg\" loading=\"lazy\" />\n  </UPageSection>\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "f4b226d8ccd27689173d3c7a2f38b1f4364acad498862dd2dc365d8b60ca7a6d"
+  }
+]

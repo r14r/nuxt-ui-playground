@@ -1,12 +1,12 @@
-title: Documentation Template
-description: Reusable Jekyll documentation website
+title: Nuxt Lab
+description: Vue 3, Nuxt UI and FastAPI playground
 url: "https://r14r.github.io"
-baseurl: "/github-pages-template"
+baseurl: "/nuxt-ui-playground"
 project:
-  name: Documentation Template
-  url: "https://r14r.github.io/github-pages-template/"
+  name: Nuxt Lab
+  url: "https://r14r.github.io/nuxt-ui-playground/"
 author:
-  name: Documentation Template
+  name: Nuxt Lab
 theme: minimal-mistakes-jekyll
 minimal_mistakes_skin: default
 locale: en

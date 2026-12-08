@@ -1,0 +1,491 @@
+[
+  {
+    "id": "title",
+    "title": "Title",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Title.",
+    "docs_anchor": "#title",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nignore:\n  - class\nprops:\n  title: 'Solo'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/title.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "dac720a1c5fe9f3a69543b8268365e6329355a1c33f91b04588383bc142c18a5"
+  },
+  {
+    "id": "description",
+    "title": "Description",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Description.",
+    "docs_anchor": "#description",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nhide:\n  - class\nignore:\n  - title\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/description.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "a4148c2ae895b201ffb3c8d136d9cded0c8e7f37949f547f4f042af3b8b5e9b0"
+  },
+  {
+    "id": "badge",
+    "title": "Badge",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Badge.",
+    "docs_anchor": "#badge",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  badge: 'Most popular'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "badge": "Most popular",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/badge.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"badge\": \"Most popular\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "339d113dac06fa3984e402c7992a762102d2d6fc181b6a7e48c067ca49a7c205"
+  },
+  {
+    "id": "badge-2",
+    "title": "Badge",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Badge.",
+    "docs_anchor": "#badge",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - badge.label\n  - badge.color\n  - badge.variant\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  badge:\n    label: 'Most popular'\n    color: 'neutral'\n    variant: 'solid'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "badge": {
+        "label": "Most popular",
+        "color": "neutral",
+        "variant": "solid"
+      },
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/badge-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"badge\": {\"label\":\"Most popular\",\"color\":\"neutral\",\"variant\":\"solid\"},\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "0d5da2fda23839bdc48436d1e6d2d44a4ce735615e0ca2585d25fb1c260e91ec"
+  },
+  {
+    "id": "price",
+    "title": "Price",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Price.",
+    "docs_anchor": "#price",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/price.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "00c5e010dcaa8868473fe22902a05440ae01747b12a5047643cdb9c900926a2f"
+  },
+  {
+    "id": "discount",
+    "title": "Discount",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Discount.",
+    "docs_anchor": "#discount",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  discount: '$199'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "discount": "$199",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/discount.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"discount\": \"$199\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "e9d2eba46476368c74575de455576185788e6eb1e8c427445655e057e0c313d0"
+  },
+  {
+    "id": "billing",
+    "title": "Billing",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Billing.",
+    "docs_anchor": "#billing",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$9'\n  billingCycle: '/month'\n  billingPeriod: 'billed annually'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$9",
+      "billingCycle": "/month",
+      "billingPeriod": "billed annually",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/billing.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$9\",\n  \"billingCycle\": \"/month\",\n  \"billingPeriod\": \"billed annually\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "745da37448f0d68129957c5585780e57320d31da3a0842dafece6d3cf299a61a"
+  },
+  {
+    "id": "features",
+    "title": "Features",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Features.",
+    "docs_anchor": "#features",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Unlimited patch & minor updates'\n    - 'Lifetime access'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Unlimited patch & minor updates",
+        "Lifetime access"
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/features.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Unlimited patch & minor updates\",\"Lifetime access\"],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b093b050d31ea629be1ec81fa6658b0b47392ec2e281e378c30965d566f03429"
+  },
+  {
+    "id": "features-2",
+    "title": "Features",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Features.",
+    "docs_anchor": "#features",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nexternal:\n  - features\nexternalTypes:\n  - PricingPlanFeature[]\nignore:\n  - title\n  - description\n  - price\n  - features\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - title: 'One developer'\n      icon: i-lucide-user\n    - title: 'Unlimited projects'\n      icon: i-lucide-infinity\n    - title: 'Access to GitHub repository'\n      icon: i-lucide-github\n    - title: 'Unlimited patch & minor updates'\n      icon: i-lucide-refresh-cw\n    - title: 'Lifetime access'\n      icon: i-lucide-clock\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        {
+          "title": "One developer",
+          "icon": "i-lucide-user"
+        },
+        {
+          "title": "Unlimited projects",
+          "icon": "i-lucide-infinity"
+        },
+        {
+          "title": "Access to GitHub repository",
+          "icon": "i-lucide-github"
+        },
+        {
+          "title": "Unlimited patch & minor updates",
+          "icon": "i-lucide-refresh-cw"
+        },
+        {
+          "title": "Lifetime access",
+          "icon": "i-lucide-clock"
+        }
+      ],
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/features-2.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [{\"title\":\"One developer\",\"icon\":\"i-lucide-user\"},{\"title\":\"Unlimited projects\",\"icon\":\"i-lucide-infinity\"},{\"title\":\"Access to GitHub repository\",\"icon\":\"i-lucide-github\"},{\"title\":\"Unlimited patch & minor updates\",\"icon\":\"i-lucide-refresh-cw\"},{\"title\":\"Lifetime access\",\"icon\":\"i-lucide-clock\"}],\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "5633696dd9e50c941d37ce118a2a78be93fcb1735be2d9ac191a27221d6ee639"
+  },
+  {
+    "id": "button",
+    "title": "Button",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Button.",
+    "docs_anchor": "#button",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Unlimited patch & minor updates'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Unlimited patch & minor updates",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/button.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Unlimited patch & minor updates\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "1fc672281da76cf8db0e75f9bd152ea5258ca8767111da0f21d432c0186021db"
+  },
+  {
+    "id": "variant",
+    "title": "Variant",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Variant.",
+    "docs_anchor": "#variant",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\n  - button.label\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Unlimited patch & minor updates'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  variant: 'subtle'\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Unlimited patch & minor updates",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "variant": "subtle",
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/variant.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Unlimited patch & minor updates\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"variant\": \"subtle\",\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "bc33fc43bd131adab2e556ce2302b2fd0c75668f14b56ffdb412ab536e14893f"
+  },
+  {
+    "id": "orientation",
+    "title": "Orientation",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Orientation.",
+    "docs_anchor": "#orientation",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\n  - button.label\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  orientation: horizontal\n  variant: 'outline'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "orientation": "horizontal",
+      "variant": "outline",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/orientation.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"orientation\": \"horizontal\",\n  \"variant\": \"outline\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "b99a638b27fef7386d2ae832c9bdc3286956bf69e94432055d2014d0cb3beb52"
+  },
+  {
+    "id": "tagline",
+    "title": "Tagline",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Tagline.",
+    "docs_anchor": "#tagline",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\n  - button.label\n  - orientation\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  orientation: horizontal\n  tagline: 'Pay once, own it forever'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "orientation": "horizontal",
+      "tagline": "Pay once, own it forever",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/tagline.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"orientation\": \"horizontal\",\n  \"tagline\": \"Pay once, own it forever\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c3ecda98c4cb11995cd288a82de4294821b8ef3cc5361067d2c763e73570b82e"
+  },
+  {
+    "id": "terms",
+    "title": "Terms",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Terms.",
+    "docs_anchor": "#terms",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\n  - button.label\n  - orientation\n  - tagline\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  orientation: horizontal\n  tagline: 'Pay once, own it forever'\n  terms: 'Invoices and receipts available.'\n  class: 'w-full'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "orientation": "horizontal",
+      "tagline": "Pay once, own it forever",
+      "terms": "Invoices and receipts available.",
+      "class": "w-full"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/terms.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"orientation\": \"horizontal\",\n  \"tagline\": \"Pay once, own it forever\",\n  \"terms\": \"Invoices and receipts available.\",\n  \"class\": \"w-full\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "c78d64fb361f71bbd4e0034a4508affadb221560fd08b360afbb7bd9cd0ceb13"
+  },
+  {
+    "id": "highlight",
+    "title": "Highlight",
+    "section": "Usage",
+    "description": "Official Nuxt UI v4 documentation demo: Highlight.",
+    "docs_anchor": "#highlight",
+    "source_url": null,
+    "source_raw_url": null,
+    "source_code": "::component-code\n---\nprettier: true\nhide:\n  - class\nignore:\n  - title\n  - description\n  - price\n  - features\n  - button.label\nprops:\n  title: 'Solo'\n  description: 'For bootstrappers and indie hackers.'\n  price: '$249'\n  features:\n    - 'One developer'\n    - 'Unlimited projects'\n    - 'Access to GitHub repository'\n    - 'Unlimited patch & minor updates'\n    - 'Lifetime access'\n  button:\n    label: 'Buy now'\n  highlight: true\n  class: 'w-96'\n---\n::",
+    "directive": "component-code",
+    "official_example": null,
+    "preview": true,
+    "example_props": {
+      "title": "Solo",
+      "description": "For bootstrappers and indie hackers.",
+      "price": "$249",
+      "features": [
+        "One developer",
+        "Unlimited projects",
+        "Access to GitHub repository",
+        "Unlimited patch & minor updates",
+        "Lifetime access"
+      ],
+      "button": {
+        "label": "Buy now"
+      },
+      "highlight": true,
+      "class": "w-96"
+    },
+    "example_options": [],
+    "runtime_mode": "component-code-source",
+    "generated_component": "pricing-plan/highlight.vue",
+    "generated_source_code": "<script setup lang=\"ts\">\n// @ts-nocheck\n\nimport { reactive } from 'vue'\nconst demoProps = reactive({\n  \"title\": \"Solo\",\n  \"description\": \"For bootstrappers and indie hackers.\",\n  \"price\": \"$249\",\n  \"features\": [\"One developer\",\"Unlimited projects\",\"Access to GitHub repository\",\"Unlimited patch & minor updates\",\"Lifetime access\"],\n  \"button\": {\"label\":\"Buy now\"},\n  \"highlight\": true,\n  \"class\": \"w-96\"\n})\n</script>\n\n<template>\n  <UPricingPlan v-bind=\"demoProps\" />\n</template>",
+    "source_kind": "generated-from-component-code",
+    "runtime_status": "SOURCE BACKED",
+    "generated_sha256": "4233ecc8c8c7eafe8152a354f35002b74a37a9049604793f11baf6328f4a160c"
+  }
+]
